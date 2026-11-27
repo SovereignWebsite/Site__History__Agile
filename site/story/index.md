@@ -86,11 +86,11 @@ Members, certifications and people trained: their own figures, not audited.
 >
 > One of the seventeen authors [28]
 
-## Scene 13: The word, not the values
+## Scene 13: Ron Jeffries, in the same post
 
 > the values and principles of the Manifesto for Agile Software Development still offer the best way I know to build software
 >
-> Ron Jeffries, in the same post [29]
+> The word, not the values [29]
 
 ## Scene 14: Where things stand
 

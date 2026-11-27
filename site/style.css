@@ -155,3 +155,10 @@ body.story main{max-width:60rem}
 /* #story, not .story: the page's body carries the class story too */
 .sc-voice{display:none}#story.voice-on .sc-voice,#story:not(.staged) .sc-voice{display:list-item}
 .scene.k-quote .sc-title{font-size:clamp(1.3rem,3.6vw,2rem);color:var(--sc-accent)}
+/* Snowbird: the names are a wall, the caption is what the eye lands on (studio.c's second look) */
+.story.staged .k-names .sc-names{order:2}.story.staged .k-names .sc-src{order:3}
+.story.staged .k-names .sc-cap{border:0;padding:0;margin:0 0 1rem;font-size:clamp(1.2rem,3.2vw,1.8rem)}
+@media (prefers-reduced-motion:no-preference){
+ .story.staged:not(.paused) .k-names.on .sc-cap{animation-delay:1.05s}
+ .story.staged:not(.paused) .k-names.on .a{animation-duration:.3s;animation-delay:calc(1.7s + var(--i,0) * .06s)}
+}
