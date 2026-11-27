@@ -49,7 +49,8 @@ const statusNote = f => f.quote_status === 'verified' ? '' : (f.quote_status ===
 
 function factHtml(f, ctx, { step } = {}) {
   const links = TYPES.map(([t]) => (f[t] || []).map(x => `${t}/${x}`)).flat().filter(r => ENT[r]);
-  return `<article class="fact" id="${f.id}" data-era="${f.era}" data-threads="${(f.threads || []).join(' ')}" data-type="${f.source.type}" data-status="${f.quote_status}">
+  ctx.ids = ctx.ids || new Set(); const idAttr = ctx.ids.has(f.id) ? '' : ` id="${f.id}"`; ctx.ids.add(f.id);
+  return `<article class="fact"${idAttr} data-era="${f.era}" data-threads="${(f.threads || []).join(' ')}" data-type="${f.source.type}" data-status="${f.quote_status}">
 <p class="when"><time datetime="${f.date}">${fmtDate(f.date)}</time> <a class="era" href="/eras/${f.era}/">${esc(ERA[f.era].title)}</a></p>
 ${step ? `<p class="step">${inlineHtml(step, ctx)}</p>` : ''}<${ctx.h2 ? 'h3' : 'h2'} class="claim">${esc(f.claim)}</${ctx.h2 ? 'h3' : 'h2'}>
 <blockquote cite="${esc(f.source.url)}"><p>${esc(f.quote)}</p></blockquote>
@@ -254,7 +255,7 @@ for (const [type, label, one] of TYPES) {
   if (bridge) {
     blocks.push({ t: 'raw', html: graphSvg(bridge), md: 'The graph is drawn on the web page. The same connections follow as text.' });
     for (const m of bridge.meeting_points) {
-      blocks.push({ t: 'h2', text: m.title, id: m.id }, { t: 'p', text: m.text });
+      blocks.push({ t: 'h2', text: m.title, id: 'mp-' + m.id }, { t: 'p', text: m.text });
       if (m.here.length) blocks.push({ t: 'facts', ids: m.here.filter(id => F[id]) });
       if (m.there.length) blocks.push({ t: 'raw', html: `<div class="there"><h3>In ${esc(cfg.sister.title.replace('The history', 'the history'))}</h3><ul>${m.there.map(x => `<li><time datetime="${x.date}">${fmtDate(x.date)}</time>: <a href="${cfg.sister.url}facts/#${x.id}">${esc(x.claim)}</a> <span class="meta">Source: <a href="${esc(x.source_url)}" rel="noopener">${esc(x.source_title)}</a></span></li>`).join('')}</ul></div>`, md: `In ${cfg.sister.title}:\n\n${m.there.map(x => `- ${fmtDate(x.date)}: [${x.claim}](${cfg.sister.url}facts/#${x.id}) (source: ${x.source_url})`).join('\n')}` });
     }
@@ -274,7 +275,7 @@ function graphSvg(br) {
       return `<path class="edge" d="M${side === 'L' ? x + boxW : x} ${ny + 24} C ${side === 'L' ? x + boxW + 50 : x - 50} ${ny + 24}, ${side === 'L' ? 500 - 150 : 500 + 150} ${cy}, ${side === 'L' ? 500 - 90 : 500 + 90} ${cy}"/><a href="${f.href}"><rect class="node ${side}" x="${x}" y="${ny}" width="${boxW}" height="${rowH - 8}" rx="6"/><text x="${x + 8}" y="${ny + 14}" class="yr">${year(f.date)}</text>${lines.map((l, k) => `<text x="${x + 46}" y="${ny + 14 + k * 13}">${esc(l)}</text>`).join('')}</a>`; };
     parts.push(L.map((f, i) => node(colL - boxW, i, L.length, f, 'L')).join(''), R.map((f, i) => node(colR, i, R.length, f, 'R')).join(''));
     const tl = wrap(m.title, 22);
-    parts.push(`<a href="#${m.id}"><rect class="mp" x="${500 - 90}" y="${cy - mpH / 2}" width="180" height="${mpH}" rx="${mpH / 2}"/>${tl.map((l, k) => `<text class="mpt" x="500" y="${cy + 4 + (k - (tl.length - 1) / 2) * 15}" text-anchor="middle">${esc(l)}</text>`).join('')}</a>`);
+    parts.push(`<a href="#mp-${m.id}"><rect class="mp" x="${500 - 90}" y="${cy - mpH / 2}" width="180" height="${mpH}" rx="${mpH / 2}"/>${tl.map((l, k) => `<text class="mpt" x="500" y="${cy + 4 + (k - (tl.length - 1) / 2) * 15}" text-anchor="middle">${esc(l)}</text>`).join('')}</a>`);
     y += Math.max(hgt, mpH) + 22;
   }
   const mine = cfg.title, theirs = cfg.sister.title;
