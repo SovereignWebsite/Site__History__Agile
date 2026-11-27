@@ -265,9 +265,9 @@ if (video) {
       return `<blockquote ${a()} cite="${esc(f.source.url)}"><p>${esc(q.quote)}</p><footer>${esc(q.by)}${inlineHtml(` [f:${q.fact}]`, ctx)}</footer></blockquote>`; }).join('');
     if (sc.kind === 'names') body = `<ul class="sc-names">${sc.names.map(n => { if (!nq(F[sc.names_fact].quote).includes(nq(n))) throw new Error(`video: ${n} is not in ${sc.names_fact}`); return `<li ${a()}>${esc(n)}</li>`; }).join('')}</ul><p class="sc-src">${inlineHtml(`The seventeen names on the Manifesto [f:${sc.names_fact}]`, ctx)}</p>`;
     if (sc.kind === 'values') body = `<ul class="sc-values">${sc.values.map(([l, r]) => { for (const x of [l, r]) if (!nq(F[sc.values_fact].quote).includes(nq(x))) throw new Error(`video: "${x}" is not in ${sc.values_fact}`); return `<li ${a()}><b>${esc(l)}</b> <i>over</i> <span>${esc(r)}</span></li>`; }).join('')}</ul><p class="sc-src">${inlineHtml(`The words of the Manifesto [f:${sc.values_fact}]`, ctx)}</p>`;
-    if (sc.kind === 'numbers') body = `<ul class="sc-numbers">${sc.numbers.map(x => `<li ${a()}><b>${esc(x.n)}</b> <span>${inlineHtml(x.text, ctx)}</span></li>`).join('')}</ul>`;
-    if (sc.kind === 'credits') body = `<p class="a sc-big" style="--i:0">${facts.length} facts. ${sources.length} sources. ${primaryShare}% primary.</p>`;
-    return `<section class="scene k-${sc.kind}" id="scene-${sc.id}" data-seconds="${sc.seconds}" aria-labelledby="sct-${sc.id}"><p class="sc-n">Scene ${i + 1} of ${N}</p><h2 class="sc-title" id="sct-${sc.id}">${esc(sc.title)}</h2>${body}<p class="sc-cap">${inlineHtml(sc.caption, ctx)}</p></section>`;
+    if (sc.kind === 'numbers') body = `<ul class="sc-numbers">${sc.numbers.map(x => `<li ${a()}><b>${esc(x.n)}</b> <span>${inlineHtml(x.text, ctx)}</span></li>`).join('')}</ul>` + (sc.small ? `<p class="sc-src">${inlineHtml(sc.small, ctx)}</p>` : '');
+    if (sc.kind === 'credits') body = `<p class="a sc-big" style="--i:0">${facts.length} facts. ${sources.length} sources. ${primaryShare}% primary.</p><ul class="sc-credits">${sc.lines.map(l => `<li ${a()}>${inlineHtml(l, ctx)}</li>`).join('')}<li class="sc-voice">${esc(sc.voice_line)}</li><li ${a()}>${esc(sc.last_line)}</li></ul>`;
+    return `<section class="scene k-${sc.kind}" id="scene-${sc.id}" data-seconds="${sc.seconds}" aria-labelledby="sct-${sc.id}"><p class="sc-n">Scene ${i + 1} of ${N}</p><h2 class="sc-title" id="sct-${sc.id}">${esc(sc.title)}</h2>${body}${sc.caption ? `<p class="sc-cap">${inlineHtml(sc.caption, ctx)}</p>` : ''}</section>`;
   };
   const sceneMd = (sc, i, ctx) => {
     let body = '';
@@ -275,9 +275,9 @@ if (video) {
     if (sc.kind === 'quote') body = sc.quotes.map(q => `> ${q.quote}\n>\n> ${q.by}${inlineMd(` [f:${q.fact}]`, ctx)}`).join('\n\n');
     if (sc.kind === 'names') body = sc.names.join(', ') + inlineMd(` [f:${sc.names_fact}]`, ctx);
     if (sc.kind === 'values') body = sc.values.map(([l, r]) => `- **${l}** over ${r}`).join('\n') + inlineMd(`\n\nThe words of the Manifesto [f:${sc.values_fact}]`, ctx);
-    if (sc.kind === 'numbers') body = sc.numbers.map(x => `- **${x.n}** ${inlineMd(x.text, ctx)}`).join('\n');
-    if (sc.kind === 'credits') body = `${facts.length} facts. ${sources.length} sources. ${primaryShare}% primary.`;
-    return `## Scene ${i + 1}: ${sc.title}\n\n${body ? body + '\n\n' : ''}${inlineMd(sc.caption, ctx)}`;
+    if (sc.kind === 'numbers') body = sc.numbers.map(x => `- **${x.n}** ${inlineMd(x.text, ctx)}`).join('\n') + (sc.small ? '\n\n' + inlineMd(sc.small, ctx) : '');
+    if (sc.kind === 'credits') body = `${facts.length} facts. ${sources.length} sources. ${primaryShare}% primary.\n\n` + [...sc.lines, sc.voice_line + ' (Only if you turn the voice on.)', sc.last_line].map(l => `- ${inlineMd(l, ctx)}`).join('\n');
+    return `## Scene ${i + 1}: ${sc.title}\n\n${body}${body && sc.caption ? '\n\n' : ''}${sc.caption ? inlineMd(sc.caption, ctx) : ''}`;
   };
   const total = video.scenes.reduce((n, sc) => n + sc.seconds, 0);
   // rendered through one raw block so the cite numbers run across the scenes in order

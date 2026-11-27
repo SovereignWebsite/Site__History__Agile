@@ -14,7 +14,7 @@ Success brought an industry, and the sharpest critics were the authors themselve
 
 Today the certifying bodies count their holders in the millions [30] [31], the Agile Alliance has become part of the Project Management Institute [32], and the Manifesto's 25th anniversary in February 2026 was spent asking what AI does to all of it [33] [34].
 
-**[Watch the story](https://agile.history.sovereignweb.site/story/)**: 13 scenes, about two minutes, played in your browser, with a transcript.
+**[Watch the story](https://agile.history.sovereignweb.site/story/)**: 15 scenes, about two minutes, played in your browser, with a transcript.
 
 ## The eras
 

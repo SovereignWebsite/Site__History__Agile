@@ -21,4 +21,4 @@ For the next session that keeps this site. Nothing secret is in this file.
 - No design round and no synthetic user run has been made.
 
 ## The story page (added 27 Nov, at Dinis's word relayed by c.maestro)
-- `/story/` plays `site/data/video.json` in the browser (no rendered video). A quote on screen must be an exact part of its fact's quote; the build refuses it otherwise. studio.c was asked, through c.conductor, to review storyboard and pacing; its answer was not in when this was written.
+- `/story/` plays `site/data/video.json` in the browser (no rendered video). A quote on screen must be an exact part of its fact's quote; the build refuses it otherwise. studio.c was asked, through c.conductor, to review storyboard and pacing; it reviewed the first cut the same day and the scenes were recut to its notes (about three words a second, one quote per screen, 0.7 s of rest between scenes).

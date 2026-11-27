@@ -145,8 +145,13 @@ body.story main{max-width:60rem}
 .story.staged .scene:not(.on){display:none}
 @media (max-width:640px){.story.staged .stage{aspect-ratio:auto;min-height:32rem}.player button{flex:1 1 22%;padding:.45rem .4rem}}
 @media (prefers-reduced-motion:no-preference){
- .story.staged:not(.paused) .scene.on .a{opacity:0;transform:translateY(.6rem);animation:sc-in .6s ease-out forwards;animation-delay:calc(.35s + var(--i) * .45s)}
- .story.staged:not(.paused) .scene.on .sc-title{animation:sc-in .5s ease-out both}
- .story.staged:not(.paused) .scene.on .sc-cap{opacity:0;animation:sc-in .8s ease-out forwards;animation-delay:1.2s}
+ /* about 0.7 s of stillness at each change; the title comes up just before the body (studio.c's pacing notes) */
+ .story.staged:not(.paused) .scene.on .sc-n,.story.staged:not(.paused) .scene.on .sc-title{opacity:0;animation:sc-in .5s ease-out .7s forwards}
+ .story.staged:not(.paused) .scene.on .a,.story.staged:not(.paused) .scene.on .sc-src{opacity:0;animation:sc-in .6s ease-out forwards;animation-delay:calc(1.05s + var(--i,0) * .4s)}
+ .story.staged:not(.paused) .scene.on .sc-cap{opacity:0;animation:sc-in .8s ease-out 2s forwards}
 }
 @keyframes sc-in{from{opacity:0;transform:translateY(.6rem)}to{opacity:1;transform:none}}
+.sc-credits{display:grid;gap:.4rem;margin-top:1rem!important;font-size:clamp(.95rem,2.2vw,1.2rem)}
+/* #story, not .story: the page's body carries the class story too */
+.sc-voice{display:none}#story.voice-on .sc-voice,#story:not(.staged) .sc-voice{display:list-item}
+.scene.k-quote .sc-title{font-size:clamp(1.3rem,3.6vw,2rem);color:var(--sc-accent)}

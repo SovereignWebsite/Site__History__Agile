@@ -15,12 +15,17 @@
     var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var total = scenes.reduce(function (n, s) { return n + (+s.dataset.seconds); }, 0);
     function before(k) { var n = 0; for (var j = 0; j < k; j++) n += +scenes[j].dataset.seconds; return n; }
+    var speaking = false, due = false;
     function say() {
-      if (!window.speechSynthesis) return; speechSynthesis.cancel();
+      if (!window.speechSynthesis) return; speechSynthesis.cancel(); speaking = false;
       if (!voice.checked) return;
       var c = scenes[i].cloneNode(true); Array.prototype.forEach.call(c.querySelectorAll('sup,.sc-n'), function (x) { x.remove(); });
-      var u = new SpeechSynthesisUtterance(c.textContent.replace(/\s+/g, ' ')); u.lang = 'en-GB'; speechSynthesis.speak(u);
+      var u = new SpeechSynthesisUtterance(c.textContent.replace(/\s+/g, ' ')); u.lang = 'en-GB';
+      // With the voice on, the scene waits for the speech to end, then rests 0.7 s (studio.c's note).
+      u.onend = u.onerror = function () { speaking = false; if (due && playing) { due = false; setTimeout(function () { if (playing) advance(); }, 700); } };
+      speaking = true; speechSynthesis.speak(u);
     }
+    function advance() { if (i === scenes.length - 1) { stop(); fill.style.width = '100%'; return; } show(i + 1, true); arm(scenes[i].dataset.seconds * 1000); }
     function show(k, speak) {
       i = Math.max(0, Math.min(scenes.length - 1, k));
       scenes.forEach(function (s, j) { s.classList.toggle('on', j === i); });
@@ -29,7 +34,7 @@
       if (speak) say();
     }
     function stop() { playing = false; clearTimeout(timer); st.classList.add('paused'); play.textContent = 'Play'; if (window.speechSynthesis) speechSynthesis.cancel(); show(i); }
-    function arm(ms) { left = ms; started = Date.now(); clearTimeout(timer); timer = setTimeout(function () { if (i === scenes.length - 1) { stop(); fill.style.width = '100%'; return; } show(i + 1, true); arm(scenes[i].dataset.seconds * 1000); }, ms); }
+    function arm(ms) { left = ms; started = Date.now(); clearTimeout(timer); due = false; timer = setTimeout(function () { if (speaking) { due = true; return; } advance(); }, ms); }
     function start() {
       if (!st.classList.contains('staged')) stage(true);
       if (i === scenes.length - 1 && fill.style.width === '100%') show(0);
@@ -43,7 +48,7 @@
     document.getElementById('st-prev').addEventListener('click', function () { go(-1); });
     document.getElementById('st-next').addEventListener('click', function () { go(1); });
     all.addEventListener('click', function () { stage(!st.classList.contains('staged')); });
-    voice.addEventListener('change', function () { if (playing) say(); else if (window.speechSynthesis) speechSynthesis.cancel(); });
+    voice.addEventListener('change', function () { st.classList.toggle('voice-on', voice.checked); if (playing) say(); else if (window.speechSynthesis) speechSynthesis.cancel(); });
     st.addEventListener('keydown', function (e) {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'A') return;
       if (e.key === 'ArrowRight') { go(1); e.preventDefault(); }

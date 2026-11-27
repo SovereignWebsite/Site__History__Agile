@@ -154,7 +154,7 @@ This file is for AI agents and the people using them. The site is https://agile.
 - [Velocity 2009](https://agile.history.sovereignweb.site/events/velocity-2009/): Conference at which Allspaw and Hammond gave the Flickr talk.
 - [What is disputed](https://agile.history.sovereignweb.site/disputed/): Where the record is contested: famous quotes that are paraphrased, attributions that are argued over, studies that were challenged.
 - [Sources](https://agile.history.sovereignweb.site/sources/): The 73 sources behind the 150 facts: 59 primary, 14 secondary.
-- [The story of Agile, in two minutes](https://agile.history.sovereignweb.site/story/): The history of Agile as a short story that plays in your browser: thirteen scenes, each resting on sourced facts, with a full text transcript.
+- [The story of Agile, in two minutes](https://agile.history.sovereignweb.site/story/): The history of Agile as a short story that plays in your browser: fifteen scenes, each resting on sourced facts, with a full text transcript.
 - [Connect the dots](https://agile.history.sovereignweb.site/connect/): Where the history of Agile meets the history of open source: the people, tools and ideas the two share, each connection sourced on both sides.
 - [Start here](https://agile.history.sovereignweb.site/start/): For whoever keeps this site: where the files are, how to correct a fact, how to add one, and what the checks refuse.
 - [Use this site with your AI](https://agile.history.sovereignweb.site/agents/): For AI agents and the people using them: the data files, the rule for quoting, and how to propose a correction.
