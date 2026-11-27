@@ -19,3 +19,6 @@ For the next session that keeps this site. Nothing secret is in this file.
 - The facts gate in CI (needs Dinis's yes to change `.github/`).
 - Facts marked in `docs/research/NOT-FOUND.md`; the original Chicago Sun-Times interview of 1 June 2001; PMI's and the Agile Alliance's own pages.
 - No design round and no synthetic user run has been made.
+
+## The story page (added 27 Nov, at Dinis's word relayed by c.maestro)
+- `/story/` plays `site/data/video.json` in the browser (no rendered video). A quote on screen must be an exact part of its fact's quote; the build refuses it otherwise. studio.c was asked, through c.conductor, to review storyboard and pacing; its answer was not in when this was written.

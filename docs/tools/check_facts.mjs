@@ -41,6 +41,8 @@ for (const f of facts.facts) {
   if (f.disputed && !(f.disputed.what && Array.isArray(f.disputed.positions) && f.disputed.positions.length)) E(id, 'disputed needs what and positions[]');
 }
 // every [f:id] in story.json must exist
+const video = existsSync('site/data/video.json') ? J('site/data/video.json') : null;
+if (video) { for (const m of JSON.stringify(video).matchAll(/\[f:([a-z0-9-]+)\]/g)) if (!ids.has(m[1])) E('video.json', `[f:${m[1]}] is not a fact`); for (const sc of video.scenes) for (const q of sc.quotes || []) if (!ids.has(q.fact)) E('video.json', `scene ${sc.id}: no fact ${q.fact}`); if (/\u2014/.test(JSON.stringify(video))) E('video.json', 'em dash'); }
 const refs = [...JSON.stringify(story).matchAll(/\[f:([a-z0-9-]+)\]/g)].map(m => m[1]);
 for (const r of refs) if (!ids.has(r)) E('story.json', `[f:${r}] is not a fact`);
 for (const th of story.threads || []) for (const st of th.steps || []) if (!ids.has(st.fact)) E('story.json', `thread ${th.id} step fact "${st.fact}" is not a fact`);

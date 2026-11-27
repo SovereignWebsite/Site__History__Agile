@@ -7,6 +7,7 @@ import { dirname, join } from 'node:path';
 const J = p => JSON.parse(readFileSync(p, 'utf8'));
 const cfg = J('site/data/site.json'), story = J('site/data/story.json'), facts = J('site/data/facts.json').facts;
 const entities = J('site/data/entities.json').entities;
+const video = existsSync('site/data/video.json') ? J('site/data/video.json') : null;
 const bridge = existsSync('site/data/bridge.json') ? J('site/data/bridge.json') : null;
 const notFound = existsSync('docs/research/NOT-FOUND.md') ? readFileSync('docs/research/NOT-FOUND.md', 'utf8') : '';
 const F = Object.fromEntries(facts.map(f => [f.id, f]));
@@ -77,6 +78,7 @@ function renderBlocks(blocks, ctx, md) {
     else if (b.t === 'facts') out.push(md ? b.ids.map(id => factMd(F[id], ctx)).join('\n') : `<div class="facts">${b.ids.map(id => factHtml(F[id], ctx)).join('\n')}</div>`);
     else if (b.t === 'steps') out.push(md ? b.steps.map((s, i) => factMd(F[s.fact], ctx, { step: `Step ${i + 1}. ${s.text}` })).join('\n') : `<ol class="steps">${b.steps.map(s => `<li>${factHtml(F[s.fact], ctx, { step: s.text })}</li>`).join('\n')}</ol>`);
     else if (b.t === 'raw') out.push(md ? b.md : b.html);
+    else if (b.t === 'fn') out.push(md ? b.md(ctx) : b.html(ctx));
   }
   return out.join(md ? '\n\n' : '\n');
 }
@@ -91,6 +93,7 @@ function citesMd(ctx) {
 
 // ---------- the page shell
 const NAV = [['/', 'Home'], ['/timeline/', 'Timeline'], ['/eras/', 'Eras'], ['/threads/', 'How it evolved'], ['/people/', 'People'], ['/organisations/', 'Organisations'], ['/documents/', 'Documents'], ['/disputed/', 'What is disputed'], ['/sources/', 'Sources'], ['/connect/', 'Connect the dots']];
+if (video) NAV.splice(1, 0, ['/story/', 'Story']);
 const chooser = `<details class="chooser"><summary>Choose a design</summary><div class="chooser-panel"><ul class="cards">${DESIGNS.map(([n, name, d]) => `<li><a href="/designs/${n}.html"><span class="swatch d${n}" aria-hidden="true">Aa</span><strong>${n}. ${name}</strong><span>${d}</span></a></li>`).join('')}</ul><p class="all"><a href="/designs/">All five, side by side</a></p></div></details>`;
 const family = `<details class="family-credit"><summary><span aria-hidden="true">⋮</span><span class="vh">Sovereign Website</span></summary><ul><li><a href="/start/">Start here</a></li><li><a href="/agents/">Use with your AI</a></li><li class="family-gap"><a href="/admin/">How this site was made</a></li><li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li><li><a href="https://sovereignwebsite.org/">Principles</a></li><li><a href="https://sovereignwebsite.site/">Hosted</a></li><li><a href="https://hub.sovereignweb.site/">Hub</a></li><li><a href="https://agents.sovereignweb.site/">Agents</a></li><li><a href="https://vault.sovereignwebsite.site/">Vault</a></li><li><a href="https://agenticcells.ai/">AgentiCCells</a></li><li><a href="https://riskmandate.ai/">RiskMandate</a></li><li><a href="https://newsroom.sgit.ai/">Newsroom</a></li></ul></details>`;
 const pages = [];
@@ -180,6 +183,7 @@ const span = e => !(e.from || e.to) ? '' : e.from === e.to ? `${e.from}` : `${e.
 function homeBlocks() {
   return [
     ...story.site.one_screen.map(text => ({ t: 'p', text, cls: 'story' })),
+    video ? { t: 'p', text: `**[[Watch the story|/story/]]**: ${video.scenes.length} scenes, about two minutes, played in your browser, with a transcript.`, cls: 'watch' } : null,
     { t: 'h2', text: 'The eras' },
     cardList(story.eras.map(e => ({ href: `/eras/${e.id}/`, title: e.title, meta: span(e), text: `${eraFacts(e.id).length} facts` }))),
     { t: 'h2', text: 'How it evolved' },
@@ -248,6 +252,40 @@ for (const [type, label, one] of TYPES) {
   page({ path: 'sources/', title: 'Sources', summary: `The ${sources.length} sources behind the ${facts.length} facts: ${np} primary, ${sources.length - np} secondary.`, lead: `The ${sources.length} sources behind the ${facts.length} facts, oldest first. Each was fetched and read on the date shown, and every quote on this site was checked, word for word, against the text that was read.`, blocks: [
     { t: 'h2', text: `Primary sources (${np})`, id: 'primary' }, { t: 'p', text: 'The document itself, the speech, the press release, the archive, the person\'s own post.' }, sec('primary'),
     { t: 'h2', text: `Secondary sources (${sources.length - np})`, id: 'secondary' }, { t: 'p', text: 'Reporting, books and encyclopaedias, used where the primary record could not be read. A newspaper that quotes someone is the record of the words, not proof of what they describe.' }, sec('secondary')] });
+}
+// the story: timed scenes played in the browser, every beat citing its facts
+if (video) {
+  const nq = t => t.normalize('NFKC').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
+  const N = video.scenes.length;
+  const sceneHtml = (sc, i, ctx) => {
+    let k = 0; const a = () => `class="a" style="--i:${k++}"`;
+    let body = '';
+    if (sc.kind === 'years') body = `<ol class="sc-years">${sc.items.map(it => `<li ${a()}><b>${esc(it.year)}</b> <span>${inlineHtml(it.text, ctx)}</span></li>`).join('')}</ol>`;
+    if (sc.kind === 'quote') body = sc.quotes.map(q => { const f = F[q.fact]; if (!f) throw new Error(`video: no fact ${q.fact}`); if (!nq(f.quote).includes(nq(q.quote))) throw new Error(`video: the quote shown in scene ${sc.id} is not part of fact ${q.fact}`);
+      return `<blockquote ${a()} cite="${esc(f.source.url)}"><p>${esc(q.quote)}</p><footer>${esc(q.by)}${inlineHtml(` [f:${q.fact}]`, ctx)}</footer></blockquote>`; }).join('');
+    if (sc.kind === 'names') body = `<ul class="sc-names">${sc.names.map(n => { if (!nq(F[sc.names_fact].quote).includes(nq(n))) throw new Error(`video: ${n} is not in ${sc.names_fact}`); return `<li ${a()}>${esc(n)}</li>`; }).join('')}</ul><p class="sc-src">${inlineHtml(`The seventeen names on the Manifesto [f:${sc.names_fact}]`, ctx)}</p>`;
+    if (sc.kind === 'values') body = `<ul class="sc-values">${sc.values.map(([l, r]) => { for (const x of [l, r]) if (!nq(F[sc.values_fact].quote).includes(nq(x))) throw new Error(`video: "${x}" is not in ${sc.values_fact}`); return `<li ${a()}><b>${esc(l)}</b> <i>over</i> <span>${esc(r)}</span></li>`; }).join('')}</ul><p class="sc-src">${inlineHtml(`The words of the Manifesto [f:${sc.values_fact}]`, ctx)}</p>`;
+    if (sc.kind === 'numbers') body = `<ul class="sc-numbers">${sc.numbers.map(x => `<li ${a()}><b>${esc(x.n)}</b> <span>${inlineHtml(x.text, ctx)}</span></li>`).join('')}</ul>`;
+    if (sc.kind === 'credits') body = `<p class="a sc-big" style="--i:0">${facts.length} facts. ${sources.length} sources. ${primaryShare}% primary.</p>`;
+    return `<section class="scene k-${sc.kind}" id="scene-${sc.id}" data-seconds="${sc.seconds}" aria-labelledby="sct-${sc.id}"><p class="sc-n">Scene ${i + 1} of ${N}</p><h2 class="sc-title" id="sct-${sc.id}">${esc(sc.title)}</h2>${body}<p class="sc-cap">${inlineHtml(sc.caption, ctx)}</p></section>`;
+  };
+  const sceneMd = (sc, i, ctx) => {
+    let body = '';
+    if (sc.kind === 'years') body = sc.items.map(it => `- **${it.year}**: ${inlineMd(it.text, ctx)}`).join('\n');
+    if (sc.kind === 'quote') body = sc.quotes.map(q => `> ${q.quote}\n>\n> ${q.by}${inlineMd(` [f:${q.fact}]`, ctx)}`).join('\n\n');
+    if (sc.kind === 'names') body = sc.names.join(', ') + inlineMd(` [f:${sc.names_fact}]`, ctx);
+    if (sc.kind === 'values') body = sc.values.map(([l, r]) => `- **${l}** over ${r}`).join('\n') + inlineMd(`\n\nThe words of the Manifesto [f:${sc.values_fact}]`, ctx);
+    if (sc.kind === 'numbers') body = sc.numbers.map(x => `- **${x.n}** ${inlineMd(x.text, ctx)}`).join('\n');
+    if (sc.kind === 'credits') body = `${facts.length} facts. ${sources.length} sources. ${primaryShare}% primary.`;
+    return `## Scene ${i + 1}: ${sc.title}\n\n${body ? body + '\n\n' : ''}${inlineMd(sc.caption, ctx)}`;
+  };
+  const total = video.scenes.reduce((n, sc) => n + sc.seconds, 0);
+  // rendered through one raw block so the cite numbers run across the scenes in order
+  const holder = { t: 'story' };
+  page({ path: 'story/', title: video.title, summary: video.summary, bodyClass: 'story',
+    lead: `${N} scenes, about ${Math.round(total / 60)} minutes. It plays in your browser: nothing is a recorded video, and every scene is text you can read, select and check. Each number leads to the source.`,
+    blocks: [{ t: 'fn', html: ctx => `<div class="story" id="story"><div class="player" role="group" aria-label="Story player"><button type="button" id="st-play">Play</button><button type="button" id="st-prev">Previous</button><button type="button" id="st-next">Next</button><button type="button" id="st-all">All scenes as text</button><label class="st-voice"><input type="checkbox" id="st-voice"> Read aloud (voice made by AI: your browser's own speech)</label><p id="st-pos" role="status" aria-live="polite">${N} scenes</p><div class="st-bar" aria-hidden="true"><span id="st-fill"></span></div></div><div class="stage" id="stage">${video.scenes.map((sc, i) => sceneHtml(sc, i, ctx)).join('\n')}</div></div>`, md: ctx => video.scenes.map((sc, i) => sceneMd(sc, i, ctx)).join('\n\n') },
+      { t: 'h2', text: 'About this story' }, { t: 'ul', items: ['The scenes above are the transcript: with the player or without it, the words are the same. Use Play, or step through with the Previous and Next buttons or the left and right arrow keys; the space bar plays and pauses when the player has focus.', 'If your device asks for reduced motion, nothing moves and nothing advances by itself.', 'No presenter, no real person\'s likeness and no recorded voice. The optional read-aloud uses the speech built into your own browser: a voice made by AI, off unless you turn it on.', 'A quote on screen is an exact part of the quote in the fact it cites; the build refuses it otherwise. The scenes are data: [[data/video.json|/data/video.json]].'] }] });
 }
 // connect the dots
 {
