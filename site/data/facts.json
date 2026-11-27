@@ -1,0 +1,4979 @@
+{
+ "facts": [
+  {
+   "id": "iid-roots-shewhart-1930s",
+   "claim": "Larman and Basili trace iterative and incremental development (IID) back to the 1930s work of Walter Shewhart at Bell Labs.",
+   "quote": "IID grew from the 1930s work of Walter Shewhart,1 a quality expert at Bell Labs who proposed a series of short “plan-do-study-act” (PDSA) cycles for quality improvement.",
+   "quote_status": "verified",
+   "date": "1930",
+   "era": "iterative-roots",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "craig-larman",
+    "victor-basili"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "larman-basili-2003-paper"
+   ],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "note": "The source says \"the 1930s\"; the date field holds the first year of that decade. The \"1\" after Shewhart is the source's footnote number.",
+   "disputed": null
+  },
+  {
+   "id": "incremental-development-1957",
+   "claim": "Gerald Weinberg recalled, in a personal communication quoted by Larman and Basili, that his team was doing incremental development as early as 1957 in Los Angeles.",
+   "quote": "We were doing incremental development as early as 1957, in Los Angeles, under the direction of Bernie Dimsdale [at IBM’s Service Bureau Corporation].",
+   "quote_status": "verified",
+   "date": "1957",
+   "era": "iterative-roots",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "gerald-weinberg",
+    "craig-larman",
+    "victor-basili"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "larman-basili-2003-paper"
+   ],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "note": "A recollection reported decades later, not a contemporary record.",
+   "disputed": null
+  },
+  {
+   "id": "royce-1970-risky",
+   "claim": "In his 1970 paper Winston Royce drew the simple sequence of phases, said he believed in the concept, and then called that implementation risky and failure-prone.",
+   "quote": "I believe in this concept, but the implementation described above is risky and invites failure.",
+   "quote_status": "verified",
+   "date": "1970-08",
+   "era": "iterative-roots",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "winston-royce"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "royce-1970-paper"
+   ],
+   "source": {
+    "id": "royce-1970",
+    "url": "https://www.praxisframework.org/files/royce1970.pdf",
+    "title": "Managing the Development of Large Software Systems",
+    "publisher": "IEEE WESCON (copy hosted by praxisframework.org)",
+    "author": "Winston W. Royce",
+    "type": "primary",
+    "kind": "document",
+    "published": "1970-08",
+    "read": "2026-11-27"
+   },
+   "note": "The saved text is OCR of a scan of the IEEE WESCON reprint, hosted by praxisframework.org (a USC host did not answer); it has OCR errors, for example the author appears as \"Rovce\". The word \"waterfall\" does not appear in the saved text of the paper (a search of imperfect OCR text, so not proof for the printed original).",
+   "disputed": null
+  },
+  {
+   "id": "royce-1970-do-it-twice",
+   "claim": "Royce recommended that a program developed for the first time be built twice, so that the version delivered to the customer is in effect the second one.",
+   "quote": "If the computer program in question is being developed for the first time, arrange matters so that the version finally delivered to the customer for operational deployment is actually the second version insofar as critical design/operations areas are concerned.",
+   "quote_status": "verified",
+   "date": "1970-08",
+   "era": "iterative-roots",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "winston-royce"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "royce-1970-paper"
+   ],
+   "source": {
+    "id": "royce-1970",
+    "url": "https://www.praxisframework.org/files/royce1970.pdf",
+    "title": "Managing the Development of Large Software Systems",
+    "publisher": "IEEE WESCON (copy hosted by praxisframework.org)",
+    "author": "Winston W. Royce",
+    "type": "primary",
+    "kind": "document",
+    "published": "1970-08",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "boehm-spiral-1985",
+   "claim": "Larman and Basili call Barry Boehm's paper on the spiral model a 1985 landmark for iterative development, while noting that it is more often cited as 1986.",
+   "quote": "A 1985 landmark in IID publications was Barry Boehm’s “A Spiral Model of Software Development and Enhancement,” (although the more frequent citation date is 1986).",
+   "quote_status": "verified",
+   "date": "1985",
+   "era": "iterative-roots",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "barry-boehm",
+    "craig-larman",
+    "victor-basili"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "larman-basili-2003-paper"
+   ],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "note": "No copy of Boehm's own paper could be fetched (three university hosts refused or did not answer), so this rests on a secondary source. The publication year is given as 1985 or 1986 depending on the edition cited.",
+   "disputed": null
+  },
+  {
+   "id": "takeuchi-nonaka-1986",
+   "claim": "In January 1986 Hirotaka Takeuchi and Ikujiro Nonaka wrote in Harvard Business Review that winning at new product development now also took speed and flexibility.",
+   "quote": "The rules of the game in new product development are changing. Many companies have discovered that it takes more than the accepted basics of high quality, low cost, and differentiation to excel in today’s competitive market. It also takes speed and flexibility.",
+   "quote_status": "verified",
+   "date": "1986-01",
+   "era": "iterative-roots",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "hirotaka-takeuchi",
+    "ikujiro-nonaka"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "new-new-product-development-game"
+   ],
+   "source": {
+    "id": "hbr-new-new",
+    "url": "https://hbr.org/1986/01/the-new-new-product-development-game",
+    "title": "The New New Product Development Game",
+    "publisher": "Harvard Business Review",
+    "author": "Hirotaka Takeuchi and Ikujiro Nonaka",
+    "type": "primary",
+    "kind": "document",
+    "published": "1986-01",
+    "read": "2026-11-27"
+   },
+   "note": "Only the opening of the article is readable on hbr.org without a subscription; the article's rugby image is therefore not quoted here.",
+   "disputed": null
+  },
+  {
+   "id": "dsdm-rad-1994",
+   "claim": "In January 1994 sixteen rapid application development practitioners met in the UK, drawing on James Martin's RAD teaching, and their process definition became the Dynamic Systems Development Method (DSDM).",
+   "quote": "In January 1994, a group of 16 rapid application development (RAD) practitioners met in the UK to discuss the definition of a standard iterative process to support RAD development. The group drew inspiration from James Martin’s RAD teachings. [...] The RAD group’s process definition would eventually become the Dynamic Systems Development Method (DSDM)",
+   "quote_status": "verified",
+   "date": "1994-01",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "craig-larman",
+    "victor-basili"
+   ],
+   "organisations": [
+    "dsdm-consortium"
+   ],
+   "events": [],
+   "documents": [
+    "larman-basili-2003-paper"
+   ],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "note": "Secondary: the DSDM body's own history page (agilebusiness.org) could not be found at the addresses tried.",
+   "disputed": null
+  },
+  {
+   "id": "scrum-oopsla-1995",
+   "claim": "Ken Schwaber and Jeff Sutherland say they developed Scrum in the early 1990s and first presented it together at the OOPSLA conference in 1995.",
+   "quote": "We developed Scrum in the early 1990s. [...] Ken Schwaber and Jeff Sutherland first co-presented Scrum at the OOPSLA Conference in 1995.",
+   "quote_status": "verified",
+   "date": "1995",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [
+    "oopsla-1995"
+   ],
+   "documents": [
+    "scrum-guide"
+   ],
+   "source": {
+    "id": "scrum-guide-2020",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)",
+    "publisher": "scrumguides.org",
+    "author": "Ken Schwaber and Jeff Sutherland",
+    "type": "primary",
+    "kind": "document",
+    "published": "2020",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "scrum-1995-named-after-rugby",
+   "claim": "Schwaber's paper names the method after the scrum in rugby and credits Takeuchi and Nonaka's 1986 article for the term.",
+   "quote": "We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby",
+   "quote_status": "verified",
+   "date": "1995",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "ken-schwaber",
+    "hirotaka-takeuchi",
+    "ikujiro-nonaka"
+   ],
+   "organisations": [],
+   "events": [
+    "oopsla-1995"
+   ],
+   "documents": [
+    "scrum-1995-paper",
+    "new-new-product-development-game"
+   ],
+   "source": {
+    "id": "schwaber-scrum-1995",
+    "url": "http://www.jeffsutherland.org/oopsla/schwapub.pdf",
+    "title": "SCRUM Development Process",
+    "publisher": "Advanced Development Methods (copy hosted by jeffsutherland.org)",
+    "author": "Ken Schwaber",
+    "type": "primary",
+    "kind": "document",
+    "published": "1995",
+    "read": "2026-11-27"
+   },
+   "note": "The saved copy, hosted on jeffsutherland.org, lists a 1996 web page among its references, so it is a slightly later revision of the paper presented at OOPSLA 1995.",
+   "disputed": null
+  },
+  {
+   "id": "scrum-1995-unpredictable-process",
+   "claim": "The paper's abstract says Scrum assumes that systems development is an unpredictable, complicated process that can only be roughly described.",
+   "quote": "SCRUM assumes that the systems development process is an unpredictable, complicated process that can only be roughly described as an overall progression.",
+   "quote_status": "verified",
+   "date": "1995",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "ken-schwaber"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-1995-paper"
+   ],
+   "source": {
+    "id": "schwaber-scrum-1995",
+    "url": "http://www.jeffsutherland.org/oopsla/schwapub.pdf",
+    "title": "SCRUM Development Process",
+    "publisher": "Advanced Development Methods (copy hosted by jeffsutherland.org)",
+    "author": "Ken Schwaber",
+    "type": "primary",
+    "kind": "document",
+    "published": "1995",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "wiki-1995-cunningham",
+   "claim": "Ward Cunningham confirmed to a lexicographer that he first applied the word \"wiki\" to web software in 1995.",
+   "quote": "In 1995? Yes. I wrote similar programs earlier but they did not run on the web and they were not called wiki.",
+   "quote_status": "verified",
+   "date": "1995",
+   "era": "lightweight-methods",
+   "threads": [
+    "bridge-open-source",
+    "methods-before-2001"
+   ],
+   "people": [
+    "ward-cunningham"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "wikiwikiweb"
+   ],
+   "source": {
+    "id": "c2-etymology",
+    "url": "http://c2.com/doc/etymology.html",
+    "title": "Etymology of Wiki",
+    "publisher": "c2.com",
+    "author": "Ward Cunningham",
+    "type": "primary",
+    "kind": "own-post",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "xp-roots-beck-cunningham",
+   "claim": "Martin Fowler wrote in 2000 that Extreme Programming grew out of the Smalltalk community and the collaboration of Kent Beck and Ward Cunningham in the late 1980s.",
+   "quote": "The roots of XP lie in the Smalltalk community, and in particular the close collaboration of Kent Beck and Ward Cunningham in the late 1980's.",
+   "quote_status": "verified",
+   "date": "2000-07",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "kent-beck",
+    "ward-cunningham",
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "the-new-methodology"
+   ],
+   "source": {
+    "id": "fowler-new-methodology-original",
+    "url": "https://martinfowler.com/articles/newMethodologyOriginal.html",
+    "title": "The New Methodology (Original)",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2000-07-21",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "xp-first-project-1996",
+   "claim": "The extremeprogramming.org introduction dates the start of the first Extreme Programming project to 6 March 1996.",
+   "quote": "The first Extreme Programming project was started March 6, 1996.",
+   "quote_status": "verified",
+   "date": "1996-03-06",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [
+    "c3-project"
+   ],
+   "documents": [],
+   "source": {
+    "id": "xp-org",
+    "url": "http://www.extremeprogramming.org/",
+    "title": "Extreme Programming: A gentle introduction",
+    "publisher": "extremeprogramming.org",
+    "author": "Don Wells",
+    "type": "secondary",
+    "kind": "own-post",
+    "published": "2013-10-08",
+    "read": "2026-11-27"
+   },
+   "note": "The site is by Don Wells, not by Kent Beck; the exact day is given only here among the sources read. Fowler and Larman and Basili give the year 1996.",
+   "disputed": null
+  },
+  {
+   "id": "xp-c3-1996",
+   "claim": "Fowler, who consulted on the Chrysler C3 payroll project, wrote that it was restarted under Kent Beck's lead in 1996 and first brought together the practices that became Extreme Programming.",
+   "quote": "was restarted under Kent Beck's lead in 1996. It was this rebooted project that first pulled together all the practices that became known as Extreme Programming",
+   "quote_status": "verified",
+   "date": "1996",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "kent-beck",
+    "martin-fowler"
+   ],
+   "organisations": [
+    "chrysler"
+   ],
+   "events": [
+    "c3-project"
+   ],
+   "documents": [],
+   "source": {
+    "id": "fowler-c3",
+    "url": "https://martinfowler.com/bliki/C3.html",
+    "title": "C3",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2004-08-03",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "c3-stopped-1999",
+   "claim": "The C3 system went live in 1997 paying about ten thousand people, and new development on it was stopped in 1999.",
+   "quote": "The software went live in 1997 paying around ten thousand people. The project continued, intending to take on a larger proportion of the payroll but new development was stopped in 1999.",
+   "quote_status": "verified",
+   "date": "1999",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [
+    "chrysler"
+   ],
+   "events": [
+    "c3-project"
+   ],
+   "documents": [],
+   "source": {
+    "id": "fowler-c3",
+    "url": "https://martinfowler.com/bliki/C3.html",
+    "title": "C3",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2004-08-03",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "junit-1997",
+   "claim": "According to Fowler, Kent Beck and Erich Gamma wrote the first version of JUnit on a flight to OOPSLA 1997, and it became essential to Extreme Programming and test-driven development.",
+   "quote": "JUnit was born on a flight from Zurich to the 1997 OOPSLA in Atlanta. Kent was flying with Erich Gamma [...] JUnit took off like a rocket - and was essential to supporting the growing movement of Extreme Programming and Test Driven Development.",
+   "quote_status": "verified",
+   "date": "1997",
+   "era": "lightweight-methods",
+   "threads": [
+    "bridge-open-source",
+    "methods-before-2001"
+   ],
+   "people": [
+    "kent-beck",
+    "erich-gamma",
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "junit"
+   ],
+   "source": {
+    "id": "fowler-xunit",
+    "url": "https://martinfowler.com/bliki/Xunit.html",
+    "title": "Xunit",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "secondary",
+    "kind": "own-post",
+    "published": "2006-01-17",
+    "read": "2026-11-27"
+   },
+   "note": "Fowler's account, written in 2006; he says he was one of the first alpha users. No statement by Beck or Gamma themselves was fetched.",
+   "disputed": null
+  },
+  {
+   "id": "raymond-catb-1997",
+   "claim": "The revision history of Eric Raymond's The Cathedral and the Bazaar records its first official presentation on 21 May 1997 at the Linux Kongress.",
+   "quote": "Revision 1.1621 May 1997esr First official presentation at the Linux Kongress.",
+   "quote_status": "verified",
+   "date": "1997-05-21",
+   "era": "lightweight-methods",
+   "threads": [
+    "bridge-open-source"
+   ],
+   "people": [
+    "eric-raymond"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "cathedral-and-bazaar"
+   ],
+   "source": {
+    "id": "catb-index",
+    "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/",
+    "title": "The Cathedral and the Bazaar (version 3.0, title page and revision history)",
+    "publisher": "catb.org",
+    "author": "Eric S. Raymond",
+    "type": "primary",
+    "kind": "document",
+    "published": "2000",
+    "read": "2026-11-27"
+   },
+   "note": "The saved text runs the revision number and date together (\"Revision 1.16\" and \"21 May 1997\"). catb.org answered on the second attempt.",
+   "disputed": null
+  },
+  {
+   "id": "raymond-release-early",
+   "claim": "Raymond's essay made frequent release a rule of open source development, in words now often shortened to \"release early, release often\".",
+   "quote": "7. Release early. Release often. And listen to your customers.",
+   "quote_status": "verified",
+   "date": "1997",
+   "era": "lightweight-methods",
+   "threads": [
+    "bridge-open-source"
+   ],
+   "people": [
+    "eric-raymond"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "cathedral-and-bazaar"
+   ],
+   "source": {
+    "id": "catb-ar01s04",
+    "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s04.html",
+    "title": "The Cathedral and the Bazaar: Release Early, Release Often",
+    "publisher": "catb.org",
+    "author": "Eric S. Raymond",
+    "type": "primary",
+    "kind": "document",
+    "published": "2000",
+    "read": "2026-11-27"
+   },
+   "note": "Quoted from version 3.0 of the essay (2000); the essay was first presented in 1997 (see raymond-catb-1997), and the wording of this rule in the 1997 text was not checked.",
+   "disputed": null
+  },
+  {
+   "id": "crystal-cockburn-1998",
+   "claim": "Alistair Cockburn says he designed the Crystal family of methodologies while working at the Central Bank of Norway, where he helped deliver a project in 1998.",
+   "quote": "In 1998 he helped the Central Bank of Norway successfully deliver a difficult mainframe project [...] He also designed the Crystal family of methodologies while at the Central Bank of Norway.",
+   "quote_status": "verified",
+   "date": "1998",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "alistair-cockburn"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "cockburn-bio",
+    "url": "https://alistaircockburn.com/Bio",
+    "title": "Dr. Alistair Cockburn (biography)",
+    "publisher": "alistaircockburn.com",
+    "author": "Alistair Cockburn",
+    "type": "primary",
+    "kind": "own-post",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "From Cockburn's own biography page; the page gives 1998 for the bank project, not a precise year for Crystal.",
+   "disputed": null
+  },
+  {
+   "id": "xp-explained-1999",
+   "claim": "Kent Beck's book Extreme Programming Explained: Embrace Change was published by Addison-Wesley in 1999.",
+   "quote": "K. Beck, Extreme Programming Explained: Embrace Change, Addison-Wesley, 1999.",
+   "quote_status": "verified",
+   "date": "1999",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "kent-beck"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "xp-explained"
+   ],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "note": "Taken from the reference list of Larman and Basili; the book itself was not fetched.",
+   "disputed": null
+  },
+  {
+   "id": "fdd-1999",
+   "claim": "Feature-Driven Development was published in 1999 as a chapter by Peter Coad and others in Java Modeling in Color with UML.",
+   "quote": "P. Coad et al., “Feature-Driven Development,” in Java Modeling in Color with UML, Prentice Hall, 1999.",
+   "quote_status": "verified",
+   "date": "1999",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "peter-coad",
+    "jeff-de-luca"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "note": "Taken from the reference list of Larman and Basili.",
+   "disputed": null
+  },
+  {
+   "id": "asd-highsmith-2000",
+   "claim": "In July 2000 Fowler described Jim Highsmith's recent book on Adaptive Software Development as coming from a man who had built predictive methodologies and concluded they were profoundly flawed.",
+   "quote": "Jim Highsmith has spent many years working with predictive methodologies. He developed them, installed them, taught them, and has concluded that they are profoundly flawed: particularly for modern businesses. His recent book focuses on the adaptive nature of new methodologies",
+   "quote_status": "verified",
+   "date": "2000-07",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "jim-highsmith",
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "the-new-methodology"
+   ],
+   "source": {
+    "id": "fowler-new-methodology-original",
+    "url": "https://martinfowler.com/articles/newMethodologyOriginal.html",
+    "title": "The New Methodology (Original)",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "secondary",
+    "kind": "own-post",
+    "published": "2000-07-21",
+    "read": "2026-11-27"
+   },
+   "note": "This is Fowler's description of Highsmith's view, not Highsmith's own words.",
+   "disputed": null
+  },
+  {
+   "id": "rogue-river-2000",
+   "claim": "Highsmith wrote that the Snowbird meeting grew out of a gathering of Extreme Programming proponents organised by Kent Beck at the Rogue River Lodge in Oregon in spring 2000.",
+   "quote": "The meeting at Snowbird was incubated at an earlier get together of Extreme Programming proponents, and a few \"outsiders,\" organized by Kent Beck at the Rogue River Lodge in Oregon in the spring of 2000.",
+   "quote_status": "verified",
+   "date": "2000",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001",
+    "the-manifesto"
+   ],
+   "people": [
+    "kent-beck",
+    "jim-highsmith"
+   ],
+   "organisations": [],
+   "events": [
+    "rogue-river-2000"
+   ],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "lightweight-label-2000",
+   "claim": "During 2000 the methods were grouped in articles as \"Light\" or \"Lightweight\" processes, a name Highsmith says nobody really liked.",
+   "quote": "During 2000 a number of articles were written that referenced the category of \"Light\" or \"Lightweight\" processes. [...] In conversations, no one really liked the moniker \"Light\", but it seemed to stick for the time being.",
+   "quote_status": "verified",
+   "date": "2000",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "jim-highsmith"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "cockburn-on-lightweight",
+   "claim": "Cockburn objected before the meeting to being called a lightweight methodologist.",
+   "quote": "I don't mind the methodology being called light in weight, but I'm not sure I want to be referred to as a lightweight attending a lightweight methodologists meeting.",
+   "quote_status": "verified",
+   "date": "2000",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001",
+    "the-manifesto"
+   ],
+   "people": [
+    "alistair-cockburn"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "note": "Quoted by Highsmith in his history page; the date field is the year of the pre-meeting discussion, which ran from September 2000 to February 2001.",
+   "disputed": null
+  },
+  {
+   "id": "martin-email-2000",
+   "claim": "In September 2000 Robert C. Martin of Object Mentor sent the email proposing a meeting of all the lightweight method leaders.",
+   "quote": "In September 2000, Bob Martin from Object Mentor in Chicago, started the next meeting ball rolling with an email; \"I'd like to convene a small (two day) conference in the January to February 2001 timeframe here in Chicago. The purpose of this conference is to get all the lightweight method leaders in one room.",
+   "quote_status": "verified",
+   "date": "2000-09",
+   "era": "lightweight-methods",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "robert-c-martin",
+    "jim-highsmith"
+   ],
+   "organisations": [
+    "object-mentor"
+   ],
+   "events": [],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "snowbird-planned-on-a-wiki",
+   "claim": "The Snowbird meeting was planned on a wiki that Martin set up.",
+   "quote": "Bob set up a Wiki site and the discussions raged.",
+   "quote_status": "verified",
+   "date": "2000",
+   "era": "lightweight-methods",
+   "threads": [
+    "bridge-open-source",
+    "the-manifesto"
+   ],
+   "people": [
+    "robert-c-martin"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "manifesto-history",
+    "wikiwikiweb"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "note": "The source gives no date for the wiki; it falls between the September 2000 email and the February 2001 meeting.",
+   "disputed": null
+  },
+  {
+   "id": "fowler-open-source-2000",
+   "claim": "Fowler's July 2000 survey of the new methodologies had a section on open source, saying much of that community's way of working applied to closed source projects too.",
+   "quote": "However there is a definite way of doing things in the open source community, and much of their approach is as applicable to closed source projects as it is to open source.",
+   "quote_status": "verified",
+   "date": "2000-07",
+   "era": "lightweight-methods",
+   "threads": [
+    "bridge-open-source"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "the-new-methodology"
+   ],
+   "source": {
+    "id": "fowler-new-methodology-original",
+    "url": "https://martinfowler.com/articles/newMethodologyOriginal.html",
+    "title": "The New Methodology (Original)",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2000-07-21",
+    "read": "2026-11-27"
+   },
+   "note": "The open source section is in the original 2000 text; it is no longer in the 2005 revision of the article.",
+   "disputed": null
+  },
+  {
+   "id": "fowler-cites-raymond-2000",
+   "claim": "In the same section Fowler pointed readers to Eric Raymond's The Cathedral and the Bazaar as the most famous description of the open source process.",
+   "quote": "The process for open-source isn't well written up as yet. The most famous paper is Eric Raymond's The Cathedral and the Bazar",
+   "quote_status": "verified",
+   "date": "2000-07",
+   "era": "lightweight-methods",
+   "threads": [
+    "bridge-open-source"
+   ],
+   "people": [
+    "martin-fowler",
+    "eric-raymond"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "the-new-methodology",
+    "cathedral-and-bazaar"
+   ],
+   "source": {
+    "id": "fowler-new-methodology-original",
+    "url": "https://martinfowler.com/articles/newMethodologyOriginal.html",
+    "title": "The New Methodology (Original)",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2000-07-21",
+    "read": "2026-11-27"
+   },
+   "note": "The spelling \"Bazar\" is the source's.",
+   "disputed": null
+  },
+  {
+   "id": "snowbird-meeting-2001",
+   "claim": "From 11 to 13 February 2001 seventeen people met at The Lodge at Snowbird ski resort in Utah.",
+   "quote": "On February 11-13, 2001, at The Lodge at Snowbird ski resort in the Wasatch mountains of Utah, seventeen people met to talk, ski, relax, and try to find common ground",
+   "quote_status": "verified",
+   "date": "2001-02-11",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "jim-highsmith"
+   ],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "snowbird-methods-represented",
+   "claim": "Those present represented Extreme Programming, Scrum, DSDM, Adaptive Software Development, Crystal, Feature-Driven Development and Pragmatic Programming, among others.",
+   "quote": "Representatives from Extreme Programming, SCRUM, DSDM, Adaptive Software Development, Crystal, Feature-Driven Development, Pragmatic Programming, and others sympathetic to the need for an alternative to documentation driven, heavyweight software development processes convened.",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "manifesto-opening",
+   "claim": "The Manifesto opens by saying its authors are uncovering better ways of developing software by doing it and helping others do it.",
+   "quote": "We are uncovering better ways of developing software by doing it and helping others do it.",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "manifesto",
+    "url": "https://agilemanifesto.org/",
+    "title": "Manifesto for Agile Software Development",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "manifesto-four-values",
+   "claim": "The Manifesto states four values, each preferring one thing over another.",
+   "quote": "Individuals and interactions over processes and tools Working software over comprehensive documentation Customer collaboration over contract negotiation Responding to change over following a plan",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "manifesto",
+    "url": "https://agilemanifesto.org/",
+    "title": "Manifesto for Agile Software Development",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "manifesto-items-on-the-right",
+   "claim": "The Manifesto says the things on the right of each value still have value, but less than those on the left.",
+   "quote": "That is, while there is value in the items on the right, we value the items on the left more.",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "manifesto",
+    "url": "https://agilemanifesto.org/",
+    "title": "Manifesto for Agile Software Development",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "manifesto-seventeen-signatories",
+   "claim": "The Manifesto carries seventeen names.",
+   "quote": "Kent Beck Mike Beedle Arie van Bennekum Alistair Cockburn Ward Cunningham Martin Fowler James Grenning Jim Highsmith Andrew Hunt Ron Jeffries Jon Kern Brian Marick Robert C. Martin Steve Mellor Ken Schwaber Jeff Sutherland Dave Thomas",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "kent-beck",
+    "mike-beedle",
+    "arie-van-bennekum",
+    "alistair-cockburn",
+    "ward-cunningham",
+    "martin-fowler",
+    "james-grenning",
+    "jim-highsmith",
+    "andrew-hunt",
+    "ron-jeffries",
+    "jon-kern",
+    "brian-marick",
+    "robert-c-martin",
+    "steve-mellor",
+    "ken-schwaber",
+    "jeff-sutherland",
+    "dave-thomas"
+   ],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "manifesto",
+    "url": "https://agilemanifesto.org/",
+    "title": "Manifesto for Agile Software Development",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "manifesto-freely-copied",
+   "claim": "The Manifesto is copyright of its authors and may be freely copied in any form, but only whole and with its notice.",
+   "quote": "© 2001, the above authors this declaration may be freely copied in any form, but only in its entirety through this notice.",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "bridge-open-source"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "manifesto",
+    "url": "https://agilemanifesto.org/",
+    "title": "Manifesto for Agile Software Development",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "manifesto-site-by-cunningham",
+   "claim": "The Manifesto's website credits its design and artwork to Ward Cunningham.",
+   "quote": "site design and artwork © 2001, Ward Cunningham",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "ward-cunningham"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "manifesto",
+    "url": "https://agilemanifesto.org/",
+    "title": "Manifesto for Agile Software Development",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "manifesto-twelve-principles",
+   "claim": "The Manifesto page links to twelve principles, which begin with satisfying the customer through early and continuous delivery of valuable software.",
+   "quote": "Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "twelve-principles"
+   ],
+   "source": {
+    "id": "manifesto-principles",
+    "url": "https://agilemanifesto.org/principles.html",
+    "title": "Principles behind the Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "note": "The count of twelve is in the link text \"Twelve Principles of Agile Software\" on the Manifesto page; the principles page itself does not number them.",
+   "disputed": null
+  },
+  {
+   "id": "principle-deliver-frequently",
+   "claim": "One principle asks for working software to be delivered every couple of weeks to couple of months, the shorter the better.",
+   "quote": "Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "bridge-open-source"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "twelve-principles"
+   ],
+   "source": {
+    "id": "manifesto-principles",
+    "url": "https://agilemanifesto.org/principles.html",
+    "title": "Principles behind the Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "principle-technical-excellence",
+   "claim": "One principle ties agility to continuous attention to technical excellence and good design.",
+   "quote": "Continuous attention to technical excellence and good design enhances agility.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "critiques-from-the-authors"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "twelve-principles"
+   ],
+   "source": {
+    "id": "manifesto-principles",
+    "url": "https://agilemanifesto.org/principles.html",
+    "title": "Principles behind the Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "principle-self-organising-teams",
+   "claim": "One principle says the best architectures, requirements and designs emerge from self-organising teams.",
+   "quote": "The best architectures, requirements, and designs emerge from self-organizing teams.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "critiques-from-the-authors"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "twelve-principles"
+   ],
+   "source": {
+    "id": "manifesto-principles",
+    "url": "https://agilemanifesto.org/principles.html",
+    "title": "Principles behind the Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "The seventeen authors",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "values-in-a-day",
+   "claim": "Dave Thomas recalled that it took the group less than a day to agree the short list of values.",
+   "quote": "It took less than a day to come up with a short list of values.",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "dave-thomas"
+   ],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [
+    "agile-is-dead-post"
+   ],
+   "source": {
+    "id": "thomas-agile-is-dead",
+    "url": "https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html",
+    "title": "Agile is Dead (Long Live Agility)",
+    "publisher": "pragdave.me",
+    "author": "Dave Thomas",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-03-04",
+    "read": "2026-11-27"
+   },
+   "note": "A recollection written in 2014.",
+   "disputed": null
+  },
+  {
+   "id": "principles-took-three-months",
+   "claim": "Highsmith recalled in 2021 that the values were written at the meeting but the twelve principles were argued over and rewritten online for three months afterwards.",
+   "quote": "Then at the meeting, we wrote the values, but the 12 principles, we argued about for three months and rewrote them and rewrote them.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "jim-highsmith"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "twelve-principles"
+   ],
+   "source": {
+    "id": "thoughtworks-20-years",
+    "url": "https://www.thoughtworks.com/podcasts/20-years-agile",
+    "title": "Twenty years of agile (podcast transcript)",
+    "publisher": "Thoughtworks",
+    "author": null,
+    "type": "primary",
+    "kind": "interview",
+    "published": "2021-04-08",
+    "read": "2026-11-27"
+   },
+   "note": "A recollection in a 2021 Thoughtworks podcast, quoted from the transcript Thoughtworks published.",
+   "disputed": null
+  },
+  {
+   "id": "highsmith-organizational-anarchists",
+   "claim": "Highsmith described the group as organisational anarchists and the Manifesto as a symbolic result signed by all participants.",
+   "quote": "Now, a bigger gathering of organizational anarchists would be hard to find, so what emerged from this meeting was symbolic—a Manifesto for Agile Software Development—signed by all participants.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "jim-highsmith"
+   ],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "highsmith-fowler-on-the-word-agile",
+   "claim": "Highsmith wrote that the only concern about the word \"agile\" came from Martin Fowler, who thought most Americans could not pronounce it.",
+   "quote": "The only concern with the term agile came from Martin Fowler (a Brit for those who don’t know him) who allowed that most Americans didn’t know how to pronounce the word ‘agile’.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "jim-highsmith",
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "fowler-why-agile-name",
+   "claim": "Fowler wrote that the group considered several names and settled on \"agile\" because it captured adaptiveness and response to change.",
+   "quote": "We considered a bunch of names, and agreed eventually on “agile” as we felt that captured the adaptiveness and response to change which we felt was so important to our approach.",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [],
+   "source": {
+    "id": "fowler-writing-manifesto",
+    "url": "https://martinfowler.com/articles/agileStory.html",
+    "title": "Writing The Agile Manifesto",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2006-07-09",
+    "read": "2026-11-27"
+   },
+   "note": "Fowler's recollection; none of the primary accounts read names the person who proposed the word.",
+   "disputed": null
+  },
+  {
+   "id": "highsmith-not-anti-methodology",
+   "claim": "Highsmith wrote that the Agile movement is not against methodology and wants to restore credibility to the word.",
+   "quote": "The Agile movement is not anti-methodology, in fact, many of us want to restore credibility to the word methodology.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "jim-highsmith"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "manifesto-history"
+   ],
+   "source": {
+    "id": "manifesto-history",
+    "url": "https://agilemanifesto.org/history.html",
+    "title": "History: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": "Jim Highsmith",
+    "type": "primary",
+    "kind": "document",
+    "published": "2001",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "snowbird-organisers-fowler",
+   "claim": "Fowler remembered the Snowbird workshop as organised primarily by Jim Highsmith and Robert C. Martin.",
+   "quote": "The workshop was organized, if I remember correctly, primarily by Jim Highsmith and Bob Martin.",
+   "quote_status": "verified",
+   "date": "2001-02",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "martin-fowler",
+    "jim-highsmith",
+    "robert-c-martin"
+   ],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [
+    "the-new-methodology"
+   ],
+   "source": {
+    "id": "fowler-new-methodology",
+    "url": "https://martinfowler.com/articles/newMethodology.html",
+    "title": "The New Methodology",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2005-12-13",
+    "read": "2026-11-27"
+   },
+   "disputed": {
+    "what": "Who organised the Snowbird meeting.",
+    "positions": [
+     {
+      "who": "Martin Fowler",
+      "says": "Primarily Jim Highsmith and Robert C. Martin, \"if I remember correctly\".",
+      "fact": "snowbird-organisers-fowler"
+     },
+     {
+      "who": "Jim Highsmith",
+      "says": "Robert C. Martin started it with an email in September 2000 and set up the wiki.",
+      "fact": "martin-email-2000"
+     },
+     {
+      "who": "Alistair Cockburn's biography page",
+      "says": "Cockburn organised the meeting.",
+      "fact": "snowbird-organiser-cockburn-bio"
+     }
+    ]
+   }
+  },
+  {
+   "id": "snowbird-organiser-cockburn-bio",
+   "claim": "Cockburn's own biography page says that he organised the Snowbird meeting.",
+   "quote": "In 2001, he organized the historic meeting in Snowbird, Utah, in which he and 16 other people from around the world wrote the Agile Manifesto.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "alistair-cockburn"
+   ],
+   "organisations": [],
+   "events": [
+    "snowbird-2001"
+   ],
+   "documents": [],
+   "source": {
+    "id": "cockburn-bio",
+    "url": "https://alistaircockburn.com/Bio",
+    "title": "Dr. Alistair Cockburn (biography)",
+    "publisher": "alistaircockburn.com",
+    "author": "Alistair Cockburn",
+    "type": "primary",
+    "kind": "own-post",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": {
+    "what": "Who organised the Snowbird meeting.",
+    "positions": [
+     {
+      "who": "Alistair Cockburn's biography page",
+      "says": "Cockburn organised the meeting.",
+      "fact": "snowbird-organiser-cockburn-bio"
+     },
+     {
+      "who": "Martin Fowler",
+      "says": "Primarily Jim Highsmith and Robert C. Martin.",
+      "fact": "snowbird-organisers-fowler"
+     },
+     {
+      "who": "Jim Highsmith",
+      "says": "Robert C. Martin sent the invitation email.",
+      "fact": "martin-email-2000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "authors-no-special-status",
+   "claim": "Fowler wrote that after a meeting at OOPSLA 2001 the seventeen authors saw no reason to have any special say in the future of agile software.",
+   "quote": "the seventeen manifesto authors had “launched the ship”, but saw no reason to have any special say in agile software's future.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "the-spread"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "fowler-writing-manifesto",
+    "url": "https://martinfowler.com/articles/agileStory.html",
+    "title": "Writing The Agile Manifesto",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2006-07-09",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "agile-alliance-late-2001",
+   "claim": "In late 2001 the Agile Alliance was formed as a non-profit organisation to further agile methods.",
+   "quote": "So in late 2001 they formed the Agile Alliance as a non-profit organization to act as a center for furthering agile methods.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "the-spread"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [
+    "agile-alliance"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "fowler-writing-manifesto",
+    "url": "https://martinfowler.com/articles/agileStory.html",
+    "title": "Writing The Agile Manifesto",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2006-07-09",
+    "read": "2026-11-27"
+   },
+   "note": "From Fowler's account; agilealliance.org refused the fetch tool (HTTP 403), so the Alliance's own page was not read.",
+   "disputed": null
+  },
+  {
+   "id": "ci-article-and-cruisecontrol",
+   "claim": "Fowler first wrote his article on Continuous Integration in 2001, and credits Thoughtworks colleagues with open-source tools for it, above all CruiseControl, which he calls the first CI service.",
+   "quote": "I originally wrote this article in 2001, with an update in 2006. [...] my colleagues at Thoughtworks, have contributed a lot of open-source tooling for Continuous Integration, in particular Cruise Control - the first CI Service.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-spread",
+    "bridge-open-source"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [
+    "thoughtworks"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "fowler-ci",
+    "url": "https://martinfowler.com/articles/continuousIntegration.html",
+    "title": "Continuous Integration",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2024-01-18",
+    "read": "2026-11-27"
+   },
+   "note": "Quoted from the current text of the article (revised 2023, dated 18 January 2024); the source does not give a release year for CruiseControl.",
+   "disputed": null
+  },
+  {
+   "id": "bio-beedle",
+   "claim": "Mike Beedle's biography on the Manifesto site describes him as an early adopter of Scrum who had introduced it to seven organisations.",
+   "quote": "Mike was privileged to be an early adopter of the Scrum method, and has introduced Scrum to 7 organizations since the mid-90's.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "mike-beedle"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-van-bennekum",
+   "claim": "Arie van Bennekum had been involved in DSDM and the DSDM Consortium since 1997.",
+   "quote": "Arie van Bennekum has been actively involved in DSDM and the DSDM Consortium since 1997.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [
+    "arie-van-bennekum"
+   ],
+   "organisations": [
+    "dsdm-consortium"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-cockburn",
+   "claim": "Alistair Cockburn's work in the 1990s grew into the Crystal family of methodologies.",
+   "quote": "Alistair's work in the 1990s grew into the Crystal family of agile methodologies.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [
+    "alistair-cockburn"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-cunningham",
+   "claim": "Ward Cunningham was known for his part in object-oriented programming and Extreme Programming, and for the communities hosted by his WikiWikiWeb.",
+   "quote": "Ward is well known for his contributions to the developing practice of object-oriented programming, the variation called Extreme Programming, and the communities hosted by his WikiWikiWeb.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "bridge-open-source"
+   ],
+   "people": [
+    "ward-cunningham"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "wikiwikiweb"
+   ],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-fowler",
+   "claim": "Martin Fowler was Chief Scientist of Thoughtworks.",
+   "quote": "Martin Fowler is the Chief Scientist for Thoughtworks, an application development and consulting company.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [
+    "thoughtworks"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-highsmith",
+   "claim": "Jim Highsmith was the primary developer of Adaptive Software Development and wrote the book of that name.",
+   "quote": "Jim Highsmith is the primary developer of the \"Adaptive Software Development\" Agile Method and author of a book by the same name.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [
+    "jim-highsmith"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-hunt",
+   "claim": "Andrew Hunt was a partner in The Pragmatic Programmers and co-author of The Pragmatic Programmer and of Programming Ruby.",
+   "quote": "Andrew Hunt is a partner in The Pragmatic Programmers, and co-author of the best-selling book The Pragmatic Programmer: From Journeyman to Master, the new Programming Ruby, and various articles.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001",
+    "bridge-open-source"
+   ],
+   "people": [
+    "andrew-hunt"
+   ],
+   "organisations": [
+    "the-pragmatic-programmers"
+   ],
+   "events": [],
+   "documents": [
+    "pragmatic-programmer"
+   ],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-jeffries",
+   "claim": "Ron Jeffries was the first Extreme Programming coach.",
+   "quote": "Ron was the first Extreme Programming coach",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [
+    "ron-jeffries"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-kern",
+   "claim": "Jon Kern worked with Peter Coad and Jeff De Luca on the chapter that described Feature-Driven Development.",
+   "quote": "worked with Peter and Jeff De Luca (the primary contributor to FDD) to help shape the chapter on Feature-Driven Development (FDD) in Java Modeling in Color with UML",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [
+    "jon-kern",
+    "peter-coad",
+    "jeff-de-luca"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later. Kern's biography was clearly updated after 2001.",
+   "disputed": null
+  },
+  {
+   "id": "bio-marick",
+   "claim": "Brian Marick came to Snowbird to represent part of the software testing community.",
+   "quote": "He came to Snowbird as a representative of a part of the software testing community",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "brian-marick"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-martin",
+   "claim": "Robert C. Martin was president and founder of Object Mentor.",
+   "quote": "He is president and founder of Object Mentor Inc.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto"
+   ],
+   "people": [
+    "robert-c-martin"
+   ],
+   "organisations": [
+    "object-mentor"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-schwaber",
+   "claim": "Ken Schwaber worked with Jeff Sutherland to formulate the first versions of Scrum.",
+   "quote": "worked with Jeff Sutherland to formulate the initial versions of the Scrum development process",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-sutherland",
+   "claim": "Jeff Sutherland was Chief Technology Officer of PatientKeeper and is described as an inventor of Scrum.",
+   "quote": "Jeff Sutherland is Chief Technology Officer of PatientKeeper [...] As an inventor of the SCRUM development process",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "bio-thomas",
+   "claim": "Dave Thomas co-authored The Pragmatic Programmer out of a belief that people, not methodology, are the heart of a project.",
+   "quote": "This focus on the individual was one of the reasons he co-authored The Pragmatic Programmer.",
+   "quote_status": "verified",
+   "date": "2001",
+   "era": "the-manifesto",
+   "threads": [
+    "the-manifesto",
+    "methods-before-2001"
+   ],
+   "people": [
+    "dave-thomas"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "pragmatic-programmer"
+   ],
+   "source": {
+    "id": "manifesto-authors",
+    "url": "https://agilemanifesto.org/authors.html",
+    "title": "Authors: The Agile Manifesto",
+    "publisher": "agilemanifesto.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.",
+   "disputed": null
+  },
+  {
+   "id": "first-scrummaster-course-2002",
+   "claim": "Schwaber wrote that he developed a two-day ScrumMaster course and first ran it at Object Mentor in Chicago in 2002.",
+   "quote": "I went on to develop a two-day ScrumMaster course, the first of which was conducted at ObjectMentor in Chicago in 2002.",
+   "quote_status": "verified",
+   "date": "2002",
+   "era": "the-spread",
+   "threads": [
+    "the-spread",
+    "certification-industry"
+   ],
+   "people": [
+    "ken-schwaber"
+   ],
+   "organisations": [
+    "object-mentor"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "scrum-org-about",
+    "url": "https://www.scrum.org/about",
+    "title": "About Scrum.org",
+    "publisher": "Scrum.org",
+    "author": "Scrum.org, with a letter by Ken Schwaber",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2010-06-15",
+    "read": "2026-11-27"
+   },
+   "note": "From the excerpt of Schwaber's 2010 letter published on Scrum.org.",
+   "disputed": {
+    "what": "When the first ScrumMaster certification course was held.",
+    "positions": [
+     {
+      "who": "Ken Schwaber",
+      "says": "The first two-day ScrumMaster course was in Chicago in 2002; attendees were listed as attendees.",
+      "fact": "first-scrummaster-course-2002"
+     },
+     {
+      "who": "Mike Cohn",
+      "says": "He co-taught the first Certified ScrumMaster course with Schwaber in 2003.",
+      "fact": "first-csm-course-2003-cohn"
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-csm-course-2003-cohn",
+   "claim": "Mike Cohn says he co-founded the Scrum Alliance and co-taught the first Certified ScrumMaster course with Schwaber in 2003.",
+   "quote": "I was a founding member of the Agile Alliance and a co-founder of the Scrum Alliance. I served on the boards of both organizations and co-taught the first Certified ScrumMaster course with Ken Schwaber in 2003.",
+   "quote_status": "verified",
+   "date": "2003",
+   "era": "the-spread",
+   "threads": [
+    "the-spread",
+    "certification-industry"
+   ],
+   "people": [
+    "mike-cohn",
+    "ken-schwaber"
+   ],
+   "organisations": [
+    "scrum-alliance",
+    "agile-alliance"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "cohn-bio",
+    "url": "https://www.mountaingoatsoftware.com/about/mike-cohn",
+    "title": "About Mike Cohn",
+    "publisher": "Mountain Goat Software",
+    "author": "Mike Cohn",
+    "type": "primary",
+    "kind": "own-post",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The two accounts may describe different things (a first course in 2002, the first course under the \"Certified\" name in 2003); neither source says so.",
+   "disputed": {
+    "what": "When the first ScrumMaster certification course was held.",
+    "positions": [
+     {
+      "who": "Mike Cohn",
+      "says": "First Certified ScrumMaster course in 2003.",
+      "fact": "first-csm-course-2003-cohn"
+     },
+     {
+      "who": "Ken Schwaber",
+      "says": "First ScrumMaster course in 2002.",
+      "fact": "first-scrummaster-course-2002"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lean-software-development-2003",
+   "claim": "Mary Poppendieck wrote that the 2003 book Lean Software Development merged lean manufacturing principles with agile practices.",
+   "quote": "In 2003, the book Lean Software Development (Poppendieck, 2003) merged lean manufacturing principles with agile practices and the latest product development thinking",
+   "quote_status": "verified",
+   "date": "2003",
+   "era": "the-spread",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "mary-poppendieck",
+    "tom-poppendieck"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "lean-software-development-book"
+   ],
+   "source": {
+    "id": "poppendieck-backstory2",
+    "url": "http://www.leanessays.com/2015/06/lean-software-development-history.html",
+    "title": "Lean Software Development: The Backstory",
+    "publisher": "leanessays.com",
+    "author": "Mary Poppendieck",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2015-06",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "larman-basili-2003-thesis",
+   "claim": "In June 2003 Larman and Basili argued in IEEE Computer that iterative and incremental development was not modern but went back to the mid-1950s.",
+   "quote": "Although many view iterative and incremental development as a modern practice, its application dates as far back as the mid-1950s.",
+   "quote_status": "verified",
+   "date": "2003-06",
+   "era": "the-spread",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "craig-larman",
+    "victor-basili"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "larman-basili-2003-paper"
+   ],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "royce-waterfall-misread",
+   "claim": "Larman and Basili wrote that many people wrongly treat Royce's paper as the model of single-pass waterfall.",
+   "quote": "Many—incorrectly—view Royce’s paper as the paragon of single-pass waterfall. In reality, he recommended an approach somewhat different",
+   "quote_status": "verified",
+   "date": "2003-06",
+   "era": "the-spread",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "winston-royce",
+    "craig-larman",
+    "victor-basili"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "royce-1970-paper",
+    "larman-basili-2003-paper"
+   ],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "disputed": {
+    "what": "Whether Royce's 1970 paper proposed the single-pass \"waterfall\" model.",
+    "positions": [
+     {
+      "who": "The common reading",
+      "says": "Royce is cited as the origin of the waterfall model.",
+      "fact": null
+     },
+     {
+      "who": "Royce (1970)",
+      "says": "The simple sequence is risky and invites failure; build it twice.",
+      "fact": "royce-1970-risky"
+     },
+     {
+      "who": "Larman and Basili (2003)",
+      "says": "The common reading is incorrect.",
+      "fact": "royce-waterfall-misread"
+     }
+    ]
+   }
+  },
+  {
+   "id": "royce-son-on-paper",
+   "claim": "Walker Royce told Larman and Basili that his father always favoured iterative, incremental development and described the waterfall only as the simplest description.",
+   "quote": "He was always a proponent of iterative, incremental, evolutionary development. His paper described the waterfall as the simplest description, but that it would not work for all but the most straightforward projects.",
+   "quote_status": "verified",
+   "date": "2003-06",
+   "era": "the-spread",
+   "threads": [
+    "methods-before-2001"
+   ],
+   "people": [
+    "winston-royce",
+    "craig-larman",
+    "victor-basili"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "royce-1970-paper",
+    "larman-basili-2003-paper"
+   ],
+   "source": {
+    "id": "larman-basili-2003",
+    "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+    "title": "Iterative and Incremental Development: A Brief History",
+    "publisher": "IEEE Computer (copy hosted by craiglarman.com)",
+    "author": "Craig Larman and Victor R. Basili",
+    "type": "secondary",
+    "kind": "report",
+    "published": "2003-06",
+    "read": "2026-11-27"
+   },
+   "note": "A personal communication from Walker Royce reported by Larman and Basili.",
+   "disputed": null
+  },
+  {
+   "id": "cunningham-microsoft-2003",
+   "claim": "Ward Cunningham worked in Microsoft's Patterns and Practices group from December 2003 to October 2005.",
+   "quote": "From December 2003 until October 2005, Cunningham worked for Microsoft in the \"Patterns & Practices\" group.",
+   "quote_status": "verified",
+   "date": "2003-12",
+   "era": "the-spread",
+   "threads": [
+    "bridge-open-source"
+   ],
+   "people": [
+    "ward-cunningham"
+   ],
+   "organisations": [
+    "microsoft"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "wikipedia-cunningham",
+    "url": "https://en.wikipedia.org/wiki/Ward_Cunningham",
+    "title": "Ward Cunningham",
+    "publisher": "Wikipedia",
+    "author": null,
+    "type": "secondary",
+    "kind": "encyclopaedia",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "Encyclopaedia entry, used as a last resort: no page by Microsoft or Cunningham giving these dates was found.",
+   "disputed": null
+  },
+  {
+   "id": "kanban-anderson-2004",
+   "claim": "InfoQ reported that David Anderson introduced an electronic kanban system at Microsoft in 2004 and extended the technique at Corbis.",
+   "quote": "David Anderson introduced the first electronic kanban system at Microsoft in 2004 and has since extended the technique through his work at Corbis.",
+   "quote_status": "verified",
+   "date": "2004",
+   "era": "the-spread",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "david-anderson"
+   ],
+   "organisations": [
+    "microsoft"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "infoq-kanban-2009",
+    "url": "https://www.infoq.com/news/2009/03/kanban-for-software",
+    "title": "Presentation: A Kanban System for Software Engineering",
+    "publisher": "InfoQ",
+    "author": null,
+    "type": "secondary",
+    "kind": "reporting",
+    "published": "2009-03",
+    "read": "2026-11-27"
+   },
+   "note": "Secondary: InfoQ's 2009 summary of Anderson's conference presentation; no page by Anderson himself was fetched.",
+   "disputed": null
+  },
+  {
+   "id": "cunningham-eclipse-2005",
+   "claim": "In October 2005 the Eclipse Foundation announced that Cunningham was joining it to build its committer community, citing his interest in open source.",
+   "quote": "Ward Cunningham is joining the Eclipse Foundation as Director, Committer Community Development. Ward's track record of invention in areas such as wikis, patterns and agile development are known worldwide. His current interests in open source and developing communities of developers are a perfect match for the work we need to do at Eclipse.",
+   "quote_status": "verified",
+   "date": "2005-10",
+   "era": "the-spread",
+   "threads": [
+    "bridge-open-source"
+   ],
+   "people": [
+    "ward-cunningham"
+   ],
+   "organisations": [
+    "eclipse-foundation"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "eclipse-cunningham-2005",
+    "url": "https://www.eclipse.org/org/press-release/20051019cunningham.html",
+    "title": "Ward Cunningham Joins the Eclipse Foundation",
+    "publisher": "Eclipse Foundation",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2005-10",
+    "read": "2026-11-27"
+   },
+   "note": "The saved text of the bulletin has no date; the month comes from its address on eclipse.org (20051019).",
+   "disputed": null
+  },
+  {
+   "id": "less-since-2005",
+   "claim": "Craig Larman and Bas Vodde say they have worked together since 2005 on scaling Scrum, the work that became LeSS.",
+   "quote": "So, since 2005 we have teamed up to work with clients to scale up Scrum.",
+   "quote_status": "verified",
+   "date": "2005",
+   "era": "the-spread",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "craig-larman",
+    "bas-vodde"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "less-intro",
+    "url": "https://less.works/less/framework/introduction",
+    "title": "Introduction to LeSS",
+    "publisher": "less.works",
+    "author": "Craig Larman and Bas Vodde",
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "flaccid-scrum-2009",
+   "claim": "In January 2009 Fowler described \"Flaccid Scrum\": teams that adopt Scrum, which leaves out technical practices, and then slow down under a messy code base.",
+   "quote": "Scrum is process that's centered on project management techniques and deliberately omits any technical practices, in contrast to (for example) Extreme Programming.",
+   "quote_status": "verified",
+   "date": "2009-01-29",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors",
+    "the-spread"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "flaccid-scrum"
+   ],
+   "source": {
+    "id": "fowler-flaccid-scrum",
+    "url": "https://martinfowler.com/bliki/FlaccidScrum.html",
+    "title": "Flaccid Scrum",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2009-01-29",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "flaccid-scrum-xp-joke",
+   "claim": "Fowler passed on the Extreme Programmers' joke that Scrum is XP without the technical practices that make it work.",
+   "quote": "XPers often joke, with some justification, that Scrum is just XP without the technical practices that make it work.",
+   "quote_status": "verified",
+   "date": "2009-01-29",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "flaccid-scrum"
+   ],
+   "source": {
+    "id": "fowler-flaccid-scrum",
+    "url": "https://martinfowler.com/bliki/FlaccidScrum.html",
+    "title": "Flaccid Scrum",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2009-01-29",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "ten-deploys-2009",
+   "claim": "In June 2009 John Allspaw posted the slides of the Velocity talk he gave with Paul Hammond on developers and operations cooperating at Flickr.",
+   "quote": "Here are the slides: 10+ Deploys Per Day: Dev and Ops Cooperation at Flickr",
+   "quote_status": "verified",
+   "date": "2009-06-23",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread",
+    "bridge-open-source"
+   ],
+   "people": [
+    "john-allspaw",
+    "paul-hammond"
+   ],
+   "organisations": [
+    "flickr"
+   ],
+   "events": [
+    "velocity-2009"
+   ],
+   "documents": [
+    "ten-deploys-talk"
+   ],
+   "source": {
+    "id": "kitchensoap-velocity",
+    "url": "https://www.kitchensoap.com/tag/velocity-conference/",
+    "title": "Slides for Velocity Talk 2009",
+    "publisher": "Kitchen Soap (kitchensoap.com)",
+    "author": "John Allspaw",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2009-06-23",
+    "read": "2026-11-27"
+   },
+   "note": "Allspaw's post calls the talk \"10+ Deploys Per Day\"; the title slide of the deck on Hammond's site reads \"10 deploys per day\".",
+   "disputed": null
+  },
+  {
+   "id": "ten-deploys-ops-enable-business",
+   "claim": "The talk argued that the job of operations is not to keep the site stable but to enable the business, and that this is the developers' job too.",
+   "quote": "Ops’ job is NOT to keep the site stable and fast Ops’ job is to enable the business (this is dev’s job too)",
+   "quote_status": "verified",
+   "date": "2009-06",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "john-allspaw",
+    "paul-hammond"
+   ],
+   "organisations": [
+    "flickr"
+   ],
+   "events": [
+    "velocity-2009"
+   ],
+   "documents": [
+    "ten-deploys-talk"
+   ],
+   "source": {
+    "id": "hammond-10-deploys",
+    "url": "https://paulhammond.org/2009/06/velocity/10deploys.pdf",
+    "title": "10 deploys per day: Dev & ops cooperation at Flickr (slides)",
+    "publisher": "paulhammond.org",
+    "author": "John Allspaw and Paul Hammond",
+    "type": "primary",
+    "kind": "speech",
+    "published": "2009-06",
+    "read": "2026-11-27"
+   },
+   "note": "Slide text, extracted from the PDF of the deck.",
+   "disputed": null
+  },
+  {
+   "id": "devopsdays-ghent-2009",
+   "claim": "The first devopsdays was held in Ghent, Belgium, in 2009.",
+   "quote": "The first devopsdays was held in Ghent, Belgium in 2009.",
+   "quote_status": "verified",
+   "date": "2009",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread",
+    "bridge-open-source"
+   ],
+   "people": [
+    "patrick-debois"
+   ],
+   "organisations": [],
+   "events": [
+    "devopsdays-ghent-2009"
+   ],
+   "documents": [],
+   "source": {
+    "id": "devopsdays-about",
+    "url": "https://devopsdays.org/about/",
+    "title": "About devopsdays",
+    "publisher": "devopsdays.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "devopsdays-founder-debois",
+   "claim": "devopsdays.org names Patrick Debois as founder of devopsdays and its lead from 2009 to 2014.",
+   "quote": "Patrick Debois (founder, 2009–2014 lead)",
+   "quote_status": "verified",
+   "date": "2009",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "patrick-debois"
+   ],
+   "organisations": [],
+   "events": [
+    "devopsdays-ghent-2009"
+   ],
+   "documents": [],
+   "source": {
+    "id": "devopsdays-about",
+    "url": "https://devopsdays.org/about/",
+    "title": "About devopsdays",
+    "publisher": "devopsdays.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "schwaber-founds-scrum-org-2009",
+   "claim": "Schwaber wrote that he created Scrum.org in autumn 2009, and that his journey with Scrum had been shaped by the desire to do the right thing and the desire to make money.",
+   "quote": "since I created Scrum.org last fall. [...] This journey has been shaped by two opposing forces: the desire to do the right thing, and the desire to make money. I formed Scrum.org to refocus my efforts on doing the right thing.",
+   "quote_status": "verified",
+   "date": "2009",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread",
+    "certification-industry"
+   ],
+   "people": [
+    "ken-schwaber"
+   ],
+   "organisations": [
+    "scrum-org"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "scrum-org-about",
+    "url": "https://www.scrum.org/about",
+    "title": "About Scrum.org",
+    "publisher": "Scrum.org",
+    "author": "Scrum.org, with a letter by Ken Schwaber",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2010-06-15",
+    "read": "2026-11-27"
+   },
+   "note": "The letter is dated 30 March 2010, so \"last fall\" is autumn 2009. The page shows an excerpt chosen by Scrum.org.",
+   "disputed": null
+  },
+  {
+   "id": "schwaber-left-scrum-alliance",
+   "claim": "Schwaber's biography on scrumguides.org says he founded the Agile Alliance and the Scrum Alliance and left the Scrum Alliance to found Scrum.org.",
+   "quote": "he subsequently founded the Agile Alliance and Scrum Alliance. He recently left the Scrum Alliance to found Scrum.org.",
+   "quote_status": "verified",
+   "date": "2009",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread",
+    "certification-industry"
+   ],
+   "people": [
+    "ken-schwaber"
+   ],
+   "organisations": [
+    "scrum-alliance",
+    "scrum-org",
+    "agile-alliance"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "schwaber-bio",
+    "url": "https://scrumguides.org/ken.html",
+    "title": "Ken Schwaber",
+    "publisher": "scrumguides.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The biography is undated; the year is from Schwaber's letter (see schwaber-founds-scrum-org-2009). The Scrum Alliance's own account of his departure was not found.",
+   "disputed": null
+  },
+  {
+   "id": "scrum-org-break-away",
+   "claim": "Scrum.org says Schwaber first tried to develop its programmes elsewhere and concluded that he had to break away.",
+   "quote": "Ken Schwaber initially attempted to develop Scrum.org’s programs elsewhere, but ultimately, he found that to accomplish his goal of improving Scrum knowledge, training, and implementations, he would need to break away and start Scrum.org.",
+   "quote_status": "verified",
+   "date": "2009",
+   "era": "industry-and-scale",
+   "threads": [
+    "certification-industry"
+   ],
+   "people": [
+    "ken-schwaber"
+   ],
+   "organisations": [
+    "scrum-org"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "scrum-org-about",
+    "url": "https://www.scrum.org/about",
+    "title": "About Scrum.org",
+    "publisher": "Scrum.org",
+    "author": "Scrum.org, with a letter by Ken Schwaber",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2010-06-15",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "psm-since-2009",
+   "claim": "Scrum.org says its Professional Scrum Master I assessment has been available since 2009.",
+   "quote": "the PSM I has been available since 2009",
+   "quote_status": "verified",
+   "date": "2009",
+   "era": "industry-and-scale",
+   "threads": [
+    "certification-industry"
+   ],
+   "people": [],
+   "organisations": [
+    "scrum-org"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "scrumorg-cert-count",
+    "url": "https://www.scrum.org/professional-scrum-certifications/count",
+    "title": "Professional Scrum Certification Count",
+    "publisher": "Scrum.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "scrum-guide-first-2010",
+   "claim": "Schwaber and Sutherland wrote the first version of the Scrum Guide in 2010.",
+   "quote": "We wrote the first version of the Scrum Guide in 2010 to help people worldwide understand Scrum.",
+   "quote_status": "verified",
+   "date": "2010",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide"
+   ],
+   "source": {
+    "id": "scrum-guide-2020",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)",
+    "publisher": "scrumguides.org",
+    "author": "Ken Schwaber and Jeff Sutherland",
+    "type": "primary",
+    "kind": "document",
+    "published": "2020",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "icagile-2010",
+   "claim": "ICAgile, now the International Certification Alliance, says it was founded in 2010 as an accreditation and certification body.",
+   "quote": "Founded in 2010 as ICAgile, the International Certification Alliance (ICA) is an independent accreditation and certification body built with a global network of Member Organizations.",
+   "quote_status": "verified",
+   "date": "2010",
+   "era": "industry-and-scale",
+   "threads": [
+    "certification-industry"
+   ],
+   "people": [],
+   "organisations": [
+    "icagile"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "icagile-about",
+    "url": "https://www.icagile.com/about-us",
+    "title": "About ICA",
+    "publisher": "International Certification Alliance (formerly ICAgile)",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "continuous-delivery-book-2010",
+   "claim": "Jez Humble's site dates the Continuous Delivery book to 2010.",
+   "quote": "Continuous Delivery book (2010)",
+   "quote_status": "verified",
+   "date": "2010",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "jez-humble",
+    "dave-farley"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "continuous-delivery-book"
+   ],
+   "source": {
+    "id": "continuousdelivery-com",
+    "url": "https://continuousdelivery.com/",
+    "title": "Continuous Delivery",
+    "publisher": "continuousdelivery.com",
+    "author": "Jez Humble",
+    "type": "primary",
+    "kind": "own-post",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "continuous-delivery-fowler-2013",
+   "claim": "Fowler called the book by Jez Humble and Dave Farley the foundation book on continuous delivery, which builds on continuous integration.",
+   "quote": "The book by Jez Humble and Dave Farley is the foundation book on this topic [...] Continuous Delivery builds on this, dealing with the final stages required for production deployment.",
+   "quote_status": "verified",
+   "date": "2013-05-30",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "martin-fowler",
+    "jez-humble",
+    "dave-farley"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "continuous-delivery-book"
+   ],
+   "source": {
+    "id": "fowler-cd",
+    "url": "https://martinfowler.com/bliki/ContinuousDelivery.html",
+    "title": "Continuous Delivery",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2013-05-30",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "beck-2011-fine-for-its-time",
+   "claim": "Asked ten years on what he would change in the Manifesto, Kent Beck told SD Times it was fine for its time and that delivering working software is not valuable if working software is not what is most needed.",
+   "quote": "I think it was fine for its time. Now I think the focus needs to shift to using a mature, transparent, responsible development process to create the greatest possible value in a larger context. Delivering working software isn’t valuable if working software isn’t what is needed most.",
+   "quote_status": "verified",
+   "date": "2011-05-24",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "kent-beck"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "sdtimes-beck-2011",
+    "url": "https://sdtimes.com/agile/ten-years-after-snowbird-kent-beck-looks-down-the-path-for-agile/",
+    "title": "Ten years after Snowbird, Kent Beck looks down the path for agile",
+    "publisher": "SD Times",
+    "author": "Victoria Reitano",
+    "type": "secondary",
+    "kind": "interview",
+    "published": "2011-05-24",
+    "read": "2026-11-27"
+   },
+   "note": "An interview: SD Times is the record of the words; no transcript by Beck himself was found.",
+   "disputed": null
+  },
+  {
+   "id": "safe-2011",
+   "claim": "Scaled Agile describes Dean Leffingwell's book Agile Software Requirements, published in 2011, as the foundation and first version of the Scaled Agile Framework (SAFe).",
+   "quote": "the book Agile Software Requirements had just been published in 2011. And you’ll also recognize this book as the foundation and initial version of the Scaled Agile Framework.",
+   "quote_status": "verified",
+   "date": "2011",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread",
+    "certification-industry"
+   ],
+   "people": [
+    "dean-leffingwell"
+   ],
+   "organisations": [
+    "scaled-agile"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "safe-10-years",
+    "url": "https://scaledagile.com/blog/a-decade-in-adaptation-the-scaled-agile-framework-10-years-later/",
+    "title": "A Decade in SAFe Adaptation: The Scaled Agile Framework, 10 Years Later",
+    "publisher": "Scaled Agile, Inc.",
+    "author": null,
+    "type": "primary",
+    "kind": "own-post",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "From a Scaled Agile blog post that carries no date in the saved text. Other accounts date the public framework to 2011 or 2012; only this one was fetched.",
+   "disputed": null
+  },
+  {
+   "id": "spotify-paper-2012",
+   "claim": "In October 2012 Henrik Kniberg and Anders Ivarsson published a paper on how Spotify organised its teams, with a disclaimer that they did not invent the model and that it was only a snapshot.",
+   "quote": "Disclaimer: We didn’t invent this model. Spotify is (like any good agile company) evolving fast. This article is only a snapshot of our current way of working - a journey in progress, not a journey completed.",
+   "quote_status": "verified",
+   "date": "2012-10",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "henrik-kniberg",
+    "anders-ivarsson"
+   ],
+   "organisations": [
+    "spotify"
+   ],
+   "events": [],
+   "documents": [
+    "spotify-scaling-paper"
+   ],
+   "source": {
+    "id": "kniberg-spotify-2012",
+    "url": "https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf",
+    "title": "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds",
+    "publisher": "Crisp (blog.crisp.se)",
+    "author": "Henrik Kniberg and Anders Ivarsson",
+    "type": "primary",
+    "kind": "document",
+    "published": "2012-10",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "spotify-squad-like-scrum-team",
+   "claim": "The paper describes a Spotify squad as similar to a Scrum team and designed to feel like a small startup.",
+   "quote": "A Squad is similar to a Scrum team, and is designed to feel like a mini-startup.",
+   "quote_status": "verified",
+   "date": "2012-10",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "henrik-kniberg",
+    "anders-ivarsson"
+   ],
+   "organisations": [
+    "spotify"
+   ],
+   "events": [],
+   "documents": [
+    "spotify-scaling-paper"
+   ],
+   "source": {
+    "id": "kniberg-spotify-2012",
+    "url": "https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf",
+    "title": "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds",
+    "publisher": "Crisp (blog.crisp.se)",
+    "author": "Henrik Kniberg and Anders Ivarsson",
+    "type": "primary",
+    "kind": "document",
+    "published": "2012-10",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "thomas-agile-is-dead-2014",
+   "claim": "In March 2014 Dave Thomas wrote that the word \"agile\" had been subverted until it was effectively meaningless, and that the agile community had become an arena for consultants and vendors.",
+   "quote": "The word “agile” has been subverted to the point where it is effectively meaningless, and what passes for an agile community seems to be largely an arena for consultants and vendors to hawk services and products.",
+   "quote_status": "verified",
+   "date": "2014-03-04",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "dave-thomas"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-is-dead-post"
+   ],
+   "source": {
+    "id": "thomas-agile-is-dead",
+    "url": "https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html",
+    "title": "Agile is Dead (Long Live Agility)",
+    "publisher": "pragdave.me",
+    "author": "Dave Thomas",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-03-04",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "thomas-retire-the-word",
+   "claim": "Thomas proposed retiring the word \"Agile\" and keeping \"agility\".",
+   "quote": "So I think it is time to retire the word “Agile.” [...] We’ve lost the word agile. Let’s try to hang on to agility.",
+   "quote_status": "verified",
+   "date": "2014-03-04",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "dave-thomas"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-is-dead-post"
+   ],
+   "source": {
+    "id": "thomas-agile-is-dead",
+    "url": "https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html",
+    "title": "Agile is Dead (Long Live Agility)",
+    "publisher": "pragdave.me",
+    "author": "Dave Thomas",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-03-04",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "thomas-still-believes-values",
+   "claim": "In the same post Thomas said he still firmly believed that the Manifesto's values and practices help developers.",
+   "quote": "I still firmly believe that sticking to the values and practices of the manifesto will help them in this endeavor.",
+   "quote_status": "verified",
+   "date": "2014-03-04",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "dave-thomas"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-is-dead-post",
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "thomas-agile-is-dead",
+    "url": "https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html",
+    "title": "Agile is Dead (Long Live Agility)",
+    "publisher": "pragdave.me",
+    "author": "Dave Thomas",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-03-04",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "thomas-not-affiliated",
+   "claim": "Thomas wrote that since Snowbird he had not affiliated with the Agile Alliance or done any \"agile\" consultancy.",
+   "quote": "I haven’t affiliated with the Agile Alliance, and I haven’t done any “agile” consultancy.",
+   "quote_status": "verified",
+   "date": "2014-03-04",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors",
+    "certification-industry"
+   ],
+   "people": [
+    "dave-thomas"
+   ],
+   "organisations": [
+    "agile-alliance"
+   ],
+   "events": [],
+   "documents": [
+    "agile-is-dead-post"
+   ],
+   "source": {
+    "id": "thomas-agile-is-dead",
+    "url": "https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html",
+    "title": "Agile is Dead (Long Live Agility)",
+    "publisher": "pragdave.me",
+    "author": "Dave Thomas",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-03-04",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "thomas-rails-book",
+   "claim": "Thomas noted that he had himself put the word in a book title, Agile Web Development with Rails, because of the agility Ruby on Rails gave him.",
+   "quote": "When Ruby on Rails came along, I was impressed with the agility it gave me when working on web projects, so I called the book I wrote “Agile Web Development with Rails.”",
+   "quote_status": "verified",
+   "date": "2014-03-04",
+   "era": "industry-and-scale",
+   "threads": [
+    "bridge-open-source"
+   ],
+   "people": [
+    "dave-thomas"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-is-dead-post"
+   ],
+   "source": {
+    "id": "thomas-agile-is-dead",
+    "url": "https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html",
+    "title": "Agile is Dead (Long Live Agility)",
+    "publisher": "pragdave.me",
+    "author": "Dave Thomas",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-03-04",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "martin-ritualism-2014",
+   "claim": "Robert C. Martin wrote in 2014 that he and Kent Beck had feared in 1999 that promoting Extreme Programming could start a religion, and that the same concern was voiced at the 2001 meeting.",
+   "quote": "In 1999, when Kent Beck and I decided to put our energies into the promotion of Extreme Programming, we feared that we could be starting a religion instead of a movement, and vowed to fight ritualism when it arose. This concern and vow was expressed again in the 2001 meeting that produced the Agile Manifesto.",
+   "quote_status": "verified",
+   "date": "2014-03-28",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "robert-c-martin",
+    "kent-beck"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "martin-corruption-of-agile",
+    "url": "https://blog.cleancoder.com/uncle-bob/2014/03/28/The-Corruption-of-Agile.html",
+    "title": "The True Corruption of Agile",
+    "publisher": "The Clean Code Blog (blog.cleancoder.com)",
+    "author": "Robert C. Martin",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-03-28",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "meyer-good-hype-ugly-2014",
+   "claim": "Bertrand Meyer, introducing his 2014 book Agile! The Good, the Hype and the Ugly, called agile methods a remarkable mix of the best and the worst.",
+   "quote": "agile methods are a remarkable mix of the best and the worst; the book carefully weeds out — in the terminology of the title — the ugly from the hype and the truly good.",
+   "quote_status": "verified",
+   "date": "2014-06-02",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "bertrand-meyer"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-good-hype-ugly"
+   ],
+   "source": {
+    "id": "meyer-accurately-analyzing",
+    "url": "https://bertrandmeyer.com/2014/06/02/accurately-analyzing-agility/",
+    "title": "Accurately Analyzing Agility",
+    "publisher": "bertrandmeyer.com",
+    "author": "Bertrand Meyer",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-06-02",
+    "read": "2026-11-27"
+   },
+   "note": "Meyer is an outside critic, not a Manifesto author; quoted from his own blog post about the book, not from the book.",
+   "disputed": null
+  },
+  {
+   "id": "hunt-failure-of-agile-2015",
+   "claim": "In 2015 Andy Hunt wrote that in the fourteen years since the Manifesto \"we've lost our way\" and that the word \"agile\" had become a slogan.",
+   "quote": "The word “agile” has become sloganized; meaningless at best, jingoist at worst.",
+   "quote_status": "verified",
+   "date": "2015-05",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "andrew-hunt"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "failure-of-agile"
+   ],
+   "source": {
+    "id": "hunt-failure-of-agile",
+    "url": "https://toolshed.com/2015/05/the-failure-of-agile.html",
+    "title": "The Failure of Agile",
+    "publisher": "toolshed.com",
+    "author": "Andy Hunt",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2015-05",
+    "read": "2026-11-27"
+   },
+   "note": "The post is dated 05/06/2015 and its address is under /2015/05/, so the month is taken as May 2015.",
+   "disputed": null
+  },
+  {
+   "id": "hunt-methods-not-agile",
+   "claim": "Hunt wrote that the agile methods themselves had not been agile, their canonical practices having stayed essentially unchanged for over a decade.",
+   "quote": "And worst of all, agile methods themselves have not been agile. [...] The canonical agile practices of popular methods have remained essentially unchanged for over a decade.",
+   "quote_status": "verified",
+   "date": "2015-05",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "andrew-hunt"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "failure-of-agile"
+   ],
+   "source": {
+    "id": "hunt-failure-of-agile",
+    "url": "https://toolshed.com/2015/05/the-failure-of-agile.html",
+    "title": "The Failure of Agile",
+    "publisher": "toolshed.com",
+    "author": "Andy Hunt",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2015-05",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "cockburn-heart-of-agile-2015",
+   "claim": "Cockburn dates his Heart of Agile to 2015: four words, collaborate, deliver, reflect, improve, as the short form of what agile is about.",
+   "quote": "(2015) The Heart of Agile: Collaborate-Deliver-Reflect-Improve, the short-form expression of what agile is really about.",
+   "quote_status": "verified",
+   "date": "2015",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "alistair-cockburn"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "heart-of-agile"
+   ],
+   "source": {
+    "id": "cockburn-bio",
+    "url": "https://alistaircockburn.com/Bio",
+    "title": "Dr. Alistair Cockburn (biography)",
+    "publisher": "alistaircockburn.com",
+    "author": "Alistair Cockburn",
+    "type": "primary",
+    "kind": "own-post",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "heartofagile.com answered HTTP 429 at first and its home page carries no account of the origin, so the quote is from Cockburn's own biography page.",
+   "disputed": null
+  },
+  {
+   "id": "kniberg-not-a-framework-2015",
+   "claim": "In 2015 Kniberg wrote that what had become known as the \"Spotify Model\" was never meant as a generic framework, only an example of how one company works.",
+   "quote": "This has come to be known as the “Spotify Model” in the agile world, although it wasn’t actually intended to be a generic framework or “model” at all. it’s just an example of how one company works.",
+   "quote_status": "verified",
+   "date": "2015-06-07",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [
+    "henrik-kniberg"
+   ],
+   "organisations": [
+    "spotify"
+   ],
+   "events": [],
+   "documents": [
+    "spotify-scaling-paper"
+   ],
+   "source": {
+    "id": "kniberg-not-invent",
+    "url": "https://blog.crisp.se/2015/06/07/henrikkniberg/no-i-didnt-invent-the-spotify-model",
+    "title": "No, I didn't invent the Spotify model",
+    "publisher": "Crisp's Blog",
+    "author": "Henrik Kniberg",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2015-06-07",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "martin-waterfall-battle-2015",
+   "claim": "Answering an article called \"Agile is the new Waterfall\", Martin wrote that the battle against waterfall was not over.",
+   "quote": "Anyone who thinks that the battle against waterfall is over simply hasn’t been fighting in the right trenches.",
+   "quote_status": "verified",
+   "date": "2015-10-16",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "robert-c-martin"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "martin-agile-and-waterfall",
+    "url": "https://blog.cleancoder.com/uncle-bob/2015/10/16/Agile-And-Waterfall.html",
+    "title": "Agile is not now, nor was it ever, Waterfall.",
+    "publisher": "The Clean Code Blog (blog.cleancoder.com)",
+    "author": "Robert C. Martin",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2015-10-16",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "usds-playbook-2014",
+   "claim": "On 11 August 2014 the White House launched the U.S. Digital Service and released the Digital Services Playbook for public comment.",
+   "quote": "With today’s announcement, the Administration is also releasing for public comment two crucial components in our growing IT toolkit that will help enable agencies to do their best work – the Digital Services Playbook and the TechFAR Handbook.",
+   "quote_status": "verified",
+   "date": "2014-08-11",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [],
+   "organisations": [
+    "usds"
+   ],
+   "events": [],
+   "documents": [
+    "digital-services-playbook"
+   ],
+   "source": {
+    "id": "whitehouse-usds-2014",
+    "url": "https://obamawhitehouse.archives.gov/blog/2014/08/11/delivering-customer-focused-government-through-smarter-it",
+    "title": "Delivering a Customer-Focused Government Through Smarter IT",
+    "publisher": "The White House (Obama administration archive)",
+    "author": "Beth Cobert, Steve VanRoekel and Todd Park",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2014-08-11",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "playbook-agile-and-iterative",
+   "claim": "The fourth play of the Digital Services Playbook tells US agencies to build services using agile and iterative practices.",
+   "quote": "Build the service using agile and iterative practices We should use an incremental, fast-paced style of software development to reduce the risk of failure.",
+   "quote_status": "verified",
+   "date": "2014",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [],
+   "organisations": [
+    "usds"
+   ],
+   "events": [],
+   "documents": [
+    "digital-services-playbook"
+   ],
+   "source": {
+    "id": "digital-services-playbook",
+    "url": "https://playbook.usds.gov/",
+    "title": "Digital Services Playbook",
+    "publisher": "U.S. Digital Service",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The playbook page read on 2026-11-27 carries no date; the year is that of its release (see usds-playbook-2014), and the wording may have changed since.",
+   "disputed": null
+  },
+  {
+   "id": "govuk-must-use-agile",
+   "claim": "The GOV.UK Service Manual says UK government digital services must be built and run with the agile approach.",
+   "quote": "You must use the agile approach to project management to build and run government digital services.",
+   "quote_status": "verified",
+   "date": "2016-02-16",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [],
+   "organisations": [
+    "gds"
+   ],
+   "events": [],
+   "documents": [
+    "govuk-service-manual"
+   ],
+   "source": {
+    "id": "govuk-agile-intro",
+    "url": "https://www.gov.uk/service-manual/agile-delivery/agile-government-services-introduction",
+    "title": "Agile and government services: an introduction",
+    "publisher": "GOV.UK Service Manual",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": "2016-02-16",
+    "read": "2026-11-27"
+   },
+   "note": "The page says it was published on 16 February 2016 and last updated on 6 April 2022; the wording is as read on 2026-11-27. Earlier GDS guidance was not fetched.",
+   "disputed": null
+  },
+  {
+   "id": "govuk-waterfall-contrast",
+   "claim": "The same page traces the principles of agile to the 2001 Manifesto and says sequential waterfall methods are less effective for services where technology changes quickly.",
+   "quote": "The principles behind agile are set out in the Agile Manifesto (2001). [...] While a sequential waterfall approach is necessary to build things like bridges and buildings, it’s less effective for building and running services when technology changes quickly.",
+   "quote_status": "verified",
+   "date": "2016-02-16",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [],
+   "organisations": [
+    "gds"
+   ],
+   "events": [],
+   "documents": [
+    "govuk-service-manual",
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "govuk-agile-intro",
+    "url": "https://www.gov.uk/service-manual/agile-delivery/agile-government-services-introduction",
+    "title": "Agile and government services: an introduction",
+    "publisher": "GOV.UK Service Manual",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": "2016-02-16",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "jeffries-dark-scrum-2016",
+   "claim": "In September 2016 Ron Jeffries named \"Dark Scrum\": Scrum that, too often, seems to oppress people rather than help them.",
+   "quote": "Too often, at least in software, Scrum seems to oppress people.",
+   "quote_status": "verified",
+   "date": "2016-09-08",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "ron-jeffries"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "dark-scrum"
+   ],
+   "source": {
+    "id": "jeffries-dark-scrum",
+    "url": "https://ronjeffries.com/articles/016-09ff/defense/",
+    "title": "Dark Scrum",
+    "publisher": "ronjeffries.com",
+    "author": "Ron Jeffries",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2016-09-08",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "jeffries-dark-scrum-good-framework",
+   "claim": "Jeffries added that Scrum done even fairly well is a good framework, and that Dark Scrum is the reality falling short.",
+   "quote": "Scrum, done even fairly well, is a good framework. I’m quite sincere about that.",
+   "quote_status": "verified",
+   "date": "2016-09-08",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "ron-jeffries"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "dark-scrum"
+   ],
+   "source": {
+    "id": "jeffries-dark-scrum",
+    "url": "https://ronjeffries.com/articles/016-09ff/defense/",
+    "title": "Dark Scrum",
+    "publisher": "ronjeffries.com",
+    "author": "Ron Jeffries",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2016-09-08",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "jeffries-abandon-agile-2018",
+   "claim": "In May 2018 Jeffries wrote that it broke his heart to see the Manifesto's ideas used to make developers' lives worse, and that developers should abandon \"Agile\".",
+   "quote": "So it breaks my heart to see the ideas we wrote about in the Agile Manifesto used to make developers’ lives worse, instead of better.",
+   "quote_status": "verified",
+   "date": "2018-05-10",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "ron-jeffries"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "developers-should-abandon-agile",
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "jeffries-abandon-agile",
+    "url": "https://ronjeffries.com/articles/018-01ff/abandon-1/",
+    "title": "Developers Should Abandon Agile",
+    "publisher": "ronjeffries.com",
+    "author": "Ron Jeffries",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2018-05-10",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "jeffries-agile-big-business",
+   "claim": "Jeffries wrote that \"Agile\" had become big business, led by the Scrum Alliance's Certified ScrumMaster offering, with many coaches, trainers and competing frameworks.",
+   "quote": "Led, no doubt, by the Scrum Alliance’s successful Certified ScrumMaster offering, we now see hundreds, perhaps thousands of so-called “Agile” coaches and trainers, and many competing frameworks and methods.",
+   "quote_status": "verified",
+   "date": "2018-05-10",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors",
+    "certification-industry"
+   ],
+   "people": [
+    "ron-jeffries"
+   ],
+   "organisations": [
+    "scrum-alliance"
+   ],
+   "events": [],
+   "documents": [
+    "developers-should-abandon-agile"
+   ],
+   "source": {
+    "id": "jeffries-abandon-agile",
+    "url": "https://ronjeffries.com/articles/018-01ff/abandon-1/",
+    "title": "Developers Should Abandon Agile",
+    "publisher": "ronjeffries.com",
+    "author": "Ron Jeffries",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2018-05-10",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "jeffries-imposed-frameworks",
+   "claim": "Jeffries wrote that the larger-scale methods, among them SAFe, Scaled Scrum and LeSS, appear to recommend imposing process on teams.",
+   "quote": "Larger-scale “Agile” methods appear actually to recommend imposition of process. I include here the so-called “SAFe” method, Scaled Scrum, and LeSS among others.",
+   "quote_status": "verified",
+   "date": "2018-05-10",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "ron-jeffries"
+   ],
+   "organisations": [
+    "scaled-agile"
+   ],
+   "events": [],
+   "documents": [
+    "developers-should-abandon-agile"
+   ],
+   "source": {
+    "id": "jeffries-abandon-agile",
+    "url": "https://ronjeffries.com/articles/018-01ff/abandon-1/",
+    "title": "Developers Should Abandon Agile",
+    "publisher": "ronjeffries.com",
+    "author": "Ron Jeffries",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2018-05-10",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "jeffries-still-manifesto",
+   "claim": "Jeffries ended by saying the Manifesto's values and principles were still the best way he knew to build software.",
+   "quote": "However, the values and principles of the Manifesto for Agile Software Development still offer the best way I know to build software",
+   "quote_status": "verified",
+   "date": "2018-05-10",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "ron-jeffries"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "developers-should-abandon-agile",
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "jeffries-abandon-agile",
+    "url": "https://ronjeffries.com/articles/018-01ff/abandon-1/",
+    "title": "Developers Should Abandon Agile",
+    "publisher": "ronjeffries.com",
+    "author": "Ron Jeffries",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2018-05-10",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "fowler-agile-industrial-complex-2018",
+   "claim": "In his 2018 keynote at Agile Australia Fowler called it a travesty that an \"Agile Industrial Complex\" was imposing methods on people.",
+   "quote": "And yet what I'm hearing so much is the Agile Industrial Complex imposing methods upon people, and that to me is an absolute travesty.",
+   "quote_status": "verified",
+   "date": "2018-08-25",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors",
+    "certification-industry"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [
+    "agile-australia-2018"
+   ],
+   "documents": [
+    "state-of-agile-2018-talk"
+   ],
+   "source": {
+    "id": "fowler-state-of-agile-2018",
+    "url": "https://martinfowler.com/articles/agile-aus-2018.html",
+    "title": "The State of Agile Software in 2018",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "speech",
+    "published": "2018-08-25",
+    "read": "2026-11-27"
+   },
+   "note": "Quoted from the transcript Fowler published; he says in the talk that he is part of that complex himself.",
+   "disputed": null
+  },
+  {
+   "id": "fowler-faux-agile-2018",
+   "claim": "Fowler said that much of what was being done was faux-agile, disregarding the values and principles.",
+   "quote": "what is done is faux-agile, disregarding agile's values and principles.",
+   "quote_status": "verified",
+   "date": "2018-08-25",
+   "era": "industry-and-scale",
+   "threads": [
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [
+    "agile-australia-2018"
+   ],
+   "documents": [
+    "state-of-agile-2018-talk"
+   ],
+   "source": {
+    "id": "fowler-state-of-agile-2018",
+    "url": "https://martinfowler.com/articles/agile-aus-2018.html",
+    "title": "The State of Agile Software in 2018",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "speech",
+    "published": "2018-08-25",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "dib-detecting-agile-bs-2018",
+   "claim": "In October 2018 the U.S. Defense Innovation Board published a guide for telling real agile projects from waterfall ones \"in agile clothing\", since nearly every Department of Defense software project was now called agile.",
+   "quote": "Agile is a buzzword of software development, and so all DoD software development projects are, almost by default, now declared to be “agile.”",
+   "quote_status": "verified",
+   "date": "2018-10",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [],
+   "organisations": [
+    "us-dod"
+   ],
+   "events": [],
+   "documents": [
+    "dib-detecting-agile-bs"
+   ],
+   "source": {
+    "id": "dod-agile-bs",
+    "url": "https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/DIB_DETECTING_AGILE_BS_2018.10.05.PDF",
+    "title": "DIB Guide: Detecting Agile BS",
+    "publisher": "U.S. Department of Defense, Defense Innovation Board",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": "2018-10",
+    "read": "2026-11-27"
+   },
+   "note": "The document is marked \"WORKING DOCUMENT // DRAFT\", version 0.4, cleared for open publication on 9 October 2018.",
+   "disputed": null
+  },
+  {
+   "id": "pmi-acquires-disciplined-agile-2019",
+   "claim": "On 9 August 2019 the Project Management Institute announced that it had acquired Disciplined Agile.",
+   "quote": "Project Management Institute (PMI), the world’s leading not-for-profit membership association for the project management profession, today announced the acquisition of Disciplined Agile (DA).",
+   "quote_status": "verified",
+   "date": "2019-08-09",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-spread",
+    "certification-industry"
+   ],
+   "people": [
+    "scott-ambler",
+    "mark-lines"
+   ],
+   "organisations": [
+    "pmi",
+    "disciplined-agile"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "itweb-pmi-da",
+    "url": "https://www.itweb.co.za/article/project-management-institute-announces-acquisition-of-disciplined-agile/xnklOvzbRZ1v4Ymz",
+    "title": "Project Management Institute Announces Acquisition of Disciplined Agile",
+    "publisher": "Project Management Institute (press release carried by ITWeb)",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2019-08-09",
+    "read": "2026-11-27"
+   },
+   "note": "pmi.org refused the fetch tool (HTTP 403); the text is PMI's press release as carried by ITWeb, dated Philadelphia, 09 Aug 2019.",
+   "disputed": null
+  },
+  {
+   "id": "lee-spotify-never-implemented-2020",
+   "claim": "In April 2020 Jeremiah Lee, a former Spotify product manager, wrote that the squad model was only ever aspirational and never fully implemented there.",
+   "quote": "I learned the famed squad model was only ever aspirational and never fully implemented.",
+   "quote_status": "verified",
+   "date": "2020-04-19",
+   "era": "reckoning-and-now",
+   "threads": [
+    "the-spread",
+    "state-now"
+   ],
+   "people": [
+    "jeremiah-lee"
+   ],
+   "organisations": [
+    "spotify"
+   ],
+   "events": [],
+   "documents": [
+    "spotify-scaling-paper"
+   ],
+   "source": {
+    "id": "lee-failed-squad-goals",
+    "url": "https://www.jeremiahlee.com/posts/failed-squad-goals/",
+    "title": "Spotify's Failed #SquadGoals",
+    "publisher": "jeremiahlee.com",
+    "author": "Jeremiah Lee",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2020-04-19",
+    "read": "2026-11-27"
+   },
+   "note": "One former employee's account, in his own post; Spotify's own statement on the matter was not found.",
+   "disputed": {
+    "what": "Whether the \"Spotify model\" was ever how Spotify worked, and whether others should copy it.",
+    "positions": [
+     {
+      "who": "Kniberg and Ivarsson (2012)",
+      "says": "A snapshot of how Spotify worked at the time, not invented by them.",
+      "fact": "spotify-paper-2012"
+     },
+     {
+      "who": "Henrik Kniberg (2015)",
+      "says": "Never meant as a generic framework or model.",
+      "fact": "kniberg-not-a-framework-2015"
+     },
+     {
+      "who": "Jeremiah Lee (2020)",
+      "says": "Only ever aspirational, never fully implemented at Spotify.",
+      "fact": "lee-spotify-never-implemented-2020"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dodi-5000-87-2020",
+   "claim": "A U.S. Department of Defense instruction effective 2 October 2020 requires software programmes on its software acquisition pathway to use modern iterative methods such as agile or lean.",
+   "quote": "Programs will require government and contractor software teams to use modern iterative software development methodologies (e.g., agile or lean)",
+   "quote_status": "verified",
+   "date": "2020-10-02",
+   "era": "reckoning-and-now",
+   "threads": [
+    "the-spread",
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "us-dod"
+   ],
+   "events": [],
+   "documents": [
+    "dodi-5000-87"
+   ],
+   "source": {
+    "id": "dodi-5000-87",
+    "url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500087p.PDF",
+    "title": "DoD Instruction 5000.87: Operation of the Software Acquisition Pathway",
+    "publisher": "U.S. Department of Defense",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": "2020-10-02",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "scrum-guide-2020-less-prescriptive",
+   "claim": "The 2020 Scrum Guide was written to be less prescriptive, after the guide had grown more prescriptive over the years.",
+   "quote": "Over the years, the Scrum Guide started getting a bit more prescriptive. The 2020 version aimed to bring Scrum back to being a minimally sufficient framework by removing or softening",
+   "quote_status": "verified",
+   "date": "2020",
+   "era": "reckoning-and-now",
+   "threads": [
+    "the-spread",
+    "state-now"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide"
+   ],
+   "source": {
+    "id": "scrum-guide-revisions",
+    "url": "https://scrumguides.org/revisions.html",
+    "title": "Scrum Guide Revision History",
+    "publisher": "scrumguides.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "scrum-guide-revisions-list",
+   "claim": "The Scrum Guide revision history lists changes between the 2010, 2011, 2013, 2016, 2017 and 2020 versions.",
+   "quote": "Changes between 2017 and 2020 Scrum Guides [...] Changes between 2016 and 2017 Scrum Guides [...] Changes between 2013 and 2016 Scrum Guides [...] Changes between 2011 and 2013 Scrum Guides [...] Changes between 2010 and 2011 Scrum Guides",
+   "quote_status": "verified",
+   "date": "2020",
+   "era": "reckoning-and-now",
+   "threads": [
+    "the-spread"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide"
+   ],
+   "source": {
+    "id": "scrum-guide-revisions",
+    "url": "https://scrumguides.org/revisions.html",
+    "title": "Scrum Guide Revision History",
+    "publisher": "scrumguides.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "highsmith-2021-more-than-imagined",
+   "claim": "Twenty years on, Highsmith said the Manifesto had turned out to be more than its authors had imagined or hoped for.",
+   "quote": "Yeah, I think it turned out to be more than we had imagined or hoped for. Maybe in the back of some minds, there was hopefully this will help a lot, but I'm not sure that any of us thought it would take off the way it did.",
+   "quote_status": "verified",
+   "date": "2021-04-08",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now",
+    "the-manifesto"
+   ],
+   "people": [
+    "jim-highsmith"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "thoughtworks-20-years",
+    "url": "https://www.thoughtworks.com/podcasts/20-years-agile",
+    "title": "Twenty years of agile (podcast transcript)",
+    "publisher": "Thoughtworks",
+    "author": null,
+    "type": "primary",
+    "kind": "interview",
+    "published": "2021-04-08",
+    "read": "2026-11-27"
+   },
+   "note": "From the transcript of a Thoughtworks podcast published on 8 April 2021.",
+   "disputed": null
+  },
+  {
+   "id": "fowler-2021-faux-agile-everywhere",
+   "claim": "In the same 2021 conversation Fowler said Agile was everywhere, but that what one sees everywhere is a faux Agile rather than the real thing.",
+   "quote": "On the surface, things are looking really good, because Agile is everywhere. But the problem is that what you see everywhere is a faux Agile, as opposed to the real thing",
+   "quote_status": "verified",
+   "date": "2021-04-08",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now",
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "thoughtworks-20-years",
+    "url": "https://www.thoughtworks.com/podcasts/20-years-agile",
+    "title": "Twenty years of agile (podcast transcript)",
+    "publisher": "Thoughtworks",
+    "author": null,
+    "type": "primary",
+    "kind": "interview",
+    "published": "2021-04-08",
+    "read": "2026-11-27"
+   },
+   "note": "From the transcript of a Thoughtworks podcast published on 8 April 2021.",
+   "disputed": null
+  },
+  {
+   "id": "capital-one-agile-roles-2023",
+   "claim": "Banking Dive, citing Bloomberg, reported in January 2023 that Capital One had eliminated 1,100 \"agile\" technology roles.",
+   "quote": "Capital One eliminated 1,100 “agile” technology roles this week, Bloomberg reported Thursday, citing unnamed sources.",
+   "quote_status": "verified",
+   "date": "2023-01",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "capital-one"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "bankingdive-capital-one",
+    "url": "https://www.bankingdive.com/news/capital-one-cuts-1100-tech-jobs-agile/640861/",
+    "title": "Capital One cuts 1,100 tech jobs",
+    "publisher": "Banking Dive",
+    "author": null,
+    "type": "secondary",
+    "kind": "reporting",
+    "published": "2023-01-20",
+    "read": "2026-11-27"
+   },
+   "note": "Secondary reporting; the figure comes from unnamed sources via Bloomberg, whose own article was not fetched.",
+   "disputed": null
+  },
+  {
+   "id": "capital-one-statement-2023",
+   "claim": "Capital One told The Register that it was not moving away from Agile and that agile delivery had become part of its core engineering practices.",
+   "quote": "The company told The Reg that its Tech organization was \"not moving away from Agile and will continue to use Agile methodologies to deliver software,\" adding: \"this change reflects how agile processes have become part of our core engineering practices.",
+   "quote_status": "verified",
+   "date": "2023-01-20",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "capital-one"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "register-capital-one",
+    "url": "https://www.theregister.com/2023/01/20/capital_one/",
+    "title": "Capital One report on the end of its Agile job family",
+    "publisher": "The Register",
+    "author": null,
+    "type": "secondary",
+    "kind": "reporting",
+    "published": "2023-01-20",
+    "read": "2026-11-27"
+   },
+   "note": "The Register is the record of the company's words; no statement on Capital One's own site was found.",
+   "disputed": null
+  },
+  {
+   "id": "gao-agile-guide-2023",
+   "claim": "The U.S. Government Accountability Office published its Agile Assessment Guide on 28 November 2023, describing Agile as incremental development that is continuously evaluated.",
+   "quote": "Agile is an approach to software development in which software is developed incrementally and is continuously evaluated for functionality, quality, and customer satisfaction.",
+   "quote_status": "verified",
+   "date": "2023-11-28",
+   "era": "reckoning-and-now",
+   "threads": [
+    "the-spread",
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "gao"
+   ],
+   "events": [],
+   "documents": [
+    "gao-agile-guide"
+   ],
+   "source": {
+    "id": "gao-agile-guide",
+    "url": "https://www.gao.gov/products/gao-24-105506",
+    "title": "GAO Agile Assessment Guide: Best Practices for Adoption and Implementation",
+    "publisher": "U.S. Government Accountability Office",
+    "author": null,
+    "type": "primary",
+    "kind": "report",
+    "published": "2023-11-28",
+    "read": "2026-11-27"
+   },
+   "note": "The GAO page says the guide was reissued with revisions on 15 December 2023.",
+   "disputed": null
+  },
+  {
+   "id": "engprax-268-claim-2024",
+   "claim": "On 4 June 2024 the consultancy Engprax announced a survey of 600 software engineers which it said showed projects adopting Agile Manifesto practices were 268% more likely to fail.",
+   "quote": "Study consisting of 600 UK and US software engineers finds projects adopting Agile Manifesto practices are 268% more likely to fail than those which do the opposite.",
+   "quote_status": "disputed",
+   "date": "2024-06-04",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [
+    "junade-ali"
+   ],
+   "organisations": [
+    "engprax"
+   ],
+   "events": [],
+   "documents": [
+    "engprax-study"
+   ],
+   "source": {
+    "id": "engprax-268",
+    "url": "https://www.engprax.com/post/268-higher-failure-rates-for-agile-software-projects-study-finds",
+    "title": "268% Higher Failure Rates for Agile Software Projects, Study Finds",
+    "publisher": "Engprax",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2024-06-04",
+    "read": "2026-11-27"
+   },
+   "note": "The words are Engprax's own; what is disputed is the finding. The survey was run for a book promoting an alternative method, its fieldwork lasted five days, and a Manifesto author and others rejected its definition of Agile (see the other facts in this dispute).",
+   "disputed": {
+    "what": "Whether the survey shows that Agile projects fail 268% more often.",
+    "positions": [
+     {
+      "who": "Engprax",
+      "says": "Projects adopting Agile Manifesto practices are 268% more likely to fail.",
+      "fact": "engprax-268-claim-2024"
+     },
+     {
+      "who": "The Register",
+      "says": "The research could be seen as a thinly veiled plug for the Impact Engineering methodology.",
+      "fact": "register-268-thinly-veiled-plug"
+     },
+     {
+      "who": "Jon Kern, Manifesto author",
+      "says": "The research did not reflect what he would consider Agile.",
+      "fact": "kern-268-research-trash"
+     },
+     {
+      "who": "JB's Notes (a developer's newsletter)",
+      "says": "Four days of fieldwork and 600 respondents are too little for the claim.",
+      "fact": "blogger-268-four-days"
+     }
+    ]
+   }
+  },
+  {
+   "id": "engprax-study-for-a-book",
+   "claim": "Engprax's announcement says the research was conducted for a new book, Impact Engineering, released the same day, and that projects using the book's approach failed only 10% of the time.",
+   "quote": "Today, new research conducted for a new book, Impact Engineering, has shown that 65% software projects adopting Agile requirements engineering practices fail to be delivered on time and within budget, to a high standard of quality. By contrast, projects adopting a new Impact Engineering approach detailed in a new book released today only failed 10% of the time.",
+   "quote_status": "verified",
+   "date": "2024-06-04",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [
+    "junade-ali"
+   ],
+   "organisations": [
+    "engprax"
+   ],
+   "events": [],
+   "documents": [
+    "engprax-study"
+   ],
+   "source": {
+    "id": "engprax-268",
+    "url": "https://www.engprax.com/post/268-higher-failure-rates-for-agile-software-projects-study-finds",
+    "title": "268% Higher Failure Rates for Agile Software Projects, Study Finds",
+    "publisher": "Engprax",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2024-06-04",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "engprax-fieldwork",
+   "claim": "The fieldwork ran from 3 to 7 May 2024 with 600 software engineers, 250 in the UK and 350 in the USA.",
+   "quote": "saw participation from 600 software engineers (250 in the UK and 350 in the USA). Fieldwork was conducted from 3rd to 7th May 2024.",
+   "quote_status": "verified",
+   "date": "2024-05",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "engprax"
+   ],
+   "events": [],
+   "documents": [
+    "engprax-study"
+   ],
+   "source": {
+    "id": "engprax-268",
+    "url": "https://www.engprax.com/post/268-higher-failure-rates-for-agile-software-projects-study-finds",
+    "title": "268% Higher Failure Rates for Agile Software Projects, Study Finds",
+    "publisher": "Engprax",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2024-06-04",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "register-268-thinly-veiled-plug",
+   "claim": "The Register reported the study while noting that it could be seen as a thinly veiled plug for the Impact Engineering methodology.",
+   "quote": "Even though the research commissioned by consultancy Engprax could be seen as nothing more than a thinly veiled plug for the Impact Engineering methodology",
+   "quote_status": "verified",
+   "date": "2024-06-05",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "engprax"
+   ],
+   "events": [],
+   "documents": [
+    "engprax-study"
+   ],
+   "source": {
+    "id": "register-268",
+    "url": "https://www.theregister.com/2024/06/05/agile_failure_rates/",
+    "title": "Study finds 268% higher failure rates for Agile software projects",
+    "publisher": "The Register",
+    "author": null,
+    "type": "secondary",
+    "kind": "reporting",
+    "published": "2024-06-05",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "blogger-268-four-days",
+   "claim": "A developer's newsletter questioned the study's short fieldwork and small sample.",
+   "quote": "To me, I find it odd that this study only lasted four days. [...] Also, that’s a very small number of software developers to interview.",
+   "quote_status": "verified",
+   "date": "2024-06-20",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "engprax-study"
+   ],
+   "source": {
+    "id": "josh-bl-268",
+    "url": "https://buttondown.com/JoshBl/archive/about-that-study-on-the-failure-rate-of-projects/",
+    "title": "About that study on the failure rate of projects",
+    "publisher": "JB's Notes (buttondown.com)",
+    "author": null,
+    "type": "secondary",
+    "kind": "own-post",
+    "published": "2024-06-20",
+    "read": "2026-11-27"
+   },
+   "note": "One individual critic, cited as an example of the criticism; not an authority. The fieldwork dates span five calendar days (3 to 7 May).",
+   "disputed": null
+  },
+  {
+   "id": "kern-268-research-trash",
+   "claim": "Manifesto author Jon Kern told The Register that the research was \"trash\" and did not reflect what he would consider Agile.",
+   "quote": "I thought the research was trash. It didn't even remotely, shall I say, mirror what I would consider to be Agile.",
+   "quote_status": "verified",
+   "date": "2024-07-16",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now",
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "jon-kern"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "engprax-study"
+   ],
+   "source": {
+    "id": "register-kern-2024",
+    "url": "https://www.theregister.com/2024/07/16/jon_kern/",
+    "title": "Agile Manifesto co-author blasts failure rates report, talks up 'reimagining' project",
+    "publisher": "The Register",
+    "author": null,
+    "type": "secondary",
+    "kind": "interview",
+    "published": "2024-07-16",
+    "read": "2026-11-27"
+   },
+   "note": "An interview: The Register is the record of the words.",
+   "disputed": null
+  },
+  {
+   "id": "kern-2024-back-to-heavy-processes",
+   "claim": "Kern said the spread of processes and frameworks felt like stepping back in time, as if the Manifesto had never existed.",
+   "quote": "\"It feels like we stepped back in time,\" he tells The Reg. \"As if the manifesto never existed, and we're back to heavy processes.\"",
+   "quote_status": "verified",
+   "date": "2024-07-16",
+   "era": "reckoning-and-now",
+   "threads": [
+    "critiques-from-the-authors",
+    "state-now"
+   ],
+   "people": [
+    "jon-kern"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "register-kern-2024",
+    "url": "https://www.theregister.com/2024/07/16/jon_kern/",
+    "title": "Agile Manifesto co-author blasts failure rates report, talks up 'reimagining' project",
+    "publisher": "The Register",
+    "author": null,
+    "type": "secondary",
+    "kind": "interview",
+    "published": "2024-07-16",
+    "read": "2026-11-27"
+   },
+   "note": "An interview: The Register is the record of the words.",
+   "disputed": null
+  },
+  {
+   "id": "pmi-agile-alliance-agreement-2024",
+   "claim": "PMI signed an agreement on 31 December 2024 under which the Agile Alliance joined PMI.",
+   "quote": "signed an agreement on 31 December 2024 through which Agile Alliance® joins PMI. Agile Alliance is a global non-profit membership organization founded in 2001 by some of the original authors of the Manifesto for Agile Software Development",
+   "quote_status": "verified",
+   "date": "2024-12-31",
+   "era": "reckoning-and-now",
+   "threads": [
+    "the-spread",
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "pmi",
+    "agile-alliance"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "pmi-aa-mirror",
+    "url": "https://markets.financialcontent.com/stocks/article/bizwire-2025-1-3-agile-alliance-joins-project-management-institute-pmi",
+    "title": "Agile Alliance Joins Project Management Institute (PMI)",
+    "publisher": "Project Management Institute (Business Wire release carried by FinancialContent)",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2025-01-03",
+    "read": "2026-11-27"
+   },
+   "note": "pmi.org, agilealliance.org and businesswire.com refused the fetch tool (HTTP 403); the text is the Business Wire release as carried by FinancialContent, which labels it third-party content.",
+   "disputed": null
+  },
+  {
+   "id": "pmi-agile-alliance-governance",
+   "claim": "The announcement said the body would operate as PMI Agile Alliance, keep its membership structure and elected board, and that its staff would transfer to PMI.",
+   "quote": "now operating as PMI Agile Alliance. [...] PMI Agile Alliance will maintain its membership structure and elected Board, continuing its core mission and values while championing agility and the values and principles of the manifesto.",
+   "quote_status": "verified",
+   "date": "2025-01-03",
+   "era": "reckoning-and-now",
+   "threads": [
+    "the-spread",
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "pmi",
+    "agile-alliance"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "pmi-aa-mirror",
+    "url": "https://markets.financialcontent.com/stocks/article/bizwire-2025-1-3-agile-alliance-joins-project-management-institute-pmi",
+    "title": "Agile Alliance Joins Project Management Institute (PMI)",
+    "publisher": "Project Management Institute (Business Wire release carried by FinancialContent)",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2025-01-03",
+    "read": "2026-11-27"
+   },
+   "note": "pmi.org, agilealliance.org and businesswire.com refused the fetch tool (HTTP 403); the text is the Business Wire release as carried by FinancialContent, which labels it third-party content. The Agile Alliance's own announcement was not readable for the same reason.",
+   "disputed": null
+  },
+  {
+   "id": "pmi-agile-alliance-critics-2025",
+   "claim": "InfoQ reported that critics feared a dilution of Agile values and a loss of independence for the Agile Alliance.",
+   "quote": "critics express concerns about the potential dilution of Agile values and the loss of independence for Agile Alliance.",
+   "quote_status": "verified",
+   "date": "2025-01",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "pmi",
+    "agile-alliance"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "infoq-aa-pmi",
+    "url": "https://www.infoq.com/news/2025/01/agile-alliance-joins-pmi",
+    "title": "Agile Alliance Joins PMI",
+    "publisher": "InfoQ",
+    "author": null,
+    "type": "secondary",
+    "kind": "reporting",
+    "published": "2025-01",
+    "read": "2026-11-27"
+   },
+   "note": "Secondary reporting; the critics are not named in the passage quoted.",
+   "disputed": null
+  },
+  {
+   "id": "scrum-alliance-community-2025",
+   "claim": "In its 2025 annual report the Scrum Alliance describes itself as a global community of nearly 1.8 million professionals.",
+   "quote": "As a global community of nearly 1.8 million professionals",
+   "quote_status": "verified",
+   "date": "2025",
+   "era": "reckoning-and-now",
+   "threads": [
+    "certification-industry",
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "scrum-alliance"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "scrum-alliance-annual-2025",
+    "url": "https://www.scrumalliance.org/about/annual-report-2025",
+    "title": "Scrum Alliance 2025 Annual Report",
+    "publisher": "Scrum Alliance",
+    "author": null,
+    "type": "primary",
+    "kind": "report",
+    "published": "2025",
+    "read": "2026-11-27"
+   },
+   "note": "The organisation's own figure, not independently audited; the report does not say in the passage quoted how the number is counted.",
+   "disputed": null
+  },
+  {
+   "id": "state-of-agile-18th-2025",
+   "claim": "On 28 October 2025 the software vendor Digital.ai released its 18th annual State of Agile Report, reporting that AI adoption among respondents had risen from 68% to 84%.",
+   "quote": "Digital.ai, provider of the only AI-powered software delivery platform for the enterprise, today released its 18th annual State of Agile Report [...] AI adoption has surged: From 68% to 84%",
+   "quote_status": "verified",
+   "date": "2025-10-28",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "digital-ai"
+   ],
+   "events": [],
+   "documents": [
+    "state-of-agile-report"
+   ],
+   "source": {
+    "id": "financialcontent-18th",
+    "url": "https://markets.financialcontent.com/lightport.lightport1/article/bizwire-2025-10-28-digitalais-18th-state-of-agile-report-marks-the-start-of-the-fourth-wave-of-software-delivery-ai-is-transforming-agile-from-a-team-practice-into-an-enterprise-wide-advantage",
+    "title": "Digital.ai's 18th State of Agile Report Marks the Start of the Fourth Wave of Software Delivery",
+    "publisher": "Digital.ai (Business Wire release carried by FinancialContent)",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2025-10-28",
+    "read": "2026-11-27"
+   },
+   "note": "A vendor survey, described here from the vendor's own press release (Business Wire text carried by FinancialContent; digital.ai refused the fetch tool with HTTP 403). The release does not give the number of respondents; the full report was not read.",
+   "disputed": null
+  },
+  {
+   "id": "state-of-agile-18th-no-frameworks",
+   "claim": "A Scrum.org blog post noted that the 18th report, for the first time in its history, did not ask about team-level frameworks and turned to AI instead.",
+   "quote": "For the first time in its 18-year history, Digital.ai didn’t ask about team-level frameworks.",
+   "quote_status": "verified",
+   "date": "2025",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "digital-ai",
+    "scrum-org"
+   ],
+   "events": [],
+   "documents": [
+    "state-of-agile-report"
+   ],
+   "source": {
+    "id": "scrumorg-18th-state",
+    "url": "https://www.scrum.org/resources/blog/18th-state-agile-report",
+    "title": "18th State of Agile Report (blog post)",
+    "publisher": "Scrum.org",
+    "author": null,
+    "type": "secondary",
+    "kind": "own-post",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "Secondary: a Scrum.org blogger's reading of the report.",
+   "disputed": null
+  },
+  {
+   "id": "thoughtworks-retreat-2026",
+   "claim": "Thoughtworks marked the 25th anniversary of the Manifesto with a retreat in Utah from 1 to 3 February 2026 on software development in the age of AI.",
+   "quote": "is marking the 25th anniversary of the Agile Manifesto by convening clients, practitioners and industry leaders for the Future of Software Development Retreat. [...] Taking place February 1–3 in Park City, Utah",
+   "quote_status": "verified",
+   "date": "2026-02",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "thoughtworks"
+   ],
+   "events": [
+    "future-of-software-development-2026"
+   ],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "thoughtworks-retreat-2026",
+    "url": "https://www.thoughtworks.com/en-us/about-us/news/2026/future-of-software-development-retreat",
+    "title": "Thoughtworks marks 25th anniversary of Agile Manifesto with Future of Software Development Retreat",
+    "publisher": "Thoughtworks",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2026-02-02",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  },
+  {
+   "id": "fowler-2026-ai-foundations",
+   "claim": "Fowler said the event gathered those exploring the change AI brings to the foundations of how software is built.",
+   "quote": "\"With this event, we are gathering those who are exploring the change AI brings to the very foundations of how we build software.\"",
+   "quote_status": "verified",
+   "date": "2026-02-02",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [
+    "thoughtworks"
+   ],
+   "events": [
+    "future-of-software-development-2026"
+   ],
+   "documents": [],
+   "source": {
+    "id": "thoughtworks-retreat-2026",
+    "url": "https://www.thoughtworks.com/en-us/about-us/news/2026/future-of-software-development-retreat",
+    "title": "Thoughtworks marks 25th anniversary of Agile Manifesto with Future of Software Development Retreat",
+    "publisher": "Thoughtworks",
+    "author": null,
+    "type": "primary",
+    "kind": "press-release",
+    "published": "2026-02-02",
+    "read": "2026-11-27"
+   },
+   "note": "Fowler's words as given in the Thoughtworks press release.",
+   "disputed": null
+  },
+  {
+   "id": "fowler-2026-utah-nod",
+   "claim": "Fowler wrote that the workshop was held in the mountains of Utah as a nod to the 25th anniversary of the writing of the Manifesto.",
+   "quote": "held in the mountains of Utah as a nod to the 25th anniversary of the writing of Manifesto for Agile Software Development",
+   "quote_status": "verified",
+   "date": "2026-02",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [
+    "future-of-software-development-2026"
+   ],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "fowler-future-2026",
+    "url": "https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html",
+    "title": "Future Of Software Development",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2026",
+    "read": "2026-11-27"
+   },
+   "note": "Fowler heads the section \"Deer Valley, Utah, February 2026\"; the Thoughtworks release says Park City, Utah. The workshop ran under the Chatham House Rule.",
+   "disputed": null
+  },
+  {
+   "id": "kern-2026-manifesto-will-endure",
+   "claim": "At the 25th anniversary Kern told The Register that the Manifesto would endure because its first value, individuals and interactions, is key.",
+   "quote": "\"It's amazing that those simple amounts of words did so much for the world, but I think it will endure because the first bullet – individuals and interactions – really is key,\" Kern says.",
+   "quote_status": "verified",
+   "date": "2026-02-19",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now",
+    "critiques-from-the-authors"
+   ],
+   "people": [
+    "jon-kern"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "agile-manifesto"
+   ],
+   "source": {
+    "id": "register-kern-2026",
+    "url": "https://www.theregister.com/2026/02/19/jon_kern_vibe_coding/",
+    "title": "Agile Manifesto turns 25 - just in time for vibe coding to test it",
+    "publisher": "The Register",
+    "author": null,
+    "type": "secondary",
+    "kind": "interview",
+    "published": "2026-02-19",
+    "read": "2026-11-27"
+   },
+   "note": "An interview: The Register is the record of the words.",
+   "disputed": null
+  },
+  {
+   "id": "kern-2026-agility-and-ai",
+   "claim": "Kern said of AI-assisted \"vibe coding\" that developers need to understand agility more than ever and not be swept away by the speed of generating code.",
+   "quote": "That's why I say you need to understand agility more than ever, and the Agile Manifesto, while you're waiting for the vibe coding to happen... brush up on some things!",
+   "quote_status": "verified",
+   "date": "2026-02-19",
+   "era": "reckoning-and-now",
+   "threads": [
+    "state-now"
+   ],
+   "people": [
+    "jon-kern"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "register-kern-2026",
+    "url": "https://www.theregister.com/2026/02/19/jon_kern_vibe_coding/",
+    "title": "Agile Manifesto turns 25 - just in time for vibe coding to test it",
+    "publisher": "The Register",
+    "author": null,
+    "type": "secondary",
+    "kind": "interview",
+    "published": "2026-02-19",
+    "read": "2026-11-27"
+   },
+   "note": "An interview: The Register is the record of the words.",
+   "disputed": null
+  },
+  {
+   "id": "scrum-org-certified-count-2026",
+   "claim": "Scrum.org's own count page showed over 1,231,400 Professional Scrum certifications held when read in November 2026.",
+   "quote": "Over 1,231,400 Professional Scrum Certified",
+   "quote_status": "verified",
+   "date": "2026-11",
+   "era": "reckoning-and-now",
+   "threads": [
+    "certification-industry",
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "scrum-org"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "scrumorg-cert-count",
+    "url": "https://www.scrum.org/professional-scrum-certifications/count",
+    "title": "Professional Scrum Certification Count",
+    "publisher": "Scrum.org",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The organisation's own running figure as displayed on 2026-11-27; it changes over time and counts certifications, not necessarily distinct people.",
+   "disputed": null
+  },
+  {
+   "id": "safe-trained-count-2026",
+   "claim": "Scaled Agile's own page said, when read in November 2026, that more than 1,000,000 practitioners had been trained in SAFe and more than 20,000 enterprises had adopted it.",
+   "quote": "has been adopted by more than 20,000 enterprises across the globe. More than 1,000,000 practitioners have been trained through a role-based curriculum",
+   "quote_status": "verified",
+   "date": "2026-11",
+   "era": "reckoning-and-now",
+   "threads": [
+    "certification-industry",
+    "state-now"
+   ],
+   "people": [],
+   "organisations": [
+    "scaled-agile"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "safe-about",
+    "url": "https://scaledagile.com/about/about-us/",
+    "title": "About Scaled Agile",
+    "publisher": "Scaled Agile, Inc.",
+    "author": null,
+    "type": "primary",
+    "kind": "document",
+    "published": null,
+    "read": "2026-11-27"
+   },
+   "note": "The company's own figures as displayed on 2026-11-27; not independently verified.",
+   "disputed": null
+  },
+  {
+   "id": "pull-requests-from-open-source",
+   "claim": "Fowler describes pull requests, now common on software projects, as an artefact of GitHub that grew up mostly in open-source projects.",
+   "quote": "Pull Requests, an artifact of GitHub, are now widely used on software projects. [...] They developed mostly in the context of feature branching in open-source projects",
+   "quote_status": "verified",
+   "date": "2024-01-18",
+   "era": "reckoning-and-now",
+   "threads": [
+    "bridge-open-source"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "id": "fowler-ci",
+    "url": "https://martinfowler.com/articles/continuousIntegration.html",
+    "title": "Continuous Integration",
+    "publisher": "martinfowler.com",
+    "author": "Martin Fowler",
+    "type": "primary",
+    "kind": "own-post",
+    "published": "2024-01-18",
+    "read": "2026-11-27"
+   },
+   "disputed": null
+  }
+ ]
+}

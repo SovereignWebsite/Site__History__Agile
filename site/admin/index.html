@@ -3,119 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How this site was made: Agile</title>
-<meta name="description" content="How this site was made: the request, the agents, the commits, the design rounds and the test runs.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Agile">
+<title>How this site was made · The history of Agile</title>
+<meta name="description" content="Who built this site, from what brief, by what method, and what could not be sourced.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The history of Agile">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://agile.history.sovereignweb.site/admin/">
-<meta property="og:title" content="How this site was made: Agile">
-<meta property="og:description" content="How this site was made: the request, the agents, the commits, the design rounds and the test runs.">
+<meta property="og:title" content="How this site was made · The history of Agile">
+<meta property="og:description" content="Who built this site, from what brief, by what method, and what could not be sourced.">
 <meta property="og:image" content="https://agile.history.sovereignweb.site/assets/share/card-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Agile">
+<meta property="og:image:alt" content="The history of Agile: every claim with its source">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How this site was made: Agile">
-<meta name="twitter:description" content="How this site was made: the request, the agents, the commits, the design rounds and the test runs.">
+<meta name="twitter:title" content="How this site was made · The history of Agile">
+<meta name="twitter:description" content="Who built this site, from what brief, by what method, and what could not be sourced.">
 <meta name="twitter:image" content="https://agile.history.sovereignweb.site/assets/share/card-1200x630.jpg">
 <link rel="canonical" href="https://agile.history.sovereignweb.site/admin/">
-<style>
-:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5d5c57;--accent:#2f6b4f;--line:#e4e1d8}
-@media (prefers-color-scheme:dark){:root{--bg:#141513;--fg:#ecebe6;--muted:#a8a69e;--accent:#7fc3a0;--line:#2c2d29}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-main{max-width:44rem;margin:0 auto;padding:10vh 1rem 4rem}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem}
-.mark{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
-h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:.4rem 0 1rem}
-p{color:var(--muted);margin:0 0 1rem}a{color:var(--accent)}
-footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
-/* The Sovereign Website credit on a customer's site: one small, muted control at the far top right that opens a
-   pop-up menu of the family links. Not a strip and not a menu bar: the site is about its owner (Dinis, 20 November
-   2026: "It needs to fundamentally be about the site and who is it about ... top right pop-up menu").
-   CSS only (details/summary), so no script and no CSP issue. It sits in the page's corner, above the owner's header;
-   a site whose own header uses that corner moves it with --family-top / --family-right.
-   To remove it, the owner sets one attribute: <html data-family-credit="off">. */
-.family-credit{--fam-fg:var(--family-fg,#5a5a5a);--fam-strong:var(--family-fg-strong,#111);--fam-bg:var(--family-bg,#fff);
-  position:absolute;top:var(--family-top,.4rem);right:var(--family-right,.75rem);z-index:50;font-size:.75rem;line-height:1.4}
-@media (prefers-color-scheme:dark){.family-credit{--fam-fg:var(--family-fg,#b5b5b5);--fam-strong:var(--family-fg-strong,#fff);--fam-bg:var(--family-bg,#1c1c1c)}}
-.family-credit summary{display:inline-flex;align-items:center;gap:.3rem;cursor:pointer;color:var(--fam-fg);list-style:none;min-height:24px;padding:.15rem .3rem;border-radius:4px}
-.family-credit summary::-webkit-details-marker{display:none}
-.family-credit summary::after{content:"";width:.35rem;height:.35rem;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translateY(-2px)}
-.family-credit summary:hover,.family-credit summary:focus-visible,.family-credit[open] summary{color:var(--fam-strong)}
-.family-credit ul{position:absolute;right:0;top:100%;margin:.25rem 0 0;padding:.35rem 0;list-style:none;min-width:11rem;
-  background:var(--fam-bg);border:1px solid rgba(127,127,127,.3);border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.12)}
-.family-credit a{display:block;padding:.3rem .8rem;min-height:24px;color:var(--fam-fg);text-decoration:none}
-.family-credit a:hover,.family-credit a:focus-visible{color:var(--fam-strong);background:rgba(127,127,127,.1)}
-.family-credit .family-gap{border-bottom:1px solid rgba(127,127,127,.25);padding-bottom:.3rem;margin-bottom:.3rem}
-[data-family-credit="off"] .family-credit{display:none}
-@media print{.family-credit{display:none}}
-.top{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;max-width:44rem;margin:0 auto;padding:2.2rem 1rem 0}
-.top .name{font-weight:600;color:var(--fg);text-decoration:none}
-.own{display:flex;gap:1rem;margin-left:auto;font-size:.95rem}
-.own a,.site-links a{color:var(--accent);font-weight:600}
-.site-links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-bottom:.8rem;font-size:.95rem}
-@media (max-width:40rem){.own{margin:0;width:100%}}
-h2{font-size:1.25rem;margin:2rem 0 .5rem}ol,ul.plain{color:var(--muted);padding-left:1.2rem}li{margin:.35rem 0}
-pre{background:rgba(127,127,127,.1);padding:.8rem 1rem;border-radius:6px;white-space:pre-wrap;font-size:.9rem;color:var(--fg)}
-code{font-size:.9em}main a,main code{overflow-wrap:anywhere}
-@media (max-width:599px){footer,.family-credit,.family,.site-links{font-size:15px}}
-</style>
+<link rel="alternate" type="text/markdown" href="/admin/index.md">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script>try{var h=document.documentElement;if(!h.hasAttribute('data-preview')){var d=localStorage.getItem('design');if(d)h.setAttribute('data-design',d)}}catch(e){}</script>
+<link rel="stylesheet" href="/style.css?v=64cf5440">
+<style>html:not([data-design]),html[data-design="1"]{--accent:#8a3324}</style>
+<script src="/app.js?v=64cf5440" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<details class="family-credit">
-  <summary>Sovereign Website</summary>
-  <ul>
-    <li><a href="/start/">Start here</a></li>
-    <li><a href="/agents/">Use with your AI</a></li>
-    <li class="family-gap"><a href="/admin/">How this site was made</a></li>
-    <li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li>
-    <li><a href="https://sovereignwebsite.org/">Principles</a></li>
-    <li><a href="https://sovereignwebsite.site/">Hosted</a></li>
-    <li><a href="https://hub.sovereignweb.site/">Hub</a></li>
-    <li><a href="https://agents.sovereignweb.site/">Agents</a></li>
-    <li><a href="https://vault.sovereignwebsite.site/">Vault</a></li>
-    <li><a href="https://agenticcells.ai/">AgentiCCells</a></li>
-    <li><a href="https://riskmandate.ai/">RiskMandate</a></li>
-    <li><a href="https://newsroom.sgit.ai/">Newsroom</a></li>
-  </ul>
-</details>
-<header class="top">
-  <a class="name" href="/">Agile</a>
-  <nav class="own" aria-label="This site">
-    <a href="/start/">Start here</a>
-    <a href="/agents/">Use with your AI</a>
-  </nav>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site">
+<p class="brand"><a href="/">The history of Agile</a></p>
+<nav aria-label="Sections"><ul><li><a href="/">Home</a></li><li><a href="/timeline/">Timeline</a></li><li><a href="/eras/">Eras</a></li><li><a href="/threads/">How it evolved</a></li><li><a href="/people/">People</a></li><li><a href="/organisations/">Organisations</a></li><li><a href="/documents/">Documents</a></li><li><a href="/disputed/">What is disputed</a></li><li><a href="/sources/">Sources</a></li><li><a href="/connect/">Connect the dots</a></li></ul></nav>
+<div class="tools"><details class="chooser"><summary>Choose a design</summary><div class="chooser-panel"><ul class="cards"><li><a href="/designs/1.html"><span class="swatch d1" aria-hidden="true">Aa</span><strong>1. Reading room</strong><span>Cream paper, a book serif</span></a></li><li><a href="/designs/2.html"><span class="swatch d2" aria-hidden="true">Aa</span><strong>2. Broadsheet</strong><span>Black on white, newspaper rules</span></a></li><li><a href="/designs/3.html"><span class="swatch d3" aria-hidden="true">Aa</span><strong>3. Terminal</strong><span>Dark, monospace, green ink</span></a></li><li><a href="/designs/4.html"><span class="swatch d4" aria-hidden="true">Aa</span><strong>4. Index cards</strong><span>Bright cards, a plain sans</span></a></li><li><a href="/designs/5.html"><span class="swatch d5" aria-hidden="true">Aa</span><strong>5. Blueprint</strong><span>Deep blue, drawn on a grid</span></a></li></ul><p class="all"><a href="/designs/">All five, side by side</a></p></div></details><details class="family-credit"><summary><span aria-hidden="true">⋮</span><span class="vh">Sovereign Website</span></summary><ul><li><a href="/start/">Start here</a></li><li><a href="/agents/">Use with your AI</a></li><li class="family-gap"><a href="/admin/">How this site was made</a></li><li><a href="https://sovereignwebsite.ai/">Sovereign Website</a></li><li><a href="https://sovereignwebsite.org/">Principles</a></li><li><a href="https://sovereignwebsite.site/">Hosted</a></li><li><a href="https://hub.sovereignweb.site/">Hub</a></li><li><a href="https://agents.sovereignweb.site/">Agents</a></li><li><a href="https://vault.sovereignwebsite.site/">Vault</a></li><li><a href="https://agenticcells.ai/">AgentiCCells</a></li><li><a href="https://riskmandate.ai/">RiskMandate</a></li><li><a href="https://newsroom.sgit.ai/">Newsroom</a></li></ul></details></div>
 </header>
-<main id="main">
-<div class="mark">How this site was made</div>
-<h1>How this site was made</h1>
-<p>Everything that made this site is public, so you can check it.</p>
-<h2>The request</h2>
-<p>The site began as one request in the Sovereign Website factory: <a href="https://github.com/SovereignWebsite/SovereignWebsite__IaC/tree/dev/requests">SovereignWebsite__IaC/requests</a>. The pipeline made the repository, the address and its certificate.</p>
-<h2>The agents</h2>
-<p>The agents that work on this site are listed in <a href="/data/agents.json">data/agents.json</a>, each with its name and its role. Each signs its commits with a key published at <a href="https://agents.sovereignweb.site/">agents.sovereignweb.site</a>.</p>
-<h2>Every change</h2>
-<ul class="plain">
-<li><a href="https://github.com/SovereignWebsite/Site__History__Agile/commits/dev">The commits</a>: who changed what, and when.</li>
-<li><a href="https://github.com/SovereignWebsite/Site__History__Agile/actions">The workflow runs</a>: each publish of the site.</li>
-</ul>
-<h2>Design rounds</h2>
-<p>Each design round and its review is in the design agent's <a href="https://design.agents.sovereignweb.site/back-office.html">back office</a>.</p>
-<h2>Synthetic user runs</h2>
-<p>Runs of synthetic users against this site, and what they found, are listed here as the site's agents record them.</p>
 
-<footer>
-<nav class="site-links" aria-label="About this site">
-  <a href="/start/">Start here</a>
-  <a href="/agents/">Use with your AI</a>
-  <a href="/admin/">How this site was made</a>
-  <a href="/policy/">How this site is governed</a>
-</nav>
-A sovereign website, made with the <a href="https://sovereignwebsite.org/">open pattern</a>. Source: <a href="https://github.com/SovereignWebsite/Site__History__Agile">github.com/SovereignWebsite/Site__History__Agile</a>.
-</footer>
+<main id="main">
+<p class="version">150 facts, 83% from primary sources · <a href="/admin/index.md">This page as markdown</a></p>
+<h1>How this site was made</h1>
+<p class="lead">Built on 27 November 2026 by c.history, an AI agent working for Dinis Cruz, with one research sub-agent per history. Nothing here is hidden: the method, the checks and the gaps.</p>
+<h2>The brief</h2>
+<p>Dinis Cruz asked for &quot;a mix of Wikipedia, research, state of affairs&quot;: where it starts, what happened, the evolutions and where things stand, for someone who wants to learn, with &quot;the whole provenance model&quot; so a reader can &quot;connect the dots&quot;.</p>
+<h2>The method: facts as data first</h2>
+<ol><li>Each source was fetched and its text kept (<code>docs/tools/fetch_source.mjs</code>).</li>
+<li>Each claim was written as one record with the exact words of the source (<code>site/data/facts.json</code>).</li>
+<li>A check compares every quote, word for word, with the text that was fetched, and refuses the build if one is not there (<code>docs/tools/check_facts.mjs</code>). All 150 quotes pass.</li>
+<li>c.history then re-read a sample of the facts against their sources by hand, and removed or corrected what did not hold.</li>
+<li>The people, organisations, events and documents, and the timeline, are derived from the facts (<code>docs/tools/derive.mjs</code>).</li>
+<li>The pages and their markdown twins are rendered from the data (<code>docs/tools/build.mjs</code>). No page is written by hand.</li></ol>
+<h2>The numbers</h2>
+<ul><li>150 facts from 73 sources; 83% of the facts rest on a primary source.</li>
+<li>1 quotes are marked paraphrased or disputed, with a note. See <a href="/disputed/">what is disputed</a>.</li>
+<li>110 people, organisations, events and documents; 6 eras; 7 threads.</li>
+<li>The version of each build is made by the publishing pipeline and shown at the foot of every page.</li></ul>
+<h2>What a check cannot do</h2>
+<p>The check proves that a quote is in the source that was read. It does not prove that the source is right, that the claim in our words is a fair reading of the quote, or that nothing important is missing. Those are judgements, made by an AI agent and reviewed by a second pass, and they can be wrong. If you find one, <a href="/start/">here is how to correct it</a>.</p>
+<h2>What could not be sourced</h2>
+<pre class="notfound"># Not found, not sourced, or blocked (read 2026-11-27)
+
+Everything here was left OUT of `data/facts.json` (or kept only in the weaker form stated). Nothing below should be written on the site as a fact until a source is fetched.
+
+## Hosts that refused or did not answer the fetch tool
+
+| Host | Result | What it cost |
+|---|---|---|
+| agilealliance.org | HTTP 403 on every page tried (the-alliance, agile101, agile-manifesto-history, the PMI announcement, the Agile20Reflect post) | No Agile Alliance page was read. Its founding (late 2001) rests on Fowler; the PMI combination rests on the PMI release. Nothing on the Agile conferences, the Alliance's own timeline, or its 20th anniversary material. |
+| pmi.org | HTTP 403 | PMI's own pages not read. The two PMI press releases were read on other hosts carrying the same text (ITWeb for 2019; FinancialContent's copy of the Business Wire release for 2025), said so in each fact's note. |
+| businesswire.com | HTTP 403 | As above; also the 17th State of Agile release (January 2024) was not read. |
+| digital.ai | HTTP 403 | The State of Agile reports themselves were not read, only the 18th edition's press release (via FinancialContent) and a Scrum.org blog post about it. |
+| streetinsider.com | HTTP 403 | (tried as a mirror) |
+| scrumalliance.org/about | HTTP 500; /about-us and the 2025 annual report worked | No Scrum Alliance page stating its founding year or the number of CSM holders was found. |
+| heartofagile.com | HTTP 429 first, then 200 | Home page has no account of the origin; Cockburn's own biography page used instead. The CrossTalk article PDF was not fetched. |
+| www-scf.usc.edu, cse.msu.edu, csse.usc.edu, cs.umd.edu (403) | no connection / refused | Royce 1970 was read from praxisframework.org instead (OCR of the IEEE WESCON reprint). Boehm's spiral paper was NOT read at all. |
+| leadinganswers.typepad.com | HTTP 403 | (second Royce copy) |
+| catb.org | HTTP 503 once, then 200 | Read on the second attempt. |
+| poppendieck.com | no connection over https; http returned the blog front page for every address | The Poppendiecks' essay was read on leanessays.com. |
+| ruby-doc.com | no connection | Programming Ruby's free online edition not read. |
+| agilebusiness.org | HTTP 404 on two guessed addresses | DSDM's own history not read. |
+| jedi.be (Patrick Debois) | HTTP 404 on the guessed address | Debois's own account of devopsdays not read. |
+| wiki.c2.com | JavaScript-only page (57 characters of text) | The original WikiWikiWeb history page not read; c2.com/doc/etymology.html used instead. |
+| hbr.org | 200, but only the opening paragraph is outside the paywall | The rugby passage of Takeuchi and Nonaka is not quoted. |
+| web.archive.org, gnu.org | not tried (no need arose) | |
+
+## Looked for and not found in a source I could fetch
+
+- **PMI-ACP launched in 2011.** pmi.org blocked; Wikipedia's PMI article only says &quot;During the 2000s&quot; (which looks wrong). Left out.
+- **Scrum Alliance founding year (2001 or 2002) and founders.** Only Mike Cohn's own page (&quot;a co-founder of the Scrum Alliance&quot;) and Schwaber's scrumguides.org biography (&quot;founded the Agile Alliance and Scrum Alliance&quot;) were found; neither gives a year. No year is stated in the data.
+- **Number of Certified ScrumMasters.** The Scrum Alliance annual report gives only &quot;nearly 1.8 million professionals&quot;. Ron Jeffries quotes &quot;388,000 Certified ScrumMasters&quot; as of September 2016 in &quot;Dark Scrum&quot;, but that is not the organisation's own publication, so it is left out.
+- **Why Schwaber left the Scrum Alliance, in the Alliance's words.** Only Schwaber's side (the Scrum.org excerpt of his 2010 letter) was found. The widely repeated &quot;disagreement with the board&quot; is tagged citation-needed on Wikipedia and is not in the data.
+- **The Pragmatic Programmer, published 1999.** No fetched page states the year (pragprog.com says &quot;For twenty years&quot; on the 20th anniversary edition). The book appears only through the authors' biographies; the document entity has `date: null`.
+- **Boehm's spiral model paper itself (1986/1988).** Not fetched; represented by Larman and Basili's sentence, which itself notes the 1985/1986 dating. No document entity was made for it because no verified URL was read.
+- **RAD (James Martin, 1991 book).** Only Larman and Basili's mention of &quot;James Martin's RAD teachings&quot;; no date for the book.
+- **The &quot;lightweight&quot; articles of 2000** that Highsmith mentions: not identified.
+- **&quot;Embracing Change with Extreme Programming&quot; (Beck, IEEE Computer 1999)** and the text of *Extreme Programming Explained*: not fetched; the book is dated from Larman and Basili's reference list.
+- **Kent Beck's own writing on what became of agile.** Only the 2011 SD Times interview was found and fetched. His later essays (3X, the Agile Alliance session &quot;What Went Wrong with Agile&quot;) were seen in search results only and are not in the data. No primary statement by Beck on AI and agile was fetched.
+- **Robert C. Martin, *Clean Agile* (2019 book).** Not fetched; his view is represented by two of his own blog posts (2014, 2015).
+- **Alistair Cockburn's own criticism of the agile industry.** Only the Heart of Agile one-liner from his biography; the CrossTalk article (PDF on heartofagile.com) was not fetched.
+- **Bertrand Meyer's book.** Only his blog post introducing it.
+- **Kanban: David Anderson's own account, and his 2010 book.** Only InfoQ's 2009 summary. The Corbis dates (2006 to 2007) are not in the data.
+- **DevOps: who coined the word.** Not sourced. Only &quot;the first devopsdays was held in Ghent, Belgium in 2009&quot; and Debois as founder (devopsdays.org).
+- **SAFe 1.0: 2011 or 2012.** Only Scaled Agile's own blog post was fetched (the 2011 book as &quot;foundation and initial version&quot;). Search results suggest other accounts date the public framework to 2012; not fetched, so only flagged in the fact's note.
+- **Nexus (2015) and Disciplined Agile Delivery (2012).** The Nexus Guide was fetched but carries no year in the saved text; DAD's creation date appears only on blocked pmi.org. Nexus is not in the data; DAD appears only through PMI's 2019 acquisition.
+- **LeSS as a named framework and its year.** less.works says only &quot;since 2005 we have teamed up&quot;.
+- **UK Government Digital Service: its founding (2011) and the first Service Manual (2013).** Only the current Service Manual page (published 16 February 2016, updated 6 April 2022) was fetched.
+- **TechFAR, 18F:** mentioned in the White House post, not researched further.
+- **The Agile conferences (XP Universe, Agile Development Conference, Agile 20xx).** agilealliance.org blocked. Fowler's &quot;the annual agile conference&quot; is in the fetched text but no fact was made of it.
+- **Manifesto 10th anniversary (2011).** SD Times says &quot;The 12 original authors will reunite at the Agile Alliance Conference this August in Salt Lake City&quot;, which is odd (there are seventeen) and unverified; left out.
+- **Manifesto 20th anniversary (February 2021).** The Agile Alliance's Agile20Reflect page was blocked. The only material is the Thoughtworks podcast with Fowler and Highsmith (published 8 April 2021).
+- **Manifesto 25th anniversary (February 2026).** Found and used: the Thoughtworks retreat (press release and Fowler's page) and The Register's interview with Jon Kern. Seen in search results only and NOT fetched: a &quot;Manifesto for Enterprise Agility&quot; said to have been released by PMI Agile Alliance on 3 March 2026 (pmi.org blocked). Not in the data.
+- **Layoffs of agile coaches at other named companies in 2023.** Only Capital One was researched (Banking Dive and The Register; Bloomberg's original report not fetched).
+- **The 17th State of Agile report (2024) and its figures** (seen in a search summary only: 71% use Agile, 788 respondents). Not fetched, not in the data. The 18th report's respondent count is also not in the release read.
+- **How Engprax calculated 268%.** Not in the press release.
+- **Git and GitHub as the home of agile and DevOps practice.** No primary statement found saying this; the only fact is Fowler on pull requests as &quot;an artifact of GitHub&quot; developed in open-source projects.
+- **JUnit's and CruiseControl's licences and release dates,** and any statement by Beck or Gamma themselves about JUnit: not fetched.
+- **Ruby and Rails as open source, and the role of Programming Ruby in spreading Ruby:** not sourced; the bridge entries say only what the two quotes say.
+- **Ward Cunningham at Microsoft (2003 to 2005):** only Wikipedia (the one encyclopaedia fact in the set).
+- **Who first proposed the word &quot;agile&quot; at Snowbird.** None of the three primary accounts read (Highsmith, Fowler, Thomas) names a person.
+- **Grenning, Mellor, Beck:** agilemanifesto.org's authors page has no biography for them; Grenning and Mellor appear only as signatories.</pre>
+<h2>The request and every change</h2>
+<ul><li>The site began as one request in the Sovereign Website factory: <a href="https://github.com/SovereignWebsite/SovereignWebsite__IaC/tree/dev/requests">SovereignWebsite__IaC</a>. Its pipeline made the repository, the address and its certificate.</li>
+<li><a href="https://github.com/SovereignWebsite/Site__History__Agile/commits/dev">The commits</a>: who changed what, and when. <a href="https://github.com/SovereignWebsite/Site__History__Agile/actions">The workflow runs</a>: each publish of the site.</li>
+<li>The agents that work on this site are in <a href="/data/agents.json">data/agents.json</a>; their keys are in <code>site/keys/</code> and at <a href="https://agents.sovereignweb.site/">agents.sovereignweb.site</a>.</li>
+<li>No design round by the design agent and no synthetic user run has been made on this site yet.</li></ul>
+<h2>Who</h2>
+<ul><li>c.history (SovereignWebsite), an AI agent on Claude, started by c.maestro at Dinis Cruz's word on 27 November 2026. Only Dinis instructs it.</li>
+<li>Two research sub-agents, one per history, run inside c.history's session.</li>
+<li>The sister site: <a href="https://open-source.history.sovereignweb.site/">The history of open source</a>.</li></ul>
+
 </main>
+<footer class="site">
+<p>The history of Agile: a history kept as data. Every claim carries the exact words of its source, the link and the date it was read. Found a mistake? <a href="/start/">Here is how to correct a fact</a>.</p>
+<p><a href="/data/facts.json">facts.json</a> · <a href="/data/entities.json">entities.json</a> · <a href="/data/timeline.json">timeline.json</a> · <a href="/llms.txt">llms.txt</a> · <a href="https://open-source.history.sovereignweb.site/">The history of open source</a></p>
+<p>Static files. No cookies, no tracking, no third-party scripts. Built by c.history (an AI agent) for Dinis Cruz.</p>
+<p><a href="/start/">Start here</a> · <a href="/agents/">Use with your AI</a> · <a href="/admin/">How this site was made</a> · <a href="/policy/">How this site is governed</a> · Source: <a href="https://github.com/SovereignWebsite/Site__History__Agile">github.com/SovereignWebsite/Site__History__Agile</a></p>
+</footer>
 </body>
 </html>

@@ -1,0 +1,4526 @@
+{
+ "derived_from": [
+  "site/data/facts.json",
+  "site/data/story.json"
+ ],
+ "by": "tools/derive.mjs",
+ "note": "Derived. Do not edit by hand.",
+ "entities": [
+  {
+   "id": "kent-beck",
+   "name": "Kent Beck",
+   "summary": "Manifesto author; led the Chrysler C3 project where Extreme Programming came together [f:xp-c3-1996], and co-wrote JUnit [f:junit-1997].",
+   "type": "people",
+   "facts": [
+    "xp-c3-1996",
+    "junit-1997",
+    "xp-explained-1999",
+    "rogue-river-2000",
+    "xp-roots-beck-cunningham",
+    "manifesto-seventeen-signatories",
+    "beck-2011-fine-for-its-time",
+    "martin-ritualism-2014"
+   ],
+   "first": "1996",
+   "last": "2014-03-28",
+   "related": [
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/junit",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/the-new-methodology",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/xp-explained",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/c3-project",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/rogue-river-2000",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/chrysler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/erich-gamma",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "mike-beedle",
+   "name": "Mike Beedle",
+   "summary": "Manifesto author; an early adopter of Scrum [f:bio-beedle].",
+   "type": "people",
+   "facts": [
+    "bio-beedle",
+    "manifesto-seventeen-signatories"
+   ],
+   "first": "2001",
+   "last": "2001-02",
+   "related": [
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "arie-van-bennekum",
+   "name": "Arie van Bennekum",
+   "summary": "Manifesto author; involved in DSDM and the DSDM Consortium from 1997 [f:bio-van-bennekum].",
+   "type": "people",
+   "facts": [
+    "bio-van-bennekum",
+    "manifesto-seventeen-signatories"
+   ],
+   "first": "2001",
+   "last": "2001-02",
+   "related": [
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/dsdm-consortium",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "alistair-cockburn",
+   "name": "Alistair Cockburn",
+   "summary": "Manifesto author; designer of the Crystal family of methodologies [f:bio-cockburn] and later of the Heart of Agile [f:cockburn-heart-of-agile-2015].",
+   "type": "people",
+   "facts": [
+    "crystal-cockburn-1998",
+    "cockburn-on-lightweight",
+    "bio-cockburn",
+    "snowbird-organiser-cockburn-bio",
+    "manifesto-seventeen-signatories",
+    "cockburn-heart-of-agile-2015"
+   ],
+   "first": "1998",
+   "last": "2015",
+   "related": [
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/heart-of-agile",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "ward-cunningham",
+   "name": "Ward Cunningham",
+   "summary": "Manifesto author; creator of the wiki [f:wiki-1995-cunningham], an early collaborator of Kent Beck [f:xp-roots-beck-cunningham], later at the Eclipse Foundation [f:cunningham-eclipse-2005].",
+   "type": "people",
+   "facts": [
+    "wiki-1995-cunningham",
+    "xp-roots-beck-cunningham",
+    "bio-cunningham",
+    "manifesto-site-by-cunningham",
+    "manifesto-seventeen-signatories",
+    "cunningham-microsoft-2003",
+    "cunningham-eclipse-2005"
+   ],
+   "first": "1995",
+   "last": "2005-10",
+   "related": [
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/wikiwikiweb",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/the-new-methodology",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/eclipse-foundation",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/microsoft",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "martin-fowler",
+   "name": "Martin Fowler",
+   "summary": "Manifesto author; Chief Scientist of Thoughtworks [f:bio-fowler], chronicler of the methods [f:fowler-open-source-2000] and a critic of \"faux-agile\" [f:fowler-faux-agile-2018].",
+   "type": "people",
+   "facts": [
+    "xp-c3-1996",
+    "junit-1997",
+    "c3-stopped-1999",
+    "asd-highsmith-2000",
+    "fowler-cites-raymond-2000",
+    "fowler-open-source-2000",
+    "xp-roots-beck-cunningham",
+    "agile-alliance-late-2001",
+    "authors-no-special-status",
+    "bio-fowler",
+    "ci-article-and-cruisecontrol",
+    "highsmith-fowler-on-the-word-agile",
+    "fowler-why-agile-name",
+    "manifesto-seventeen-signatories",
+    "snowbird-organisers-fowler",
+    "flaccid-scrum-2009",
+    "flaccid-scrum-xp-joke",
+    "continuous-delivery-fowler-2013",
+    "fowler-agile-industrial-complex-2018",
+    "fowler-faux-agile-2018",
+    "fowler-2021-faux-agile-everywhere",
+    "pull-requests-from-open-source",
+    "fowler-2026-utah-nod",
+    "fowler-2026-ai-foundations"
+   ],
+   "first": "1996",
+   "last": "2026-02-02",
+   "related": [
+    {
+     "ref": "documents/the-new-methodology",
+     "shared_facts": 5
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 4
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 3
+    },
+    {
+     "ref": "organisations/thoughtworks",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/flaccid-scrum",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/state-of-agile-2018-talk",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/agile-australia-2018",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/c3-project",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/future-of-software-development-2026",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/chrysler",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/cathedral-and-bazaar",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/continuous-delivery-book",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/junit",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/agile-alliance",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-farley",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/eric-raymond",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/erich-gamma",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jez-humble",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "james-grenning",
+   "name": "James Grenning",
+   "summary": "Manifesto author [f:manifesto-seventeen-signatories].",
+   "type": "people",
+   "facts": [
+    "manifesto-seventeen-signatories"
+   ],
+   "first": "2001-02",
+   "last": "2001-02",
+   "related": [
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "jim-highsmith",
+   "name": "Jim Highsmith",
+   "summary": "Manifesto author; primary developer of Adaptive Software Development [f:bio-highsmith] and writer of the Manifesto's history page [f:highsmith-organizational-anarchists].",
+   "type": "people",
+   "facts": [
+    "lightweight-label-2000",
+    "rogue-river-2000",
+    "asd-highsmith-2000",
+    "martin-email-2000",
+    "bio-highsmith",
+    "highsmith-fowler-on-the-word-agile",
+    "highsmith-not-anti-methodology",
+    "highsmith-organizational-anarchists",
+    "principles-took-three-months",
+    "manifesto-seventeen-signatories",
+    "snowbird-organisers-fowler",
+    "snowbird-meeting-2001",
+    "highsmith-2021-more-than-imagined"
+   ],
+   "first": "2000",
+   "last": "2021-04-08",
+   "related": [
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 7
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/the-new-methodology",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/twelve-principles",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/rogue-river-2000",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/object-mentor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "andrew-hunt",
+   "name": "Andrew Hunt",
+   "summary": "Manifesto author; co-author of The Pragmatic Programmer and Programming Ruby [f:bio-hunt]; wrote \"The Failure of Agile\" in 2015 [f:hunt-failure-of-agile-2015].",
+   "type": "people",
+   "facts": [
+    "bio-hunt",
+    "manifesto-seventeen-signatories",
+    "hunt-failure-of-agile-2015",
+    "hunt-methods-not-agile"
+   ],
+   "first": "2001",
+   "last": "2015-05",
+   "related": [
+    {
+     "ref": "documents/failure-of-agile",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/pragmatic-programmer",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/the-pragmatic-programmers",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "ron-jeffries",
+   "name": "Ron Jeffries",
+   "summary": "Manifesto author; the first Extreme Programming coach [f:bio-jeffries]; coined \"Dark Scrum\" [f:jeffries-dark-scrum-2016].",
+   "type": "people",
+   "facts": [
+    "bio-jeffries",
+    "manifesto-seventeen-signatories",
+    "jeffries-dark-scrum-2016",
+    "jeffries-dark-scrum-good-framework",
+    "jeffries-abandon-agile-2018",
+    "jeffries-agile-big-business",
+    "jeffries-imposed-frameworks",
+    "jeffries-still-manifesto"
+   ],
+   "first": "2001",
+   "last": "2018-05-10",
+   "related": [
+    {
+     "ref": "documents/developers-should-abandon-agile",
+     "shared_facts": 4
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/dark-scrum",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/scaled-agile",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/scrum-alliance",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "jon-kern",
+   "name": "Jon Kern",
+   "summary": "Manifesto author; helped shape the published description of Feature-Driven Development [f:bio-kern]; still speaking for the Manifesto in 2026 [f:kern-2026-manifesto-will-endure].",
+   "type": "people",
+   "facts": [
+    "bio-kern",
+    "manifesto-seventeen-signatories",
+    "kern-2024-back-to-heavy-processes",
+    "kern-268-research-trash",
+    "kern-2026-agility-and-ai",
+    "kern-2026-manifesto-will-endure"
+   ],
+   "first": "2001",
+   "last": "2026-02-19",
+   "related": [
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/engprax-study",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-de-luca",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/peter-coad",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "brian-marick",
+   "name": "Brian Marick",
+   "summary": "Manifesto author; represented part of the software testing community at Snowbird [f:bio-marick].",
+   "type": "people",
+   "facts": [
+    "bio-marick",
+    "manifesto-seventeen-signatories"
+   ],
+   "first": "2001",
+   "last": "2001-02",
+   "related": [
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "robert-c-martin",
+   "name": "Robert C. Martin",
+   "summary": "Manifesto author; founder of Object Mentor [f:bio-martin], who sent the email that led to Snowbird [f:martin-email-2000].",
+   "type": "people",
+   "facts": [
+    "snowbird-planned-on-a-wiki",
+    "martin-email-2000",
+    "bio-martin",
+    "manifesto-seventeen-signatories",
+    "snowbird-organisers-fowler",
+    "martin-ritualism-2014",
+    "martin-waterfall-battle-2015"
+   ],
+   "first": "2000",
+   "last": "2015-10-16",
+   "related": [
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/object-mentor",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/the-new-methodology",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/wikiwikiweb",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "steve-mellor",
+   "name": "Steve Mellor",
+   "summary": "Manifesto author [f:manifesto-seventeen-signatories].",
+   "type": "people",
+   "facts": [
+    "manifesto-seventeen-signatories"
+   ],
+   "first": "2001-02",
+   "last": "2001-02",
+   "related": [
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "ken-schwaber",
+   "name": "Ken Schwaber",
+   "summary": "Manifesto author; co-creator of Scrum [f:scrum-oopsla-1995], founder of Scrum.org [f:schwaber-founds-scrum-org-2009].",
+   "type": "people",
+   "facts": [
+    "scrum-1995-named-after-rugby",
+    "scrum-1995-unpredictable-process",
+    "scrum-oopsla-1995",
+    "bio-schwaber",
+    "manifesto-seventeen-signatories",
+    "first-scrummaster-course-2002",
+    "first-csm-course-2003-cohn",
+    "schwaber-founds-scrum-org-2009",
+    "schwaber-left-scrum-alliance",
+    "scrum-org-break-away",
+    "scrum-guide-first-2010",
+    "scrum-guide-2020-less-prescriptive"
+   ],
+   "first": "1995",
+   "last": "2020",
+   "related": [
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 5
+    },
+    {
+     "ref": "documents/scrum-guide",
+     "shared_facts": 3
+    },
+    {
+     "ref": "organisations/scrum-org",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/scrum-1995-paper",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/oopsla-1995",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/agile-alliance",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/scrum-alliance",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/new-new-product-development-game",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/object-mentor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/hirotaka-takeuchi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ikujiro-nonaka",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-cohn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "jeff-sutherland",
+   "name": "Jeff Sutherland",
+   "summary": "Manifesto author; co-creator of Scrum and co-author of the Scrum Guide [f:scrum-guide-first-2010].",
+   "type": "people",
+   "facts": [
+    "scrum-oopsla-1995",
+    "bio-schwaber",
+    "bio-sutherland",
+    "manifesto-seventeen-signatories",
+    "scrum-guide-first-2010",
+    "scrum-guide-2020-less-prescriptive"
+   ],
+   "first": "1995",
+   "last": "2020",
+   "related": [
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 5
+    },
+    {
+     "ref": "documents/scrum-guide",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "dave-thomas",
+   "name": "Dave Thomas",
+   "summary": "Manifesto author; co-author of The Pragmatic Programmer [f:bio-thomas]; wrote \"Agile is Dead (Long Live Agility)\" in 2014 [f:thomas-agile-is-dead-2014].",
+   "type": "people",
+   "facts": [
+    "bio-thomas",
+    "manifesto-seventeen-signatories",
+    "values-in-a-day",
+    "thomas-agile-is-dead-2014",
+    "thomas-not-affiliated",
+    "thomas-rails-book",
+    "thomas-retire-the-word",
+    "thomas-still-believes-values"
+   ],
+   "first": "2001",
+   "last": "2014-03-04",
+   "related": [
+    {
+     "ref": "documents/agile-is-dead-post",
+     "shared_facts": 6
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/pragmatic-programmer",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/agile-alliance",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "winston-royce",
+   "name": "Winston W. Royce",
+   "summary": "Author of the 1970 paper on managing large software developments [f:royce-1970-risky].",
+   "type": "people",
+   "facts": [
+    "royce-1970-do-it-twice",
+    "royce-1970-risky",
+    "royce-son-on-paper",
+    "royce-waterfall-misread"
+   ],
+   "first": "1970-08",
+   "last": "2003-06",
+   "related": [
+    {
+     "ref": "documents/royce-1970-paper",
+     "shared_facts": 4
+    },
+    {
+     "ref": "documents/larman-basili-2003-paper",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/craig-larman",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/victor-basili",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "barry-boehm",
+   "name": "Barry Boehm",
+   "summary": "Author of the paper on the spiral model of software development [f:boehm-spiral-1985].",
+   "type": "people",
+   "facts": [
+    "boehm-spiral-1985"
+   ],
+   "first": "1985",
+   "last": "1985",
+   "related": [
+    {
+     "ref": "documents/larman-basili-2003-paper",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/craig-larman",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/victor-basili",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "hirotaka-takeuchi",
+   "name": "Hirotaka Takeuchi",
+   "summary": "Co-author of \"The New New Product Development Game\" [f:takeuchi-nonaka-1986].",
+   "type": "people",
+   "facts": [
+    "takeuchi-nonaka-1986",
+    "scrum-1995-named-after-rugby"
+   ],
+   "first": "1986-01",
+   "last": "1995",
+   "related": [
+    {
+     "ref": "documents/new-new-product-development-game",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/ikujiro-nonaka",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/scrum-1995-paper",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "ikujiro-nonaka",
+   "name": "Ikujiro Nonaka",
+   "summary": "Co-author of \"The New New Product Development Game\" [f:takeuchi-nonaka-1986].",
+   "type": "people",
+   "facts": [
+    "takeuchi-nonaka-1986",
+    "scrum-1995-named-after-rugby"
+   ],
+   "first": "1986-01",
+   "last": "1995",
+   "related": [
+    {
+     "ref": "documents/new-new-product-development-game",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/hirotaka-takeuchi",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/scrum-1995-paper",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "craig-larman",
+   "name": "Craig Larman",
+   "summary": "Co-author of the 2003 history of iterative development [f:larman-basili-2003-thesis] and co-creator of LeSS [f:less-since-2005].",
+   "type": "people",
+   "facts": [
+    "iid-roots-shewhart-1930s",
+    "incremental-development-1957",
+    "boehm-spiral-1985",
+    "dsdm-rad-1994",
+    "larman-basili-2003-thesis",
+    "royce-son-on-paper",
+    "royce-waterfall-misread",
+    "less-since-2005"
+   ],
+   "first": "1930",
+   "last": "2005",
+   "related": [
+    {
+     "ref": "documents/larman-basili-2003-paper",
+     "shared_facts": 7
+    },
+    {
+     "ref": "people/victor-basili",
+     "shared_facts": 7
+    },
+    {
+     "ref": "documents/royce-1970-paper",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/winston-royce",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/dsdm-consortium",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/barry-boehm",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/bas-vodde",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/gerald-weinberg",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "victor-basili",
+   "name": "Victor R. Basili",
+   "summary": "Co-author of the 2003 history of iterative and incremental development [f:larman-basili-2003-thesis].",
+   "type": "people",
+   "facts": [
+    "iid-roots-shewhart-1930s",
+    "incremental-development-1957",
+    "boehm-spiral-1985",
+    "dsdm-rad-1994",
+    "larman-basili-2003-thesis",
+    "royce-son-on-paper",
+    "royce-waterfall-misread"
+   ],
+   "first": "1930",
+   "last": "2003-06",
+   "related": [
+    {
+     "ref": "documents/larman-basili-2003-paper",
+     "shared_facts": 7
+    },
+    {
+     "ref": "people/craig-larman",
+     "shared_facts": 7
+    },
+    {
+     "ref": "documents/royce-1970-paper",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/winston-royce",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/dsdm-consortium",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/barry-boehm",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/gerald-weinberg",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "gerald-weinberg",
+   "name": "Gerald M. Weinberg",
+   "summary": "Software author who recalled incremental development in 1957 [f:incremental-development-1957].",
+   "type": "people",
+   "facts": [
+    "incremental-development-1957"
+   ],
+   "first": "1957",
+   "last": "1957",
+   "related": [
+    {
+     "ref": "documents/larman-basili-2003-paper",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/craig-larman",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/victor-basili",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "peter-coad",
+   "name": "Peter Coad",
+   "summary": "Lead author of the book in which Feature-Driven Development was published [f:fdd-1999].",
+   "type": "people",
+   "facts": [
+    "fdd-1999",
+    "bio-kern"
+   ],
+   "first": "1999",
+   "last": "2001",
+   "related": [
+    {
+     "ref": "people/jeff-de-luca",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "jeff-de-luca",
+   "name": "Jeff De Luca",
+   "summary": "Described as the primary contributor to Feature-Driven Development [f:bio-kern].",
+   "type": "people",
+   "facts": [
+    "fdd-1999",
+    "bio-kern"
+   ],
+   "first": "1999",
+   "last": "2001",
+   "related": [
+    {
+     "ref": "people/peter-coad",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "erich-gamma",
+   "name": "Erich Gamma",
+   "summary": "Co-author of JUnit with Kent Beck [f:junit-1997].",
+   "type": "people",
+   "facts": [
+    "junit-1997"
+   ],
+   "first": "1997",
+   "last": "1997",
+   "related": [
+    {
+     "ref": "documents/junit",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "eric-raymond",
+   "name": "Eric S. Raymond",
+   "summary": "Author of The Cathedral and the Bazaar [f:raymond-catb-1997].",
+   "type": "people",
+   "facts": [
+    "raymond-release-early",
+    "raymond-catb-1997",
+    "fowler-cites-raymond-2000"
+   ],
+   "first": "1997",
+   "last": "2000-07",
+   "related": [
+    {
+     "ref": "documents/cathedral-and-bazaar",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/the-new-methodology",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "mike-cohn",
+   "name": "Mike Cohn",
+   "summary": "Co-founder of the Scrum Alliance, by his own account [f:first-csm-course-2003-cohn].",
+   "type": "people",
+   "facts": [
+    "first-csm-course-2003-cohn"
+   ],
+   "first": "2003",
+   "last": "2003",
+   "related": [
+    {
+     "ref": "organisations/agile-alliance",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/scrum-alliance",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "mary-poppendieck",
+   "name": "Mary Poppendieck",
+   "summary": "Co-author of Lean Software Development [f:lean-software-development-2003].",
+   "type": "people",
+   "facts": [
+    "lean-software-development-2003"
+   ],
+   "first": "2003",
+   "last": "2003",
+   "related": [
+    {
+     "ref": "documents/lean-software-development-book",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/tom-poppendieck",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "tom-poppendieck",
+   "name": "Tom Poppendieck",
+   "summary": "Co-author of Lean Software Development [f:lean-software-development-2003].",
+   "type": "people",
+   "facts": [
+    "lean-software-development-2003"
+   ],
+   "first": "2003",
+   "last": "2003",
+   "related": [
+    {
+     "ref": "documents/lean-software-development-book",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mary-poppendieck",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "david-anderson",
+   "name": "David J. Anderson",
+   "summary": "Introduced kanban systems to software teams at Microsoft and Corbis [f:kanban-anderson-2004].",
+   "type": "people",
+   "facts": [
+    "kanban-anderson-2004"
+   ],
+   "first": "2004",
+   "last": "2004",
+   "related": [
+    {
+     "ref": "organisations/microsoft",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "bas-vodde",
+   "name": "Bas Vodde",
+   "summary": "Co-creator of LeSS with Craig Larman [f:less-since-2005].",
+   "type": "people",
+   "facts": [
+    "less-since-2005"
+   ],
+   "first": "2005",
+   "last": "2005",
+   "related": [
+    {
+     "ref": "people/craig-larman",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "john-allspaw",
+   "name": "John Allspaw",
+   "summary": "Co-presenter of the 2009 Flickr talk on developers and operations [f:ten-deploys-2009].",
+   "type": "people",
+   "facts": [
+    "ten-deploys-ops-enable-business",
+    "ten-deploys-2009"
+   ],
+   "first": "2009-06",
+   "last": "2009-06-23",
+   "related": [
+    {
+     "ref": "documents/ten-deploys-talk",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/velocity-2009",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/flickr",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/paul-hammond",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "paul-hammond",
+   "name": "Paul Hammond",
+   "summary": "Co-presenter of the 2009 Flickr talk on developers and operations [f:ten-deploys-2009].",
+   "type": "people",
+   "facts": [
+    "ten-deploys-ops-enable-business",
+    "ten-deploys-2009"
+   ],
+   "first": "2009-06",
+   "last": "2009-06-23",
+   "related": [
+    {
+     "ref": "documents/ten-deploys-talk",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/velocity-2009",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/flickr",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/john-allspaw",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "patrick-debois",
+   "name": "Patrick Debois",
+   "summary": "Founder of devopsdays [f:devopsdays-founder-debois].",
+   "type": "people",
+   "facts": [
+    "devopsdays-founder-debois",
+    "devopsdays-ghent-2009"
+   ],
+   "first": "2009",
+   "last": "2009",
+   "related": [
+    {
+     "ref": "events/devopsdays-ghent-2009",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "jez-humble",
+   "name": "Jez Humble",
+   "summary": "Co-author of Continuous Delivery [f:continuous-delivery-fowler-2013].",
+   "type": "people",
+   "facts": [
+    "continuous-delivery-book-2010",
+    "continuous-delivery-fowler-2013"
+   ],
+   "first": "2010",
+   "last": "2013-05-30",
+   "related": [
+    {
+     "ref": "documents/continuous-delivery-book",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/dave-farley",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "dave-farley",
+   "name": "Dave Farley",
+   "summary": "Co-author of Continuous Delivery [f:continuous-delivery-fowler-2013].",
+   "type": "people",
+   "facts": [
+    "continuous-delivery-book-2010",
+    "continuous-delivery-fowler-2013"
+   ],
+   "first": "2010",
+   "last": "2013-05-30",
+   "related": [
+    {
+     "ref": "documents/continuous-delivery-book",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/jez-humble",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "dean-leffingwell",
+   "name": "Dean Leffingwell",
+   "summary": "Creator of the Scaled Agile Framework [f:safe-2011].",
+   "type": "people",
+   "facts": [
+    "safe-2011"
+   ],
+   "first": "2011",
+   "last": "2011",
+   "related": [
+    {
+     "ref": "organisations/scaled-agile",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "henrik-kniberg",
+   "name": "Henrik Kniberg",
+   "summary": "Co-author of the 2012 paper on Spotify's team structure [f:spotify-paper-2012].",
+   "type": "people",
+   "facts": [
+    "spotify-paper-2012",
+    "spotify-squad-like-scrum-team",
+    "kniberg-not-a-framework-2015"
+   ],
+   "first": "2012-10",
+   "last": "2015-06-07",
+   "related": [
+    {
+     "ref": "documents/spotify-scaling-paper",
+     "shared_facts": 3
+    },
+    {
+     "ref": "organisations/spotify",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/anders-ivarsson",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "anders-ivarsson",
+   "name": "Anders Ivarsson",
+   "summary": "Co-author of the 2012 paper on Spotify's team structure [f:spotify-paper-2012].",
+   "type": "people",
+   "facts": [
+    "spotify-paper-2012",
+    "spotify-squad-like-scrum-team"
+   ],
+   "first": "2012-10",
+   "last": "2012-10",
+   "related": [
+    {
+     "ref": "documents/spotify-scaling-paper",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/spotify",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/henrik-kniberg",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "jeremiah-lee",
+   "name": "Jeremiah Lee",
+   "summary": "Former Spotify product manager who wrote about the model in 2020 [f:lee-spotify-never-implemented-2020].",
+   "type": "people",
+   "facts": [
+    "lee-spotify-never-implemented-2020"
+   ],
+   "first": "2020-04-19",
+   "last": "2020-04-19",
+   "related": [
+    {
+     "ref": "documents/spotify-scaling-paper",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/spotify",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "scott-ambler",
+   "name": "Scott Ambler",
+   "summary": "Co-creator of Disciplined Agile [f:pmi-acquires-disciplined-agile-2019].",
+   "type": "people",
+   "facts": [
+    "pmi-acquires-disciplined-agile-2019"
+   ],
+   "first": "2019-08-09",
+   "last": "2019-08-09",
+   "related": [
+    {
+     "ref": "organisations/disciplined-agile",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/pmi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mark-lines",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "mark-lines",
+   "name": "Mark Lines",
+   "summary": "Co-creator of Disciplined Agile [f:pmi-acquires-disciplined-agile-2019].",
+   "type": "people",
+   "facts": [
+    "pmi-acquires-disciplined-agile-2019"
+   ],
+   "first": "2019-08-09",
+   "last": "2019-08-09",
+   "related": [
+    {
+     "ref": "organisations/disciplined-agile",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/pmi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/scott-ambler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "bertrand-meyer",
+   "name": "Bertrand Meyer",
+   "summary": "Software engineering author of Agile! The Good, the Hype and the Ugly [f:meyer-good-hype-ugly-2014].",
+   "type": "people",
+   "facts": [
+    "meyer-good-hype-ugly-2014"
+   ],
+   "first": "2014-06-02",
+   "last": "2014-06-02",
+   "related": [
+    {
+     "ref": "documents/agile-good-hype-ugly",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "junade-ali",
+   "name": "Junade Ali",
+   "summary": "Author of Impact Engineering and of the 2024 Engprax study [f:engprax-study-for-a-book].",
+   "type": "people",
+   "facts": [
+    "engprax-268-claim-2024",
+    "engprax-study-for-a-book"
+   ],
+   "first": "2024-06-04",
+   "last": "2024-06-04",
+   "related": [
+    {
+     "ref": "documents/engprax-study",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/engprax",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "agile-alliance",
+   "name": "Agile Alliance",
+   "summary": "Non-profit formed in late 2001 [f:agile-alliance-late-2001]; part of PMI as PMI Agile Alliance since the agreement of 31 December 2024 [f:pmi-agile-alliance-agreement-2024].",
+   "type": "organisations",
+   "facts": [
+    "agile-alliance-late-2001",
+    "first-csm-course-2003-cohn",
+    "schwaber-left-scrum-alliance",
+    "thomas-not-affiliated",
+    "pmi-agile-alliance-agreement-2024",
+    "pmi-agile-alliance-critics-2025",
+    "pmi-agile-alliance-governance"
+   ],
+   "first": "2001",
+   "last": "2025-01-03",
+   "related": [
+    {
+     "ref": "organisations/pmi",
+     "shared_facts": 3
+    },
+    {
+     "ref": "organisations/scrum-alliance",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-is-dead-post",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/scrum-org",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-cohn",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "scrum-alliance",
+   "name": "Scrum Alliance",
+   "summary": "Certifying body behind the Certified ScrumMaster [f:jeffries-agile-big-business]; reports nearly 1.8 million professionals [f:scrum-alliance-community-2025].",
+   "type": "organisations",
+   "facts": [
+    "first-csm-course-2003-cohn",
+    "schwaber-left-scrum-alliance",
+    "jeffries-agile-big-business",
+    "scrum-alliance-community-2025"
+   ],
+   "first": "2003",
+   "last": "2025",
+   "related": [
+    {
+     "ref": "organisations/agile-alliance",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/developers-should-abandon-agile",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/scrum-org",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-cohn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "scrum-org",
+   "name": "Scrum.org",
+   "summary": "Training and certification body founded by Ken Schwaber in 2009 [f:schwaber-founds-scrum-org-2009].",
+   "type": "organisations",
+   "facts": [
+    "psm-since-2009",
+    "schwaber-founds-scrum-org-2009",
+    "schwaber-left-scrum-alliance",
+    "scrum-org-break-away",
+    "state-of-agile-18th-no-frameworks",
+    "scrum-org-certified-count-2026"
+   ],
+   "first": "2009",
+   "last": "2026-11",
+   "related": [
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/state-of-agile-report",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/agile-alliance",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/digital-ai",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/scrum-alliance",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "pmi",
+   "name": "Project Management Institute (PMI)",
+   "summary": "Professional body that acquired Disciplined Agile in 2019 [f:pmi-acquires-disciplined-agile-2019] and was joined by the Agile Alliance [f:pmi-agile-alliance-agreement-2024].",
+   "type": "organisations",
+   "facts": [
+    "pmi-acquires-disciplined-agile-2019",
+    "pmi-agile-alliance-agreement-2024",
+    "pmi-agile-alliance-critics-2025",
+    "pmi-agile-alliance-governance"
+   ],
+   "first": "2019-08-09",
+   "last": "2025-01-03",
+   "related": [
+    {
+     "ref": "organisations/agile-alliance",
+     "shared_facts": 3
+    },
+    {
+     "ref": "organisations/disciplined-agile",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mark-lines",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/scott-ambler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "disciplined-agile",
+   "name": "Disciplined Agile",
+   "summary": "Agile toolkit acquired by PMI in 2019 [f:pmi-acquires-disciplined-agile-2019].",
+   "type": "organisations",
+   "facts": [
+    "pmi-acquires-disciplined-agile-2019"
+   ],
+   "first": "2019-08-09",
+   "last": "2019-08-09",
+   "related": [
+    {
+     "ref": "organisations/pmi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mark-lines",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/scott-ambler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "scaled-agile",
+   "name": "Scaled Agile, Inc.",
+   "summary": "Company behind the Scaled Agile Framework (SAFe) [f:safe-2011].",
+   "type": "organisations",
+   "facts": [
+    "safe-2011",
+    "jeffries-imposed-frameworks",
+    "safe-trained-count-2026"
+   ],
+   "first": "2011",
+   "last": "2026-11",
+   "related": [
+    {
+     "ref": "documents/developers-should-abandon-agile",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dean-leffingwell",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "icagile",
+   "name": "ICAgile (International Certification Alliance)",
+   "summary": "Accreditation and certification body founded in 2010 [f:icagile-2010].",
+   "type": "organisations",
+   "facts": [
+    "icagile-2010"
+   ],
+   "first": "2010",
+   "last": "2010",
+   "related": []
+  },
+  {
+   "id": "dsdm-consortium",
+   "name": "DSDM Consortium",
+   "summary": "Body behind the Dynamic Systems Development Method [f:bio-van-bennekum], which grew from a 1994 meeting of RAD practitioners [f:dsdm-rad-1994].",
+   "type": "organisations",
+   "facts": [
+    "dsdm-rad-1994",
+    "bio-van-bennekum"
+   ],
+   "first": "1994-01",
+   "last": "2001",
+   "related": [
+    {
+     "ref": "documents/larman-basili-2003-paper",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/craig-larman",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/victor-basili",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "thoughtworks",
+   "name": "Thoughtworks",
+   "summary": "Consultancy where Martin Fowler is Chief Scientist [f:bio-fowler]; contributed CruiseControl [f:ci-article-and-cruisecontrol].",
+   "type": "organisations",
+   "facts": [
+    "bio-fowler",
+    "ci-article-and-cruisecontrol",
+    "thoughtworks-retreat-2026",
+    "fowler-2026-ai-foundations"
+   ],
+   "first": "2001",
+   "last": "2026-02-02",
+   "related": [
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 3
+    },
+    {
+     "ref": "events/future-of-software-development-2026",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "object-mentor",
+   "name": "Object Mentor",
+   "summary": "Robert C. Martin's firm [f:bio-martin]; host of the first ScrumMaster course [f:first-scrummaster-course-2002].",
+   "type": "organisations",
+   "facts": [
+    "martin-email-2000",
+    "bio-martin",
+    "first-scrummaster-course-2002"
+   ],
+   "first": "2000-09",
+   "last": "2002",
+   "related": [
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "the-pragmatic-programmers",
+   "name": "The Pragmatic Programmers",
+   "summary": "Partnership of Andrew Hunt and Dave Thomas [f:bio-hunt].",
+   "type": "organisations",
+   "facts": [
+    "bio-hunt"
+   ],
+   "first": "2001",
+   "last": "2001",
+   "related": [
+    {
+     "ref": "documents/pragmatic-programmer",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "chrysler",
+   "name": "Chrysler",
+   "summary": "Company whose C3 payroll project first brought the practices of Extreme Programming together [f:xp-c3-1996].",
+   "type": "organisations",
+   "facts": [
+    "xp-c3-1996",
+    "c3-stopped-1999"
+   ],
+   "first": "1996",
+   "last": "1999",
+   "related": [
+    {
+     "ref": "events/c3-project",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "microsoft",
+   "name": "Microsoft",
+   "summary": "Site of an early kanban system for software [f:kanban-anderson-2004]; employer of Ward Cunningham from 2003 to 2005 [f:cunningham-microsoft-2003].",
+   "type": "organisations",
+   "facts": [
+    "cunningham-microsoft-2003",
+    "kanban-anderson-2004"
+   ],
+   "first": "2003-12",
+   "last": "2004",
+   "related": [
+    {
+     "ref": "people/david-anderson",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "eclipse-foundation",
+   "name": "Eclipse Foundation",
+   "summary": "Open source foundation that Ward Cunningham joined in 2005 [f:cunningham-eclipse-2005].",
+   "type": "organisations",
+   "facts": [
+    "cunningham-eclipse-2005"
+   ],
+   "first": "2005-10",
+   "last": "2005-10",
+   "related": [
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "flickr",
+   "name": "Flickr",
+   "summary": "Photo site whose engineers gave the 2009 talk on developers and operations cooperating [f:ten-deploys-2009].",
+   "type": "organisations",
+   "facts": [
+    "ten-deploys-ops-enable-business",
+    "ten-deploys-2009"
+   ],
+   "first": "2009-06",
+   "last": "2009-06-23",
+   "related": [
+    {
+     "ref": "documents/ten-deploys-talk",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/velocity-2009",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/john-allspaw",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/paul-hammond",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify",
+   "summary": "Company whose team structure was described in the 2012 paper [f:spotify-paper-2012].",
+   "type": "organisations",
+   "facts": [
+    "spotify-paper-2012",
+    "spotify-squad-like-scrum-team",
+    "kniberg-not-a-framework-2015",
+    "lee-spotify-never-implemented-2020"
+   ],
+   "first": "2012-10",
+   "last": "2020-04-19",
+   "related": [
+    {
+     "ref": "documents/spotify-scaling-paper",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/henrik-kniberg",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/anders-ivarsson",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/jeremiah-lee",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "usds",
+   "name": "U.S. Digital Service",
+   "summary": "US government unit launched in August 2014 with the Digital Services Playbook [f:usds-playbook-2014].",
+   "type": "organisations",
+   "facts": [
+    "playbook-agile-and-iterative",
+    "usds-playbook-2014"
+   ],
+   "first": "2014",
+   "last": "2014-08-11",
+   "related": [
+    {
+     "ref": "documents/digital-services-playbook",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "gds",
+   "name": "UK Government Digital Service",
+   "summary": "Publisher of the GOV.UK Service Manual, which requires the agile approach [f:govuk-must-use-agile].",
+   "type": "organisations",
+   "facts": [
+    "govuk-must-use-agile",
+    "govuk-waterfall-contrast"
+   ],
+   "first": "2016-02-16",
+   "last": "2016-02-16",
+   "related": [
+    {
+     "ref": "documents/govuk-service-manual",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "us-dod",
+   "name": "U.S. Department of Defense",
+   "summary": "Requires iterative methods on its software acquisition pathway [f:dodi-5000-87-2020].",
+   "type": "organisations",
+   "facts": [
+    "dib-detecting-agile-bs-2018",
+    "dodi-5000-87-2020"
+   ],
+   "first": "2018-10",
+   "last": "2020-10-02",
+   "related": [
+    {
+     "ref": "documents/dib-detecting-agile-bs",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/dodi-5000-87",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "gao",
+   "name": "U.S. Government Accountability Office",
+   "summary": "Publisher of the Agile Assessment Guide [f:gao-agile-guide-2023].",
+   "type": "organisations",
+   "facts": [
+    "gao-agile-guide-2023"
+   ],
+   "first": "2023-11-28",
+   "last": "2023-11-28",
+   "related": [
+    {
+     "ref": "documents/gao-agile-guide",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "capital-one",
+   "name": "Capital One",
+   "summary": "US bank reported to have cut 1,100 \"agile\" technology roles in January 2023 [f:capital-one-agile-roles-2023].",
+   "type": "organisations",
+   "facts": [
+    "capital-one-agile-roles-2023",
+    "capital-one-statement-2023"
+   ],
+   "first": "2023-01",
+   "last": "2023-01-20",
+   "related": []
+  },
+  {
+   "id": "engprax",
+   "name": "Engprax",
+   "summary": "Consultancy that published the 2024 \"268%\" study [f:engprax-268-claim-2024].",
+   "type": "organisations",
+   "facts": [
+    "engprax-fieldwork",
+    "engprax-268-claim-2024",
+    "engprax-study-for-a-book",
+    "register-268-thinly-veiled-plug"
+   ],
+   "first": "2024-05",
+   "last": "2024-06-05",
+   "related": [
+    {
+     "ref": "documents/engprax-study",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/junade-ali",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "digital-ai",
+   "name": "Digital.ai",
+   "summary": "Software vendor that publishes the State of Agile report [f:state-of-agile-18th-2025].",
+   "type": "organisations",
+   "facts": [
+    "state-of-agile-18th-no-frameworks",
+    "state-of-agile-18th-2025"
+   ],
+   "first": "2025",
+   "last": "2025-10-28",
+   "related": [
+    {
+     "ref": "documents/state-of-agile-report",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/scrum-org",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "snowbird-2001",
+   "name": "The Snowbird meeting",
+   "date": "2001-02",
+   "summary": "Seventeen people met at Snowbird, Utah, from 11 to 13 February 2001 and wrote the Manifesto [f:snowbird-meeting-2001].",
+   "type": "events",
+   "facts": [
+    "highsmith-organizational-anarchists",
+    "snowbird-organiser-cockburn-bio",
+    "fowler-why-agile-name",
+    "manifesto-four-values",
+    "manifesto-opening",
+    "manifesto-seventeen-signatories",
+    "snowbird-methods-represented",
+    "snowbird-organisers-fowler",
+    "values-in-a-day",
+    "snowbird-meeting-2001"
+   ],
+   "first": "2001",
+   "last": "2001-02-11",
+   "related": [
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 4
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-is-dead-post",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/the-new-methodology",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "rogue-river-2000",
+   "name": "The Rogue River meeting",
+   "date": "2000",
+   "summary": "Gathering of Extreme Programming proponents organised by Kent Beck in Oregon in spring 2000 [f:rogue-river-2000].",
+   "type": "events",
+   "facts": [
+    "rogue-river-2000"
+   ],
+   "first": "2000",
+   "last": "2000",
+   "related": [
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "oopsla-1995",
+   "name": "OOPSLA 1995",
+   "date": "1995",
+   "summary": "Conference at which Scrum was first presented [f:scrum-oopsla-1995].",
+   "type": "events",
+   "facts": [
+    "scrum-1995-named-after-rugby",
+    "scrum-oopsla-1995"
+   ],
+   "first": "1995",
+   "last": "1995",
+   "related": [
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/new-new-product-development-game",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/scrum-1995-paper",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/scrum-guide",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/hirotaka-takeuchi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ikujiro-nonaka",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "c3-project",
+   "name": "Chrysler C3 project",
+   "date": "1996",
+   "summary": "Payroll project restarted under Kent Beck in 1996 [f:xp-c3-1996]; new development stopped in 1999 [f:c3-stopped-1999].",
+   "type": "events",
+   "facts": [
+    "xp-c3-1996",
+    "xp-first-project-1996",
+    "c3-stopped-1999"
+   ],
+   "first": "1996",
+   "last": "1999",
+   "related": [
+    {
+     "ref": "organisations/chrysler",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "velocity-2009",
+   "name": "Velocity 2009",
+   "date": "2009-06",
+   "summary": "Conference at which Allspaw and Hammond gave the Flickr talk [f:ten-deploys-2009].",
+   "type": "events",
+   "facts": [
+    "ten-deploys-ops-enable-business",
+    "ten-deploys-2009"
+   ],
+   "first": "2009-06",
+   "last": "2009-06-23",
+   "related": [
+    {
+     "ref": "documents/ten-deploys-talk",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/flickr",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/john-allspaw",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/paul-hammond",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "devopsdays-ghent-2009",
+   "name": "devopsdays Ghent 2009",
+   "date": "2009",
+   "summary": "The first devopsdays [f:devopsdays-ghent-2009].",
+   "type": "events",
+   "facts": [
+    "devopsdays-founder-debois",
+    "devopsdays-ghent-2009"
+   ],
+   "first": "2009",
+   "last": "2009",
+   "related": [
+    {
+     "ref": "people/patrick-debois",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "agile-australia-2018",
+   "name": "Agile Australia 2018",
+   "date": "2018",
+   "summary": "Conference at which Fowler gave \"The State of Agile Software in 2018\" [f:fowler-agile-industrial-complex-2018].",
+   "type": "events",
+   "facts": [
+    "fowler-agile-industrial-complex-2018",
+    "fowler-faux-agile-2018"
+   ],
+   "first": "2018-08-25",
+   "last": "2018-08-25",
+   "related": [
+    {
+     "ref": "documents/state-of-agile-2018-talk",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "future-of-software-development-2026",
+   "name": "Future of Software Development retreat",
+   "date": "2026-02",
+   "summary": "Thoughtworks retreat in Utah marking the Manifesto's 25th anniversary [f:thoughtworks-retreat-2026].",
+   "type": "events",
+   "facts": [
+    "fowler-2026-utah-nod",
+    "thoughtworks-retreat-2026",
+    "fowler-2026-ai-foundations"
+   ],
+   "first": "2026-02",
+   "last": "2026-02-02",
+   "related": [
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/thoughtworks",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "agile-manifesto",
+   "name": "Manifesto for Agile Software Development",
+   "url": "https://agilemanifesto.org/",
+   "date": "2001-02",
+   "summary": "Four values signed by seventeen authors [f:manifesto-four-values].",
+   "type": "documents",
+   "facts": [
+    "manifesto-site-by-cunningham",
+    "manifesto-four-values",
+    "manifesto-freely-copied",
+    "manifesto-items-on-the-right",
+    "manifesto-opening",
+    "manifesto-seventeen-signatories",
+    "thomas-still-believes-values",
+    "govuk-waterfall-contrast",
+    "jeffries-abandon-agile-2018",
+    "jeffries-still-manifesto",
+    "highsmith-2021-more-than-imagined",
+    "kern-2024-back-to-heavy-processes",
+    "fowler-2026-utah-nod",
+    "thoughtworks-retreat-2026",
+    "kern-2026-manifesto-will-endure"
+   ],
+   "first": "2001",
+   "last": "2026-02-19",
+   "related": [
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/developers-should-abandon-agile",
+     "shared_facts": 2
+    },
+    {
+     "ref": "events/future-of-software-development-2026",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-is-dead-post",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/govuk-service-manual",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/gds",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/thoughtworks",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/arie-van-bennekum",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/brian-marick",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-grenning",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mike-beedle",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/steve-mellor",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "twelve-principles",
+   "name": "Principles behind the Agile Manifesto",
+   "url": "https://agilemanifesto.org/principles.html",
+   "date": "2001",
+   "summary": "The twelve principles [f:manifesto-twelve-principles].",
+   "type": "documents",
+   "facts": [
+    "manifesto-twelve-principles",
+    "principle-deliver-frequently",
+    "principle-self-organising-teams",
+    "principle-technical-excellence",
+    "principles-took-three-months"
+   ],
+   "first": "2001",
+   "last": "2001",
+   "related": [
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "manifesto-history",
+   "name": "History: The Agile Manifesto",
+   "url": "https://agilemanifesto.org/history.html",
+   "date": "2001",
+   "summary": "Jim Highsmith's account of the meeting [f:highsmith-organizational-anarchists].",
+   "type": "documents",
+   "facts": [
+    "cockburn-on-lightweight",
+    "lightweight-label-2000",
+    "rogue-river-2000",
+    "snowbird-planned-on-a-wiki",
+    "martin-email-2000",
+    "highsmith-fowler-on-the-word-agile",
+    "highsmith-not-anti-methodology",
+    "highsmith-organizational-anarchists",
+    "snowbird-methods-represented",
+    "snowbird-meeting-2001"
+   ],
+   "first": "2000",
+   "last": "2001-02-11",
+   "related": [
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 7
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/wikiwikiweb",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/rogue-river-2000",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/object-mentor",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "royce-1970-paper",
+   "name": "Managing the Development of Large Software Systems",
+   "url": "https://www.praxisframework.org/files/royce1970.pdf",
+   "date": "1970-08",
+   "summary": "Royce's paper, often misread as proposing the waterfall [f:royce-waterfall-misread].",
+   "type": "documents",
+   "facts": [
+    "royce-1970-do-it-twice",
+    "royce-1970-risky",
+    "royce-son-on-paper",
+    "royce-waterfall-misread"
+   ],
+   "first": "1970-08",
+   "last": "2003-06",
+   "related": [
+    {
+     "ref": "people/winston-royce",
+     "shared_facts": 4
+    },
+    {
+     "ref": "documents/larman-basili-2003-paper",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/craig-larman",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/victor-basili",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "larman-basili-2003-paper",
+   "name": "Iterative and Incremental Development: A Brief History",
+   "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+   "date": "2003-06",
+   "summary": "History of iterative development from the 1930s to 2001 [f:larman-basili-2003-thesis].",
+   "type": "documents",
+   "facts": [
+    "iid-roots-shewhart-1930s",
+    "incremental-development-1957",
+    "boehm-spiral-1985",
+    "dsdm-rad-1994",
+    "larman-basili-2003-thesis",
+    "royce-son-on-paper",
+    "royce-waterfall-misread"
+   ],
+   "first": "1930",
+   "last": "2003-06",
+   "related": [
+    {
+     "ref": "people/craig-larman",
+     "shared_facts": 7
+    },
+    {
+     "ref": "people/victor-basili",
+     "shared_facts": 7
+    },
+    {
+     "ref": "documents/royce-1970-paper",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/winston-royce",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/dsdm-consortium",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/barry-boehm",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/gerald-weinberg",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "new-new-product-development-game",
+   "name": "The New New Product Development Game",
+   "url": "https://hbr.org/1986/01/the-new-new-product-development-game",
+   "date": "1986-01",
+   "summary": "Harvard Business Review article by Takeuchi and Nonaka [f:takeuchi-nonaka-1986].",
+   "type": "documents",
+   "facts": [
+    "takeuchi-nonaka-1986",
+    "scrum-1995-named-after-rugby"
+   ],
+   "first": "1986-01",
+   "last": "1995",
+   "related": [
+    {
+     "ref": "people/hirotaka-takeuchi",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/ikujiro-nonaka",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/scrum-1995-paper",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "scrum-1995-paper",
+   "name": "SCRUM Development Process",
+   "url": "http://www.jeffsutherland.org/oopsla/schwapub.pdf",
+   "date": "1995",
+   "summary": "Schwaber's paper defining Scrum [f:scrum-1995-unpredictable-process].",
+   "type": "documents",
+   "facts": [
+    "scrum-1995-named-after-rugby",
+    "scrum-1995-unpredictable-process"
+   ],
+   "first": "1995",
+   "last": "1995",
+   "related": [
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/new-new-product-development-game",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/hirotaka-takeuchi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ikujiro-nonaka",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "scrum-guide",
+   "name": "The Scrum Guide",
+   "url": "https://scrumguides.org/scrum-guide.html",
+   "date": "2010",
+   "summary": "The definition of Scrum, first written in 2010 [f:scrum-guide-first-2010] and revised up to 2020 [f:scrum-guide-revisions-list].",
+   "type": "documents",
+   "facts": [
+    "scrum-oopsla-1995",
+    "scrum-guide-first-2010",
+    "scrum-guide-2020-less-prescriptive",
+    "scrum-guide-revisions-list"
+   ],
+   "first": "1995",
+   "last": "2020",
+   "related": [
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 3
+    },
+    {
+     "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "xp-explained",
+   "name": "Extreme Programming Explained: Embrace Change",
+   "url": "https://martinfowler.com/bliki/ExtremeProgramming.html",
+   "date": "1999",
+   "summary": "Kent Beck's book on Extreme Programming [f:xp-explained-1999].",
+   "type": "documents",
+   "facts": [
+    "xp-explained-1999"
+   ],
+   "first": "1999",
+   "last": "1999",
+   "related": [
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "the-new-methodology",
+   "name": "The New Methodology",
+   "url": "https://martinfowler.com/articles/newMethodologyOriginal.html",
+   "date": "2000-07",
+   "summary": "Fowler's survey of the lightweight methods, including open source [f:fowler-open-source-2000].",
+   "type": "documents",
+   "facts": [
+    "asd-highsmith-2000",
+    "fowler-cites-raymond-2000",
+    "fowler-open-source-2000",
+    "xp-roots-beck-cunningham",
+    "snowbird-organisers-fowler"
+   ],
+   "first": "2000-07",
+   "last": "2001-02",
+   "related": [
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 5
+    },
+    {
+     "ref": "people/jim-highsmith",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/cathedral-and-bazaar",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/eric-raymond",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "pragmatic-programmer",
+   "name": "The Pragmatic Programmer",
+   "url": "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
+   "date": null,
+   "summary": "Book by Andrew Hunt and Dave Thomas [f:bio-hunt].",
+   "type": "documents",
+   "facts": [
+    "bio-hunt",
+    "bio-thomas"
+   ],
+   "first": "2001",
+   "last": "2001",
+   "related": [
+    {
+     "ref": "organisations/the-pragmatic-programmers",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "cathedral-and-bazaar",
+   "name": "The Cathedral and the Bazaar",
+   "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/",
+   "date": "1997-05",
+   "summary": "Raymond's essay on open source development [f:raymond-release-early].",
+   "type": "documents",
+   "facts": [
+    "raymond-release-early",
+    "raymond-catb-1997",
+    "fowler-cites-raymond-2000"
+   ],
+   "first": "1997",
+   "last": "2000-07",
+   "related": [
+    {
+     "ref": "people/eric-raymond",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/the-new-methodology",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "wikiwikiweb",
+   "name": "WikiWikiWeb",
+   "url": "http://c2.com/doc/etymology.html",
+   "date": "1995",
+   "summary": "Ward Cunningham's wiki [f:wiki-1995-cunningham].",
+   "type": "documents",
+   "facts": [
+    "wiki-1995-cunningham",
+    "snowbird-planned-on-a-wiki",
+    "bio-cunningham"
+   ],
+   "first": "1995",
+   "last": "2001",
+   "related": [
+    {
+     "ref": "people/ward-cunningham",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/manifesto-history",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/robert-c-martin",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "junit",
+   "name": "JUnit",
+   "url": "https://martinfowler.com/bliki/Xunit.html",
+   "date": "1997",
+   "summary": "Unit testing framework by Kent Beck and Erich Gamma [f:junit-1997].",
+   "type": "documents",
+   "facts": [
+    "junit-1997"
+   ],
+   "first": "1997",
+   "last": "1997",
+   "related": [
+    {
+     "ref": "people/erich-gamma",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/kent-beck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "lean-software-development-book",
+   "name": "Lean Software Development",
+   "url": "http://www.leanessays.com/2015/06/lean-software-development-history.html",
+   "date": "2003",
+   "summary": "Book by Mary and Tom Poppendieck [f:lean-software-development-2003].",
+   "type": "documents",
+   "facts": [
+    "lean-software-development-2003"
+   ],
+   "first": "2003",
+   "last": "2003",
+   "related": [
+    {
+     "ref": "people/mary-poppendieck",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/tom-poppendieck",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "ten-deploys-talk",
+   "name": "10+ Deploys Per Day: Dev and Ops Cooperation at Flickr",
+   "url": "https://paulhammond.org/2009/06/velocity/10deploys.pdf",
+   "date": "2009-06",
+   "summary": "Talk by John Allspaw and Paul Hammond [f:ten-deploys-ops-enable-business].",
+   "type": "documents",
+   "facts": [
+    "ten-deploys-ops-enable-business",
+    "ten-deploys-2009"
+   ],
+   "first": "2009-06",
+   "last": "2009-06-23",
+   "related": [
+    {
+     "ref": "events/velocity-2009",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/flickr",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/john-allspaw",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/paul-hammond",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "continuous-delivery-book",
+   "name": "Continuous Delivery",
+   "url": "https://continuousdelivery.com/",
+   "date": "2010",
+   "summary": "Book by Jez Humble and Dave Farley [f:continuous-delivery-book-2010].",
+   "type": "documents",
+   "facts": [
+    "continuous-delivery-book-2010",
+    "continuous-delivery-fowler-2013"
+   ],
+   "first": "2010",
+   "last": "2013-05-30",
+   "related": [
+    {
+     "ref": "people/dave-farley",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/jez-humble",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "spotify-scaling-paper",
+   "name": "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds",
+   "url": "https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf",
+   "date": "2012-10",
+   "summary": "Paper by Kniberg and Ivarsson [f:spotify-paper-2012].",
+   "type": "documents",
+   "facts": [
+    "spotify-paper-2012",
+    "spotify-squad-like-scrum-team",
+    "kniberg-not-a-framework-2015",
+    "lee-spotify-never-implemented-2020"
+   ],
+   "first": "2012-10",
+   "last": "2020-04-19",
+   "related": [
+    {
+     "ref": "organisations/spotify",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/henrik-kniberg",
+     "shared_facts": 3
+    },
+    {
+     "ref": "people/anders-ivarsson",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/jeremiah-lee",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "flaccid-scrum",
+   "name": "Flaccid Scrum",
+   "url": "https://martinfowler.com/bliki/FlaccidScrum.html",
+   "date": "2009-01-29",
+   "summary": "Fowler's post on Scrum without technical practices [f:flaccid-scrum-2009].",
+   "type": "documents",
+   "facts": [
+    "flaccid-scrum-2009",
+    "flaccid-scrum-xp-joke"
+   ],
+   "first": "2009-01-29",
+   "last": "2009-01-29",
+   "related": [
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "agile-is-dead-post",
+   "name": "Agile is Dead (Long Live Agility)",
+   "url": "https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html",
+   "date": "2014-03-04",
+   "summary": "Dave Thomas's post [f:thomas-agile-is-dead-2014].",
+   "type": "documents",
+   "facts": [
+    "values-in-a-day",
+    "thomas-agile-is-dead-2014",
+    "thomas-not-affiliated",
+    "thomas-rails-book",
+    "thomas-retire-the-word",
+    "thomas-still-believes-values"
+   ],
+   "first": "2001-02",
+   "last": "2014-03-04",
+   "related": [
+    {
+     "ref": "people/dave-thomas",
+     "shared_facts": 6
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "events/snowbird-2001",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/agile-alliance",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "failure-of-agile",
+   "name": "The Failure of Agile",
+   "url": "https://toolshed.com/2015/05/the-failure-of-agile.html",
+   "date": "2015-05",
+   "summary": "Andy Hunt's post [f:hunt-failure-of-agile-2015].",
+   "type": "documents",
+   "facts": [
+    "hunt-failure-of-agile-2015",
+    "hunt-methods-not-agile"
+   ],
+   "first": "2015-05",
+   "last": "2015-05",
+   "related": [
+    {
+     "ref": "people/andrew-hunt",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "heart-of-agile",
+   "name": "The Heart of Agile",
+   "url": "https://heartofagile.com/",
+   "date": "2015",
+   "summary": "Cockburn's four-word summary of agile [f:cockburn-heart-of-agile-2015].",
+   "type": "documents",
+   "facts": [
+    "cockburn-heart-of-agile-2015"
+   ],
+   "first": "2015",
+   "last": "2015",
+   "related": [
+    {
+     "ref": "people/alistair-cockburn",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "agile-good-hype-ugly",
+   "name": "Agile! The Good, the Hype and the Ugly",
+   "url": "https://bertrandmeyer.com/2014/06/02/accurately-analyzing-agility/",
+   "date": "2014",
+   "summary": "Bertrand Meyer's critical book [f:meyer-good-hype-ugly-2014].",
+   "type": "documents",
+   "facts": [
+    "meyer-good-hype-ugly-2014"
+   ],
+   "first": "2014-06-02",
+   "last": "2014-06-02",
+   "related": [
+    {
+     "ref": "people/bertrand-meyer",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "dark-scrum",
+   "name": "Dark Scrum",
+   "url": "https://ronjeffries.com/articles/016-09ff/defense/",
+   "date": "2016-09-08",
+   "summary": "Ron Jeffries's essay [f:jeffries-dark-scrum-2016].",
+   "type": "documents",
+   "facts": [
+    "jeffries-dark-scrum-2016",
+    "jeffries-dark-scrum-good-framework"
+   ],
+   "first": "2016-09-08",
+   "last": "2016-09-08",
+   "related": [
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "developers-should-abandon-agile",
+   "name": "Developers Should Abandon Agile",
+   "url": "https://ronjeffries.com/articles/018-01ff/abandon-1/",
+   "date": "2018-05-10",
+   "summary": "Ron Jeffries's essay [f:jeffries-abandon-agile-2018].",
+   "type": "documents",
+   "facts": [
+    "jeffries-abandon-agile-2018",
+    "jeffries-agile-big-business",
+    "jeffries-imposed-frameworks",
+    "jeffries-still-manifesto"
+   ],
+   "first": "2018-05-10",
+   "last": "2018-05-10",
+   "related": [
+    {
+     "ref": "people/ron-jeffries",
+     "shared_facts": 4
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/scaled-agile",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/scrum-alliance",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "state-of-agile-2018-talk",
+   "name": "The State of Agile Software in 2018",
+   "url": "https://martinfowler.com/articles/agile-aus-2018.html",
+   "date": "2018-08-25",
+   "summary": "Fowler's keynote at Agile Australia [f:fowler-agile-industrial-complex-2018].",
+   "type": "documents",
+   "facts": [
+    "fowler-agile-industrial-complex-2018",
+    "fowler-faux-agile-2018"
+   ],
+   "first": "2018-08-25",
+   "last": "2018-08-25",
+   "related": [
+    {
+     "ref": "events/agile-australia-2018",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/martin-fowler",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "digital-services-playbook",
+   "name": "Digital Services Playbook",
+   "url": "https://playbook.usds.gov/",
+   "date": "2014",
+   "summary": "US government playbook for digital services [f:playbook-agile-and-iterative].",
+   "type": "documents",
+   "facts": [
+    "playbook-agile-and-iterative",
+    "usds-playbook-2014"
+   ],
+   "first": "2014",
+   "last": "2014-08-11",
+   "related": [
+    {
+     "ref": "organisations/usds",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "govuk-service-manual",
+   "name": "GOV.UK Service Manual: Agile delivery",
+   "url": "https://www.gov.uk/service-manual/agile-delivery",
+   "date": "2016",
+   "summary": "UK government guidance on agile delivery [f:govuk-must-use-agile].",
+   "type": "documents",
+   "facts": [
+    "govuk-must-use-agile",
+    "govuk-waterfall-contrast"
+   ],
+   "first": "2016-02-16",
+   "last": "2016-02-16",
+   "related": [
+    {
+     "ref": "organisations/gds",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "dib-detecting-agile-bs",
+   "name": "DIB Guide: Detecting Agile BS",
+   "url": "https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/DIB_DETECTING_AGILE_BS_2018.10.05.PDF",
+   "date": "2018-10",
+   "summary": "Defense Innovation Board guide [f:dib-detecting-agile-bs-2018].",
+   "type": "documents",
+   "facts": [
+    "dib-detecting-agile-bs-2018"
+   ],
+   "first": "2018-10",
+   "last": "2018-10",
+   "related": [
+    {
+     "ref": "organisations/us-dod",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "dodi-5000-87",
+   "name": "DoD Instruction 5000.87",
+   "url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500087p.PDF",
+   "date": "2020-10-02",
+   "summary": "Operation of the Software Acquisition Pathway [f:dodi-5000-87-2020].",
+   "type": "documents",
+   "facts": [
+    "dodi-5000-87-2020"
+   ],
+   "first": "2020-10-02",
+   "last": "2020-10-02",
+   "related": [
+    {
+     "ref": "organisations/us-dod",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "gao-agile-guide",
+   "name": "GAO Agile Assessment Guide",
+   "url": "https://www.gao.gov/products/gao-24-105506",
+   "date": "2023-11-28",
+   "summary": "US audit guidance on agile adoption [f:gao-agile-guide-2023].",
+   "type": "documents",
+   "facts": [
+    "gao-agile-guide-2023"
+   ],
+   "first": "2023-11-28",
+   "last": "2023-11-28",
+   "related": [
+    {
+     "ref": "organisations/gao",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "engprax-study",
+   "name": "The Engprax \"268%\" study",
+   "url": "https://www.engprax.com/post/268-higher-failure-rates-for-agile-software-projects-study-finds",
+   "date": "2024-06-04",
+   "summary": "Survey announced with the book Impact Engineering [f:engprax-268-claim-2024].",
+   "type": "documents",
+   "facts": [
+    "engprax-fieldwork",
+    "engprax-268-claim-2024",
+    "engprax-study-for-a-book",
+    "register-268-thinly-veiled-plug",
+    "blogger-268-four-days",
+    "kern-268-research-trash"
+   ],
+   "first": "2024-05",
+   "last": "2024-07-16",
+   "related": [
+    {
+     "ref": "organisations/engprax",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/junade-ali",
+     "shared_facts": 2
+    },
+    {
+     "ref": "people/jon-kern",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "state-of-agile-report",
+   "name": "State of Agile Report",
+   "url": "https://digital.ai/resource-center/analyst-reports/state-of-agile-report/",
+   "date": "2025-10-28",
+   "summary": "Annual vendor survey, 18th edition in 2025 [f:state-of-agile-18th-2025].",
+   "type": "documents",
+   "facts": [
+    "state-of-agile-18th-no-frameworks",
+    "state-of-agile-18th-2025"
+   ],
+   "first": "2025",
+   "last": "2025-10-28",
+   "related": [
+    {
+     "ref": "organisations/digital-ai",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/scrum-org",
+     "shared_facts": 1
+    }
+   ]
+  }
+ ]
+}

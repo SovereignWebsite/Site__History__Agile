@@ -1,0 +1,61 @@
+# Not found, not sourced, or blocked (read 2026-11-27)
+
+Everything here was left OUT of `data/facts.json` (or kept only in the weaker form stated). Nothing below should be written on the site as a fact until a source is fetched.
+
+## Hosts that refused or did not answer the fetch tool
+
+| Host | Result | What it cost |
+|---|---|---|
+| agilealliance.org | HTTP 403 on every page tried (the-alliance, agile101, agile-manifesto-history, the PMI announcement, the Agile20Reflect post) | No Agile Alliance page was read. Its founding (late 2001) rests on Fowler; the PMI combination rests on the PMI release. Nothing on the Agile conferences, the Alliance's own timeline, or its 20th anniversary material. |
+| pmi.org | HTTP 403 | PMI's own pages not read. The two PMI press releases were read on other hosts carrying the same text (ITWeb for 2019; FinancialContent's copy of the Business Wire release for 2025), said so in each fact's note. |
+| businesswire.com | HTTP 403 | As above; also the 17th State of Agile release (January 2024) was not read. |
+| digital.ai | HTTP 403 | The State of Agile reports themselves were not read, only the 18th edition's press release (via FinancialContent) and a Scrum.org blog post about it. |
+| streetinsider.com | HTTP 403 | (tried as a mirror) |
+| scrumalliance.org/about | HTTP 500; /about-us and the 2025 annual report worked | No Scrum Alliance page stating its founding year or the number of CSM holders was found. |
+| heartofagile.com | HTTP 429 first, then 200 | Home page has no account of the origin; Cockburn's own biography page used instead. The CrossTalk article PDF was not fetched. |
+| www-scf.usc.edu, cse.msu.edu, csse.usc.edu, cs.umd.edu (403) | no connection / refused | Royce 1970 was read from praxisframework.org instead (OCR of the IEEE WESCON reprint). Boehm's spiral paper was NOT read at all. |
+| leadinganswers.typepad.com | HTTP 403 | (second Royce copy) |
+| catb.org | HTTP 503 once, then 200 | Read on the second attempt. |
+| poppendieck.com | no connection over https; http returned the blog front page for every address | The Poppendiecks' essay was read on leanessays.com. |
+| ruby-doc.com | no connection | Programming Ruby's free online edition not read. |
+| agilebusiness.org | HTTP 404 on two guessed addresses | DSDM's own history not read. |
+| jedi.be (Patrick Debois) | HTTP 404 on the guessed address | Debois's own account of devopsdays not read. |
+| wiki.c2.com | JavaScript-only page (57 characters of text) | The original WikiWikiWeb history page not read; c2.com/doc/etymology.html used instead. |
+| hbr.org | 200, but only the opening paragraph is outside the paywall | The rugby passage of Takeuchi and Nonaka is not quoted. |
+| web.archive.org, gnu.org | not tried (no need arose) | |
+
+## Looked for and not found in a source I could fetch
+
+- **PMI-ACP launched in 2011.** pmi.org blocked; Wikipedia's PMI article only says "During the 2000s" (which looks wrong). Left out.
+- **Scrum Alliance founding year (2001 or 2002) and founders.** Only Mike Cohn's own page ("a co-founder of the Scrum Alliance") and Schwaber's scrumguides.org biography ("founded the Agile Alliance and Scrum Alliance") were found; neither gives a year. No year is stated in the data.
+- **Number of Certified ScrumMasters.** The Scrum Alliance annual report gives only "nearly 1.8 million professionals". Ron Jeffries quotes "388,000 Certified ScrumMasters" as of September 2016 in "Dark Scrum", but that is not the organisation's own publication, so it is left out.
+- **Why Schwaber left the Scrum Alliance, in the Alliance's words.** Only Schwaber's side (the Scrum.org excerpt of his 2010 letter) was found. The widely repeated "disagreement with the board" is tagged citation-needed on Wikipedia and is not in the data.
+- **The Pragmatic Programmer, published 1999.** No fetched page states the year (pragprog.com says "For twenty years" on the 20th anniversary edition). The book appears only through the authors' biographies; the document entity has `date: null`.
+- **Boehm's spiral model paper itself (1986/1988).** Not fetched; represented by Larman and Basili's sentence, which itself notes the 1985/1986 dating. No document entity was made for it because no verified URL was read.
+- **RAD (James Martin, 1991 book).** Only Larman and Basili's mention of "James Martin's RAD teachings"; no date for the book.
+- **The "lightweight" articles of 2000** that Highsmith mentions: not identified.
+- **"Embracing Change with Extreme Programming" (Beck, IEEE Computer 1999)** and the text of *Extreme Programming Explained*: not fetched; the book is dated from Larman and Basili's reference list.
+- **Kent Beck's own writing on what became of agile.** Only the 2011 SD Times interview was found and fetched. His later essays (3X, the Agile Alliance session "What Went Wrong with Agile") were seen in search results only and are not in the data. No primary statement by Beck on AI and agile was fetched.
+- **Robert C. Martin, *Clean Agile* (2019 book).** Not fetched; his view is represented by two of his own blog posts (2014, 2015).
+- **Alistair Cockburn's own criticism of the agile industry.** Only the Heart of Agile one-liner from his biography; the CrossTalk article (PDF on heartofagile.com) was not fetched.
+- **Bertrand Meyer's book.** Only his blog post introducing it.
+- **Kanban: David Anderson's own account, and his 2010 book.** Only InfoQ's 2009 summary. The Corbis dates (2006 to 2007) are not in the data.
+- **DevOps: who coined the word.** Not sourced. Only "the first devopsdays was held in Ghent, Belgium in 2009" and Debois as founder (devopsdays.org).
+- **SAFe 1.0: 2011 or 2012.** Only Scaled Agile's own blog post was fetched (the 2011 book as "foundation and initial version"). Search results suggest other accounts date the public framework to 2012; not fetched, so only flagged in the fact's note.
+- **Nexus (2015) and Disciplined Agile Delivery (2012).** The Nexus Guide was fetched but carries no year in the saved text; DAD's creation date appears only on blocked pmi.org. Nexus is not in the data; DAD appears only through PMI's 2019 acquisition.
+- **LeSS as a named framework and its year.** less.works says only "since 2005 we have teamed up".
+- **UK Government Digital Service: its founding (2011) and the first Service Manual (2013).** Only the current Service Manual page (published 16 February 2016, updated 6 April 2022) was fetched.
+- **TechFAR, 18F:** mentioned in the White House post, not researched further.
+- **The Agile conferences (XP Universe, Agile Development Conference, Agile 20xx).** agilealliance.org blocked. Fowler's "the annual agile conference" is in the fetched text but no fact was made of it.
+- **Manifesto 10th anniversary (2011).** SD Times says "The 12 original authors will reunite at the Agile Alliance Conference this August in Salt Lake City", which is odd (there are seventeen) and unverified; left out.
+- **Manifesto 20th anniversary (February 2021).** The Agile Alliance's Agile20Reflect page was blocked. The only material is the Thoughtworks podcast with Fowler and Highsmith (published 8 April 2021).
+- **Manifesto 25th anniversary (February 2026).** Found and used: the Thoughtworks retreat (press release and Fowler's page) and The Register's interview with Jon Kern. Seen in search results only and NOT fetched: a "Manifesto for Enterprise Agility" said to have been released by PMI Agile Alliance on 3 March 2026 (pmi.org blocked). Not in the data.
+- **Layoffs of agile coaches at other named companies in 2023.** Only Capital One was researched (Banking Dive and The Register; Bloomberg's original report not fetched).
+- **The 17th State of Agile report (2024) and its figures** (seen in a search summary only: 71% use Agile, 788 respondents). Not fetched, not in the data. The 18th report's respondent count is also not in the release read.
+- **How Engprax calculated 268%.** Not in the press release.
+- **Git and GitHub as the home of agile and DevOps practice.** No primary statement found saying this; the only fact is Fowler on pull requests as "an artifact of GitHub" developed in open-source projects.
+- **JUnit's and CruiseControl's licences and release dates,** and any statement by Beck or Gamma themselves about JUnit: not fetched.
+- **Ruby and Rails as open source, and the role of Programming Ruby in spreading Ruby:** not sourced; the bridge entries say only what the two quotes say.
+- **Ward Cunningham at Microsoft (2003 to 2005):** only Wikipedia (the one encyclopaedia fact in the set).
+- **Who first proposed the word "agile" at Snowbird.** None of the three primary accounts read (Highsmith, Fowler, Thomas) names a person.
+- **Grenning, Mellor, Beck:** agilemanifesto.org's authors page has no biography for them; Grenning and Mellor appear only as signatories.

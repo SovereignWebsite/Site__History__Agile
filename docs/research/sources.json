@@ -1,0 +1,771 @@
+{
+ "manifesto": {
+  "url": "https://agilemanifesto.org/",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 1600,
+  "sha256": "bb1a283bb796b8e578d4ea3590ac4dddf86538ab911b95f720c24ac0106b9662"
+ },
+ "manifesto-principles": {
+  "url": "https://agilemanifesto.org/principles.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 1385,
+  "sha256": "49a13edd2ea7600efc6329fadf1d365a14b14a44688f42044fb6697815222152"
+ },
+ "manifesto-history": {
+  "url": "https://agilemanifesto.org/history.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 7591,
+  "sha256": "e3952e61ead3c35ceec2fd01cf5b0521881fe7aeebfc9b415b84b2b28226f5d6"
+ },
+ "manifesto-authors": {
+  "url": "https://agilemanifesto.org/authors.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 11527,
+  "sha256": "652fd6d9639f6f89291dfa3f0cb194cdfddae9ea5e4aca993b43de6b2d7b0a4e"
+ },
+ "fowler-new-methodology": {
+  "url": "https://martinfowler.com/articles/newMethodology.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 57755,
+  "sha256": "f00d9f132622c95e19ebf3d692123bc756bccb1d9490e11cd9ee04ba14008c06"
+ },
+ "fowler-flaccid-scrum": {
+  "url": "https://martinfowler.com/bliki/FlaccidScrum.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 4214,
+  "sha256": "35fc298e26535b28d0d614aa8e9b60b543511f79e62f2d0b762b8b6cabeccc04"
+ },
+ "fowler-state-of-agile-2018": {
+  "url": "https://martinfowler.com/articles/agile-aus-2018.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 27759,
+  "sha256": "2d3bedc9f5ad8d72ac9bcbbf8eeb96f0a9eb3662759b2a357bd5c08370e4031d"
+ },
+ "fowler-writing-manifesto": {
+  "url": "https://martinfowler.com/articles/agileStory.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 10867,
+  "sha256": "8e239037f03be9ea04673e9f2191d80245ba73192ebba1c3381fcf774d359c9f"
+ },
+ "fowler-ci": {
+  "url": "https://martinfowler.com/articles/continuousIntegration.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 87205,
+  "sha256": "5f941ed084485ce877acd28b08f754deae8bdd9d2a7ed53f46f8c83b34e1a6c0"
+ },
+ "thomas-agile-is-dead": {
+  "url": "https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 7036,
+  "sha256": "89c68a7ad44ab8c3cb7b77113f0b609551e343737c8f10d26f9cdeaf1fc02a08"
+ },
+ "jeffries-abandon-agile": {
+  "url": "https://ronjeffries.com/articles/018-01ff/abandon-1/",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 12296,
+  "sha256": "8ab5d05eee4f582d90fea8db303aa278ad41ed3a4230951ddb7173045659a8a3"
+ },
+ "jeffries-dark-scrum": {
+  "url": "https://ronjeffries.com/articles/016-09ff/defense/",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 22653,
+  "sha256": "420b3aa01cbccd15d353c5d8cf544f6917f82ae137ffe14ec857e8374f635d68"
+ },
+ "hunt-failure-of-agile": {
+  "url": "https://toolshed.com/2015/05/the-failure-of-agile.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 7026,
+  "sha256": "20f3e43e67531929f39a936f1642abf0cd9de3b1527b872a94bdf650bdd6d547"
+ },
+ "larman-basili-2003": {
+  "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 44761,
+  "sha256": "4448c26682c78346e9fa87b3a6e2a7724011a39a168b498b9bac4ac3256ed795",
+  "note": "Two-column PDF: text re-extracted in reading order (pdftotext without -layout), words hyphenated at a line end rejoined, by c.history."
+ },
+ "hbr-new-new": {
+  "url": "https://hbr.org/1986/01/the-new-new-product-development-game",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 3537,
+  "sha256": "393ea5babaeeb659fee78e2624081d36bbec36a0f8f6fcd007ff4d5e184fdc2e"
+ },
+ "scrum-guide-2020": {
+  "url": "https://scrumguides.org/scrum-guide.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 25026,
+  "sha256": "f01d4e72e10127e4a74ab5d2c31344cd29829e5141e9d16ccffdfc51ad63fac6"
+ },
+ "scrum-guide-revisions": {
+  "url": "https://scrumguides.org/revisions.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 11873,
+  "sha256": "dbc169589a27027ed8249e4c85c2cbbf60a068f78b02862e140d0728ce51a2dc"
+ },
+ "kniberg-spotify-2012": {
+  "url": "https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 20802,
+  "sha256": "23d489029e53ac4a90a61abdd9d5e0ba733ed5a03a3c76e18918f977868cf37d"
+ },
+ "digital-services-playbook": {
+  "url": "https://playbook.usds.gov/",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 23340,
+  "sha256": "1bb569f95923a4e9dc7b1604779faf6805f6b33cd8fd287e0faf2d52be7d9dea"
+ },
+ "govuk-agile": {
+  "url": "https://www.gov.uk/service-manual/agile-delivery",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 4119,
+  "sha256": "6c33188eebad0792d82d957bf8df2b2b690182c1ec212efef590efad0d93b86f"
+ },
+ "xp-org": {
+  "url": "http://www.extremeprogramming.org/",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 2966,
+  "sha256": "8bb3a4c3797880778b65f2e19225e243192feccebe77f275c6fe1ebcbd70705f"
+ },
+ "c2-wiki-history": {
+  "url": "https://wiki.c2.com/?WikiHistory",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 57,
+  "sha256": "d2e671d8620c82f5ea5d70ef5eae5d5af824a8c8c364aa4313bba7750ffe8980"
+ },
+ "fowler-new-methodology-original": {
+  "url": "https://martinfowler.com/articles/newMethodologyOriginal.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 48704,
+  "sha256": "7ace15356bb8e44083f032b4f8a2dd10b179d283640bc9aee3e692cab9c2cc4f"
+ },
+ "royce-1970": {
+  "url": "https://www.praxisframework.org/files/royce1970.pdf",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 28938,
+  "sha256": "b526cd9f8c5b31b155ca4526edb6d3937268ef67069420d15e81392d4ac4eb37"
+ },
+ "schwaber-scrum-1995": {
+  "url": "http://www.jeffsutherland.org/oopsla/schwapub.pdf",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 48577,
+  "sha256": "4404a4151f7c81f3d4ca015c7810b1c7bd61dcabb9950fa339bd74a668b48944"
+ },
+ "fowler-c3": {
+  "url": "https://martinfowler.com/bliki/C3.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 2917,
+  "sha256": "912379384df6d010f53909451987e4a8a36919dbdcce30d75c894100a08d4b96"
+ },
+ "fowler-xp": {
+  "url": "https://martinfowler.com/bliki/ExtremeProgramming.html",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 3504,
+  "sha256": "b163a3d7b12a3d7bc3fd5de5d9b50d33a49533f96489854485007e90f70e022d"
+ },
+ "jeffries-what-is-xp": {
+  "url": "https://ronjeffries.com/xprog/what-is-extreme-programming/",
+  "fetched": "2026-11-27T13:11Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 15727,
+  "sha256": "c93a82ba4e51a9ab8e36518aae10e15449ff5af3bcf060ef1ccad1d4951b36bc"
+ },
+ "scrum-org-about": {
+  "url": "https://www.scrum.org/about",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 21423,
+  "sha256": "68f3cb828467877e22793b1588f22cc4fe13778339cf1aad819c2aa360d78e92"
+ },
+ "fowler-cd": {
+  "url": "https://martinfowler.com/bliki/ContinuousDelivery.html",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 4980,
+  "sha256": "94426a4e6878ac609c94f7f8ec6c36bfe47f4b613800126c2ac13334279416f1"
+ },
+ "continuousdelivery-com": {
+  "url": "https://continuousdelivery.com/",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 5884,
+  "sha256": "7f0a81de407ce53a413dc471525db8c75e2b8ca727da3f011f4d673d4f1fb051"
+ },
+ "devopsdays-ghent-2009": {
+  "url": "https://legacy.devopsdays.org/events/2009-ghent/",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 380,
+  "sha256": "c250836d56e6f01b97b91d12689c019f2fbdb24aee2a073a0a0acb019cf26ca1"
+ },
+ "devopsdays-about": {
+  "url": "https://devopsdays.org/about/",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 3585,
+  "sha256": "8f7ce848a00eb9df32a254af86f376f97877739e1ba432f9a9e9c67921434b76"
+ },
+ "kniberg-not-invent": {
+  "url": "https://blog.crisp.se/2015/06/07/henrikkniberg/no-i-didnt-invent-the-spotify-model",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 5650,
+  "sha256": "b1de54a2c0d3c5648638b9d95bc3f25f521ad244dd5987e74c90adb430f4908a"
+ },
+ "less-intro": {
+  "url": "https://less.works/less/framework/introduction",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 81044,
+  "sha256": "f26505452fe461a828847f69143ef26d16950b6f7fe9097de6a60624ad376b2b"
+ },
+ "safe-about": {
+  "url": "https://scaledagile.com/about/about-us/",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 4148,
+  "sha256": "68379a8c3984bdad7cf7e61462d871741c917d46458972548e5ddd5f3af4e221"
+ },
+ "nexus-guide": {
+  "url": "https://www.scrum.org/resources/nexus-guide",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 14007,
+  "sha256": "ab4915c3c17e0d628a26c2d56e5c4c228a5d6787497bec36c9c878ec5fcd48e7"
+ },
+ "dod-agile-bs": {
+  "url": "https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/DIB_DETECTING_AGILE_BS_2018.10.05.PDF",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 9337,
+  "sha256": "2488c0a77a63af007473c4e9d18a2865fe5559014c5ffe399d5582f5172713ac"
+ },
+ "heart-of-agile": {
+  "url": "https://heartofagile.com/",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 1248,
+  "sha256": "e0c55eab1a7e6f4a76290973f3d063465fdc0f919db19bac50a9f036e855097c"
+ },
+ "cleancoder-blog": {
+  "url": "https://blog.cleancoder.com/",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 5473,
+  "sha256": "6df3822f35aeb50e535695b3621b9066a024300fc0aa0c7ac54fe4ee4f086b22"
+ },
+ "icagile-about": {
+  "url": "https://www.icagile.com/about-us",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 5221,
+  "sha256": "577ab45d899f34d02cfa4cd08f8f399f9884b02a57a4201c0ec1764408fd01ec"
+ },
+ "fowler-xunit": {
+  "url": "https://martinfowler.com/bliki/Xunit.html",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 4473,
+  "sha256": "03fd236f9e3c5856a31145f8dcef35b7026884c7b26815a6fb7c0d849c2cc012"
+ },
+ "c2-etymology": {
+  "url": "http://c2.com/doc/etymology.html",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 10278,
+  "sha256": "327bad1dc4ad83088c29c2c20b16add714074a9763847844e01433bd0fa5455e"
+ },
+ "firstmonday-catb": {
+  "url": "https://firstmonday.org/ojs/index.php/fm/article/view/578/499",
+  "fetched": "2026-11-27T13:12Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 107,
+  "sha256": "ea57ed2cce07d6b0f4c7d0ef0b0c9e439193598034c9a3a0c1b929815dd710b5"
+ },
+ "infoq-aa-pmi": {
+  "url": "https://www.infoq.com/news/2025/01/agile-alliance-joins-pmi",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 14075,
+  "sha256": "a5d430bd0fc9755e6a9cf3c4308d399e0671b49052812ffdaf03dd665ed502e8"
+ },
+ "register-268": {
+  "url": "https://www.theregister.com/2024/06/05/agile_failure_rates/",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 9788,
+  "sha256": "609c34827bda603668081684b148bb2a273dc27cbd1f4ca16032d8e5b39345b0"
+ },
+ "register-268-opinion": {
+  "url": "https://www.theregister.com/2024/06/10/agile_opinion_column/",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 12054,
+  "sha256": "26f0df77b7f4463a39b6274d6070f7c796bfc590ab734fe9fd76b2a5a1d457c3"
+ },
+ "register-kern-2026": {
+  "url": "https://www.theregister.com/2026/02/19/jon_kern_vibe_coding/",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 10650,
+  "sha256": "735299a41ec71f3a43367362526ed20701a6782521cd0bb3aab267b14f88232b"
+ },
+ "fowler-future-2026": {
+  "url": "https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 2435,
+  "sha256": "db64b1803e5fa3da301b18da9700d88b40ec347f55497c18f2ea269c953064ed"
+ },
+ "thoughtworks-retreat-2026": {
+  "url": "https://www.thoughtworks.com/en-us/about-us/news/2026/future-of-software-development-retreat",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 6456,
+  "sha256": "2841542f7397d620a54e59e06fdecb72abaee0a42f6971ec9af960628d3db53e"
+ },
+ "register-capital-one": {
+  "url": "https://www.theregister.com/2023/01/20/capital_one/",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 11389,
+  "sha256": "89263afdcf38b282df9925e1a70efa19c9342f2751bd2bf485747922d92ec9d1"
+ },
+ "bankingdive-capital-one": {
+  "url": "https://www.bankingdive.com/news/capital-one-cuts-1100-tech-jobs-agile/640861/",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 9988,
+  "sha256": "c733d4461729f39c884ac124c84e9f4fa3791d995af3d54f7fe5aab25e3fdd2d"
+ },
+ "hammond-10-deploys": {
+  "url": "https://paulhammond.org/2009/06/velocity/10deploys.pdf",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 6748,
+  "sha256": "09c33b7cfa20587c86a21432b4b1a09891f8d7371f109928be98b5f60f6cc565"
+ },
+ "lee-failed-squad-goals": {
+  "url": "https://www.jeremiahlee.com/posts/failed-squad-goals/",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 15710,
+  "sha256": "72acb1f0fc93c76c2f622e70ca28a35e9bf924cab09c6ae90a896a8b093afb53"
+ },
+ "engprax-268": {
+  "url": "https://www.engprax.com/post/268-higher-failure-rates-for-agile-software-projects-study-finds",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 11202,
+  "sha256": "4c33d900b87c891dcd5222e54ce5147a432a1fa7db9c5a5c18d96d22e2ea4035"
+ },
+ "josh-bl-268": {
+  "url": "https://buttondown.com/JoshBl/archive/about-that-study-on-the-failure-rate-of-projects/",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 4237,
+  "sha256": "6dbf599c6767667d299ea758a7cc2f6c6f461bd93ff2abf8228598f9b121bfa1"
+ },
+ "poppendieck-lean": {
+  "url": "http://www.poppendieck.com/",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 21841,
+  "sha256": "838ac9d718771537c58ea47cb4719be3e940a3a82dd1538d94e37a411c92b5cd"
+ },
+ "catb-ar01s04": {
+  "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s04.html",
+  "fetched": "2026-11-27T13:13Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 9463,
+  "sha256": "875ece6ea9504d36745538d7df9dddb21270d01ee50837497ac6698741e058b5"
+ },
+ "meyer-accurately-analyzing": {
+  "url": "https://bertrandmeyer.com/2014/06/02/accurately-analyzing-agility/",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 8915,
+  "sha256": "4157146c56a53fdd45e28b26bbe770676ea162c6a15ec9e538ab8c9524d3e8fa"
+ },
+ "itweb-pmi-da": {
+  "url": "https://www.itweb.co.za/article/project-management-institute-announces-acquisition-of-disciplined-agile/xnklOvzbRZ1v4Ymz",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 6678,
+  "sha256": "3cdcef87af10f8661015c095e244f85ed6e57dabd7e1bcf2ec4559edb34d405b"
+ },
+ "scrumorg-18th-state": {
+  "url": "https://www.scrum.org/resources/blog/18th-state-agile-report",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 18644,
+  "sha256": "1c0e925b2bede329c7222d7a349300e1d56e8c093ad88556800f0bc3aed24e81"
+ },
+ "financialcontent-18th": {
+  "url": "https://markets.financialcontent.com/lightport.lightport1/article/bizwire-2025-10-28-digitalais-18th-state-of-agile-report-marks-the-start-of-the-fourth-wave-of-software-delivery-ai-is-transforming-agile-from-a-team-practice-into-an-enterprise-wide-advantage",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 9036,
+  "sha256": "7f61a0f0dbff85a960a85757995ed61cd5ea8efac794238596915ef2e95929f8"
+ },
+ "thoughtworks-20-years": {
+  "url": "https://www.thoughtworks.com/podcasts/20-years-agile",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 62079,
+  "sha256": "51bfd8112813abf5e655c959e18ca6464f9a999c9c4cabafe366732f85f93da3"
+ },
+ "sdtimes-beck-2011": {
+  "url": "https://sdtimes.com/agile/ten-years-after-snowbird-kent-beck-looks-down-the-path-for-agile/",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 17417,
+  "sha256": "6dce21878842adc44cb5697edeae1173a76a08ddefed80109a2a30a387248d9f"
+ },
+ "infoq-kanban-2009": {
+  "url": "https://www.infoq.com/news/2009/03/kanban-for-software",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 11446,
+  "sha256": "515cc8971a80cf7c6b949d1ddc6982c9ec111ee3ab69ad7ba28284aaaad3ec76"
+ },
+ "safe-framework-about": {
+  "url": "https://framework.scaledagile.com/about/",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 5783,
+  "sha256": "30b8379a45196746eb96307f548865b07f4bc0279c3ae6c0ac6ded466a9a1740"
+ },
+ "scrum-alliance-about": {
+  "url": "https://www.scrumalliance.org/about-us",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 16660,
+  "sha256": "dd760b4ac804100d858f9f22cf1131dc0f83f7a35035ec434e7ca45c3d6a02e4"
+ },
+ "scrumorg-cert-count": {
+  "url": "https://www.scrum.org/professional-scrum-certifications/count",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 19981,
+  "sha256": "d7953528c2382c3e20821bf21488da2a77a2f73ee356f5a2d9d81fcdecab41de"
+ },
+ "pragprog-tpp20": {
+  "url": "https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 8543,
+  "sha256": "53a61f736a93660ac410c8d6413c6d6d07566957460f21ab6236fcdc2e04f438"
+ },
+ "wikipedia-cunningham": {
+  "url": "https://en.wikipedia.org/wiki/Ward_Cunningham",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 16702,
+  "sha256": "e4ef41d372c383da803a5563ceda278fc4f15f51125243250ae7adc5f72d54ef"
+ },
+ "gao-agile-guide": {
+  "url": "https://www.gao.gov/products/gao-24-105506",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 7988,
+  "sha256": "ca7acc27e8bd365de815f28dc0164b0a8b93456019505a4ac5f579d737591051"
+ },
+ "dodi-5000-87": {
+  "url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500087p.PDF",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 65840,
+  "sha256": "5d5356afc47521d77960d57a67e9a5d5461f9abbb1e53347b2f8c5be3151c0ca"
+ },
+ "govuk-agile-intro": {
+  "url": "https://www.gov.uk/service-manual/agile-delivery/agile-government-services-introduction",
+  "fetched": "2026-11-27T13:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 6042,
+  "sha256": "aee1df937d6a822be6ebcfbd736f8b1d31f39e8b2c0e054940991549d49a0355"
+ },
+ "junit4-github": {
+  "url": "https://raw.githubusercontent.com/junit-team/junit4/main/README.md",
+  "fetched": "2026-11-27T13:15Z",
+  "http": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "chars": 829,
+  "sha256": "553a6deeeb36f00591458cbc3ce67aedc71b13ddf68a6d8fe62007bedc31b9b2"
+ },
+ "poppendieck-backstory": {
+  "url": "http://www.poppendieck.com/2015/06/lean-software-development-backstory.html",
+  "fetched": "2026-11-27T13:15Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 21841,
+  "sha256": "838ac9d718771537c58ea47cb4719be3e940a3a82dd1538d94e37a411c92b5cd"
+ },
+ "kitchensoap-velocity": {
+  "url": "https://www.kitchensoap.com/tag/velocity-conference/",
+  "fetched": "2026-11-27T13:15Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 1034,
+  "sha256": "ffca8fa406d9fffd91e033c70bc073c80d2ad2f9cf94c7145f512e765ec913ac"
+ },
+ "martin-corruption-of-agile": {
+  "url": "https://blog.cleancoder.com/uncle-bob/2014/03/28/The-Corruption-of-Agile.html",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 17209,
+  "sha256": "648f3193dbe42fec96191c9ac6e1931b38144550b38d7ca08fec7000613fad12"
+ },
+ "martin-agile-and-waterfall": {
+  "url": "https://blog.cleancoder.com/uncle-bob/2015/10/16/Agile-And-Waterfall.html",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 12514,
+  "sha256": "f79981b7a2516eb19125ffaada2dd79bd7c38f768a5e6620443fcfe3c6e647a9"
+ },
+ "register-kern-2024": {
+  "url": "https://www.theregister.com/2024/07/16/jon_kern/",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 13202,
+  "sha256": "70b22337a4f963823de8fc93c10782e6b83fed3214cba10c2e8a50c9cf941ab9"
+ },
+ "safe-10-years": {
+  "url": "https://scaledagile.com/blog/a-decade-in-adaptation-the-scaled-agile-framework-10-years-later/",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 6710,
+  "sha256": "c1b5d321652c0a0e53aee0fa992a1e6d39fca3d3f4ab08124eb9e64e7393f716"
+ },
+ "cockburn-heart-intro": {
+  "url": "https://alistaircockburn.com/Articles/Introducing-the-Heart-of-Agile",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 1105,
+  "sha256": "96725d4058a71d1a2d29fbff2d1159a8c15add3a05cb6ce990f3032386466936"
+ },
+ "cockburn-bio": {
+  "url": "https://alistaircockburn.com/Bio",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 9019,
+  "sha256": "a0e855e0a28148e81156d4923acc5e71e468259d363d0f049e60b4d6a6e67da2"
+ },
+ "eclipse-cunningham-2005": {
+  "url": "https://www.eclipse.org/org/press-release/20051019cunningham.html",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 1633,
+  "sha256": "c154b77789690a80a95b28dc14cc895d8f4f0a911b52de1e7fb90650830aa60c"
+ },
+ "scrum-alliance-we-are": {
+  "url": "https://www.scrumalliance.org/about/we-are-scrum-alliance",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 16660,
+  "sha256": "dd760b4ac804100d858f9f22cf1131dc0f83f7a35035ec434e7ca45c3d6a02e4"
+ },
+ "scrum-alliance-annual-2025": {
+  "url": "https://www.scrumalliance.org/about/annual-report-2025",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 62963,
+  "sha256": "b9cc5c4439afca95d54d1d7c94251fbf4473ef94ee245cae4d1f0831a1e8a68b"
+ },
+ "scrumorg-origins": {
+  "url": "https://www.scrum.org/about/origins",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 21423,
+  "sha256": "68f3cb828467877e22793b1588f22cc4fe13778339cf1aad819c2aa360d78e92"
+ },
+ "schwaber-bio": {
+  "url": "https://scrumguides.org/ken.html",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 898,
+  "sha256": "acbe3122b600a258c5acac4cec83778b72e6e9a6e5ef8ab7e228c745fbcfb7b9"
+ },
+ "cohn-bio": {
+  "url": "https://www.mountaingoatsoftware.com/about/mike-cohn",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 11087,
+  "sha256": "31d4732f74b0ed3ff061b710d708c6696f1f1e5f5c40b9088c51612c15b444c3"
+ },
+ "pmi-aa-mirror": {
+  "url": "https://markets.financialcontent.com/stocks/article/bizwire-2025-1-3-agile-alliance-joins-project-management-institute-pmi",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 7500,
+  "sha256": "13e2a7306704f61b7ee9f8c753a230a112331844ef9ba0d15afb459ab0d5381b"
+ },
+ "poppendieck-books": {
+  "url": "http://www.poppendieck.com/ld.htm",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 21841,
+  "sha256": "838ac9d718771537c58ea47cb4719be3e940a3a82dd1538d94e37a411c92b5cd"
+ },
+ "wikipedia-pmi-acp": {
+  "url": "https://en.wikipedia.org/wiki/Project_Management_Institute",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 18714,
+  "sha256": "1751a7248cfd6ae9341d05c3db2cce27d811658d56d6a5592fbc14678c767741"
+ },
+ "pragprog-ruby": {
+  "url": "https://pragprog.com/titles/ruby5/programming-ruby-3-3-5th-edition/",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 9101,
+  "sha256": "b11d57f3887e3f4d84882a0f50297c832e54788a51c31a7f39e45a824357ee85"
+ },
+ "kniberg-spotify-culture": {
+  "url": "https://blog.crisp.se/2012/11/14/henrikkniberg/scaling-agile-at-spotify",
+  "fetched": "2026-11-27T13:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 25417,
+  "sha256": "e56cca3bbddda4e1ea5cf4b22c3040be3b799c59477d662050ef65fb056ca6e4"
+ },
+ "catb-index": {
+  "url": "http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/",
+  "fetched": "2026-11-27T13:17Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 5946,
+  "sha256": "4e9803f27e86baff17b0f0468c20f0739c9248b9415857d977c3fbaa014575ee"
+ },
+ "whitehouse-usds-2014": {
+  "url": "https://obamawhitehouse.archives.gov/blog/2014/08/11/delivering-customer-focused-government-through-smarter-it",
+  "fetched": "2026-11-27T13:17Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 11497,
+  "sha256": "df81f911c8ea989bd25560bb8228a431c78c439adfa6331d2e07383a82b58781"
+ },
+ "poppendieck-backstory2": {
+  "url": "http://www.leanessays.com/2015/06/lean-software-development-history.html",
+  "fetched": "2026-11-27T13:18Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 41278,
+  "sha256": "92099b06d94a9ea7e9ee8d30eaef8d03a0b9fc765d39b112a53972200c79c250"
+ }
+}

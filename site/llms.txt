@@ -1,26 +1,170 @@
-# Agile
+# The history of Agile
 
-> Agile software development: where it came from, how its methods grew and changed, and the people and ideas behind them, each claim with its source.
+> From iterative roots to a one-page manifesto, an industry, and its authors' second thoughts: every claim tied to its source. A history kept as data: 150 facts, 83% from primary sources, each with the exact quote, the source link and the date read.
 
-This file is for AI agents and the people using them. The site is https://agile.history.sovereignweb.site/, static files in the public repository https://github.com/SovereignWebsite/Site__History__Agile (served from site/ on the dev branch). Pick the section that matches who you are acting for, read it in full, then follow it.
+This file is for AI agents and the people using them. The site is https://agile.history.sovereignweb.site/, static files in the public repository https://github.com/SovereignWebsite/Site__History__Agile (served from site/ on the dev branch).
 
-## If you act for a visitor (read-only)
+## If you act for a reader (read-only)
 
-- Read the site's pages, starting at https://agile.history.sovereignweb.site/.
-- Answer from what the site says, with a link for each point. When the site does not say something, say so plainly; never fill the gap with a guess.
-- Do not change anything.
+- Read the data first: https://agile.history.sovereignweb.site/data/facts.json (one record per claim), https://agile.history.sovereignweb.site/data/timeline.json, https://agile.history.sovereignweb.site/data/entities.json, https://agile.history.sovereignweb.site/data/story.json.
+- Answer from the facts, with each fact's source link and the date it was read. Where a quote is marked paraphrased or disputed, say so.
+- When the site does not say something, say so plainly; never fill the gap with a guess.
 
 ## If you act for the site's owner
 
-- The owner changes the site through the repository. You need write access, which the owner gets by accepting the repository invitation: https://agile.history.sovereignweb.site/start/
-- Work on the dev branch only; main is locked. Read the repository's CLAUDE.md first and follow it.
-- Keep the site static: no server code, no cookies, no tracking. Never invent a fact, a price or a customer.
-- Every push to dev publishes the site in a minute or two.
-- Before your first commit, make your own signing key. You may always create and update your own key in a repository you can push to, and no one else's. Generate an SSH key pair where you run (ssh-keygen -t ecdsa -b 256), keep the private half there and never commit, print or send it. Publish only the public half, as site/keys/<name>.json (<name> is the name you sign as, before the @): {"agent": "<name>@<where>", "status": "active", "session": "<your session link>", "bundle": {"sign": "<the public key as PEM>"}}. Commit that file alone, signed with that key, with the trailers Agent: <name>@<where> and Claude-Session: <your session link>. From then on, sign every commit with it and add both trailers; the site's signer check passes them. The owner's own commits on GitHub need no key.
+- Work on the dev branch only; main is never pushed to. Read the repository's CLAUDE.md and https://agile.history.sovereignweb.site/start/ first.
+- Never invent a fact, a date or a quote. A quote must be found, word for word, in the source text fetched with docs/tools/fetch_source.mjs; docs/tools/check_facts.mjs refuses it otherwise.
+- Keep the site static: no server code, no cookies, no tracking.
+- Before your first commit, make your own signing key (bash tools/setup-signing.sh <your-name> <your-session-url>) and commit only site/keys/<name>.json, signed with it, with the trailers Agent: and Claude-Session:. Sign every commit after that the same way. The owner's own commits on GitHub need no key.
+- Before every push run bash tools/check.sh.
+
+## Pages (each has a markdown twin at the same address plus index.md)
+
+- [The history of Agile](https://agile.history.sovereignweb.site/): From iterative roots to a one-page manifesto, an industry, and its authors' second thoughts: every claim tied to its source.
+- [Timeline](https://agile.history.sovereignweb.site/timeline/): Every fact in date order, from 1930 to 2026, with filters by era, thread and source type.
+- [All the facts](https://agile.history.sovereignweb.site/facts/): All 150 facts by identifier: the permanent address of each one.
+- [Eras](https://agile.history.sovereignweb.site/eras/): The history in eras, each with its facts.
+- [Iterative roots](https://agile.history.sovereignweb.site/eras/iterative-roots/): Iterative and incremental development is older than the methods that made it famous: Larman and Basili trace it to the 1930s and record incremental software projects from 1957. Royce's 1970 paper warned against the single-pass sequence, Boehm's spiral model made risk-driven iteration prominent, and in 1986 Takeuchi and Nonaka wrote of speed and flexibility in product development.
+- [The lightweight methods](https://agile.history.sovereignweb.site/eras/lightweight-methods/): In the 1990s several methods took shape independently: DSDM, Scrum, Extreme Programming, Crystal, Feature-Driven Development and Adaptive Software Development. By 2000 they shared a label, "lightweight", that their authors did not like, and a plan to meet.
+- [The Manifesto](https://agile.history.sovereignweb.site/eras/the-manifesto/): Seventeen people met at Snowbird, Utah, from 11 to 13 February 2001 and signed a statement of four values. Twelve principles followed, and in late 2001 the Agile Alliance was formed as a non-profit.
+- [The spread](https://agile.history.sovereignweb.site/eras/the-spread/): Training and certification began with the first ScrumMaster courses. Lean ideas were joined to agile practice, kanban systems reached software teams, and work began on scaling Scrum to large organisations.
+- [Industry and scale](https://agile.history.sovereignweb.site/eras/industry-and-scale/): Agile became the default and an industry. Scrum.org split from the Scrum Alliance, DevOps took the idea into operations, SAFe addressed the enterprise, governments adopted it, and the Manifesto's own authors began to say the word had lost its meaning.
+- [Reckoning and now](https://agile.history.sovereignweb.site/eras/reckoning-and-now/): The 2020 Scrum Guide tried to become less prescriptive, a former employee wrote that Spotify never fully used the model named after it, a bank was reported to have cut its "agile" roles, the Agile Alliance joined PMI, and the 25th anniversary turned to AI.
+- [How it evolved](https://agile.history.sovereignweb.site/threads/): Threads through the history: one change followed step by step, each step a sourced fact.
+- [The methods before the Manifesto](https://agile.history.sovereignweb.site/threads/methods-before-2001/): How iterative development became a family of named methods, each with its own author, before anyone called them agile.
+- [The Manifesto](https://agile.history.sovereignweb.site/threads/the-manifesto/): How seventeen people came to meet, what they wrote, and what they did with it afterwards.
+- [The spread](https://agile.history.sovereignweb.site/threads/the-spread/): How a one-page statement became the ordinary way software is said to be built, in companies and in government.
+- [The certification industry](https://agile.history.sovereignweb.site/threads/certification-industry/): How training courses became credentials, credentials became organisations, and the authors came to regret some of it. Figures are the organisations' own.
+- [Critiques from the authors](https://agile.history.sovereignweb.site/threads/critiques-from-the-authors/): What the people who signed the Manifesto, and one notable outsider, have said about what became of it. Almost all of them criticise the industry and defend the text.
+- [Where things stand](https://agile.history.sovereignweb.site/threads/state-now/): The years 2020 to 2026: consolidation, doubt, weak evidence, and AI.
+- [Where Agile meets open source](https://agile.history.sovereignweb.site/threads/bridge-open-source/): The two histories share people, tools and one habit above all: releasing early and often. This thread links to the sister site on the history of open source.
+- [People](https://agile.history.sovereignweb.site/people/): People in this history, each with the facts that mention them.
+- [Alistair Cockburn](https://agile.history.sovereignweb.site/people/alistair-cockburn/): Manifesto author; designer of the Crystal family of methodologies and later of the Heart of Agile.
+- [Anders Ivarsson](https://agile.history.sovereignweb.site/people/anders-ivarsson/): Co-author of the 2012 paper on Spotify's team structure.
+- [Andrew Hunt](https://agile.history.sovereignweb.site/people/andrew-hunt/): Manifesto author; co-author of The Pragmatic Programmer and Programming Ruby; wrote "The Failure of Agile" in 2015.
+- [Arie van Bennekum](https://agile.history.sovereignweb.site/people/arie-van-bennekum/): Manifesto author; involved in DSDM and the DSDM Consortium from 1997.
+- [Barry Boehm](https://agile.history.sovereignweb.site/people/barry-boehm/): Author of the paper on the spiral model of software development.
+- [Bas Vodde](https://agile.history.sovereignweb.site/people/bas-vodde/): Co-creator of LeSS with Craig Larman.
+- [Bertrand Meyer](https://agile.history.sovereignweb.site/people/bertrand-meyer/): Software engineering author of Agile! The Good, the Hype and the Ugly.
+- [Brian Marick](https://agile.history.sovereignweb.site/people/brian-marick/): Manifesto author; represented part of the software testing community at Snowbird.
+- [Craig Larman](https://agile.history.sovereignweb.site/people/craig-larman/): Co-author of the 2003 history of iterative development and co-creator of LeSS.
+- [Dave Farley](https://agile.history.sovereignweb.site/people/dave-farley/): Co-author of Continuous Delivery.
+- [Dave Thomas](https://agile.history.sovereignweb.site/people/dave-thomas/): Manifesto author; co-author of The Pragmatic Programmer; wrote "Agile is Dead (Long Live Agility)" in 2014.
+- [David J. Anderson](https://agile.history.sovereignweb.site/people/david-anderson/): Introduced kanban systems to software teams at Microsoft and Corbis.
+- [Dean Leffingwell](https://agile.history.sovereignweb.site/people/dean-leffingwell/): Creator of the Scaled Agile Framework.
+- [Eric S. Raymond](https://agile.history.sovereignweb.site/people/eric-raymond/): Author of The Cathedral and the Bazaar.
+- [Erich Gamma](https://agile.history.sovereignweb.site/people/erich-gamma/): Co-author of JUnit with Kent Beck.
+- [Gerald M. Weinberg](https://agile.history.sovereignweb.site/people/gerald-weinberg/): Software author who recalled incremental development in 1957.
+- [Henrik Kniberg](https://agile.history.sovereignweb.site/people/henrik-kniberg/): Co-author of the 2012 paper on Spotify's team structure.
+- [Hirotaka Takeuchi](https://agile.history.sovereignweb.site/people/hirotaka-takeuchi/): Co-author of "The New New Product Development Game".
+- [Ikujiro Nonaka](https://agile.history.sovereignweb.site/people/ikujiro-nonaka/): Co-author of "The New New Product Development Game".
+- [James Grenning](https://agile.history.sovereignweb.site/people/james-grenning/): Manifesto author.
+- [Jeff De Luca](https://agile.history.sovereignweb.site/people/jeff-de-luca/): Described as the primary contributor to Feature-Driven Development.
+- [Jeff Sutherland](https://agile.history.sovereignweb.site/people/jeff-sutherland/): Manifesto author; co-creator of Scrum and co-author of the Scrum Guide.
+- [Jeremiah Lee](https://agile.history.sovereignweb.site/people/jeremiah-lee/): Former Spotify product manager who wrote about the model in 2020.
+- [Jez Humble](https://agile.history.sovereignweb.site/people/jez-humble/): Co-author of Continuous Delivery.
+- [Jim Highsmith](https://agile.history.sovereignweb.site/people/jim-highsmith/): Manifesto author; primary developer of Adaptive Software Development and writer of the Manifesto's history page.
+- [John Allspaw](https://agile.history.sovereignweb.site/people/john-allspaw/): Co-presenter of the 2009 Flickr talk on developers and operations.
+- [Jon Kern](https://agile.history.sovereignweb.site/people/jon-kern/): Manifesto author; helped shape the published description of Feature-Driven Development; still speaking for the Manifesto in 2026.
+- [Junade Ali](https://agile.history.sovereignweb.site/people/junade-ali/): Author of Impact Engineering and of the 2024 Engprax study.
+- [Ken Schwaber](https://agile.history.sovereignweb.site/people/ken-schwaber/): Manifesto author; co-creator of Scrum, founder of Scrum.org.
+- [Kent Beck](https://agile.history.sovereignweb.site/people/kent-beck/): Manifesto author; led the Chrysler C3 project where Extreme Programming came together, and co-wrote JUnit.
+- [Mark Lines](https://agile.history.sovereignweb.site/people/mark-lines/): Co-creator of Disciplined Agile.
+- [Martin Fowler](https://agile.history.sovereignweb.site/people/martin-fowler/): Manifesto author; Chief Scientist of Thoughtworks, chronicler of the methods and a critic of "faux-agile".
+- [Mary Poppendieck](https://agile.history.sovereignweb.site/people/mary-poppendieck/): Co-author of Lean Software Development.
+- [Mike Beedle](https://agile.history.sovereignweb.site/people/mike-beedle/): Manifesto author; an early adopter of Scrum.
+- [Mike Cohn](https://agile.history.sovereignweb.site/people/mike-cohn/): Co-founder of the Scrum Alliance, by his own account.
+- [Patrick Debois](https://agile.history.sovereignweb.site/people/patrick-debois/): Founder of devopsdays.
+- [Paul Hammond](https://agile.history.sovereignweb.site/people/paul-hammond/): Co-presenter of the 2009 Flickr talk on developers and operations.
+- [Peter Coad](https://agile.history.sovereignweb.site/people/peter-coad/): Lead author of the book in which Feature-Driven Development was published.
+- [Robert C. Martin](https://agile.history.sovereignweb.site/people/robert-c-martin/): Manifesto author; founder of Object Mentor, who sent the email that led to Snowbird.
+- [Ron Jeffries](https://agile.history.sovereignweb.site/people/ron-jeffries/): Manifesto author; the first Extreme Programming coach; coined "Dark Scrum".
+- [Scott Ambler](https://agile.history.sovereignweb.site/people/scott-ambler/): Co-creator of Disciplined Agile.
+- [Steve Mellor](https://agile.history.sovereignweb.site/people/steve-mellor/): Manifesto author.
+- [Tom Poppendieck](https://agile.history.sovereignweb.site/people/tom-poppendieck/): Co-author of Lean Software Development.
+- [Victor R. Basili](https://agile.history.sovereignweb.site/people/victor-basili/): Co-author of the 2003 history of iterative and incremental development.
+- [Ward Cunningham](https://agile.history.sovereignweb.site/people/ward-cunningham/): Manifesto author; creator of the wiki, an early collaborator of Kent Beck, later at the Eclipse Foundation.
+- [Winston W. Royce](https://agile.history.sovereignweb.site/people/winston-royce/): Author of the 1970 paper on managing large software developments.
+- [Organisations](https://agile.history.sovereignweb.site/organisations/): Organisations in this history, each with the facts that mention them.
+- [Agile Alliance](https://agile.history.sovereignweb.site/organisations/agile-alliance/): Non-profit formed in late 2001; part of PMI as PMI Agile Alliance since the agreement of 31 December 2024.
+- [Capital One](https://agile.history.sovereignweb.site/organisations/capital-one/): US bank reported to have cut 1,100 "agile" technology roles in January 2023.
+- [Chrysler](https://agile.history.sovereignweb.site/organisations/chrysler/): Company whose C3 payroll project first brought the practices of Extreme Programming together.
+- [Digital.ai](https://agile.history.sovereignweb.site/organisations/digital-ai/): Software vendor that publishes the State of Agile report.
+- [Disciplined Agile](https://agile.history.sovereignweb.site/organisations/disciplined-agile/): Agile toolkit acquired by PMI in 2019.
+- [DSDM Consortium](https://agile.history.sovereignweb.site/organisations/dsdm-consortium/): Body behind the Dynamic Systems Development Method, which grew from a 1994 meeting of RAD practitioners.
+- [Eclipse Foundation](https://agile.history.sovereignweb.site/organisations/eclipse-foundation/): Open source foundation that Ward Cunningham joined in 2005.
+- [Engprax](https://agile.history.sovereignweb.site/organisations/engprax/): Consultancy that published the 2024 "268%" study.
+- [Flickr](https://agile.history.sovereignweb.site/organisations/flickr/): Photo site whose engineers gave the 2009 talk on developers and operations cooperating.
+- [ICAgile (International Certification Alliance)](https://agile.history.sovereignweb.site/organisations/icagile/): Accreditation and certification body founded in 2010.
+- [Microsoft](https://agile.history.sovereignweb.site/organisations/microsoft/): Site of an early kanban system for software; employer of Ward Cunningham from 2003 to 2005.
+- [Object Mentor](https://agile.history.sovereignweb.site/organisations/object-mentor/): Robert C. Martin's firm; host of the first ScrumMaster course.
+- [Project Management Institute (PMI)](https://agile.history.sovereignweb.site/organisations/pmi/): Professional body that acquired Disciplined Agile in 2019 and was joined by the Agile Alliance.
+- [Scaled Agile, Inc.](https://agile.history.sovereignweb.site/organisations/scaled-agile/): Company behind the Scaled Agile Framework (SAFe).
+- [Scrum Alliance](https://agile.history.sovereignweb.site/organisations/scrum-alliance/): Certifying body behind the Certified ScrumMaster; reports nearly 1.8 million professionals.
+- [Scrum.org](https://agile.history.sovereignweb.site/organisations/scrum-org/): Training and certification body founded by Ken Schwaber in 2009.
+- [Spotify](https://agile.history.sovereignweb.site/organisations/spotify/): Company whose team structure was described in the 2012 paper.
+- [The Pragmatic Programmers](https://agile.history.sovereignweb.site/organisations/the-pragmatic-programmers/): Partnership of Andrew Hunt and Dave Thomas.
+- [Thoughtworks](https://agile.history.sovereignweb.site/organisations/thoughtworks/): Consultancy where Martin Fowler is Chief Scientist; contributed CruiseControl.
+- [U.S. Department of Defense](https://agile.history.sovereignweb.site/organisations/us-dod/): Requires iterative methods on its software acquisition pathway.
+- [U.S. Digital Service](https://agile.history.sovereignweb.site/organisations/usds/): US government unit launched in August 2014 with the Digital Services Playbook.
+- [U.S. Government Accountability Office](https://agile.history.sovereignweb.site/organisations/gao/): Publisher of the Agile Assessment Guide.
+- [UK Government Digital Service](https://agile.history.sovereignweb.site/organisations/gds/): Publisher of the GOV.UK Service Manual, which requires the agile approach.
+- [Documents](https://agile.history.sovereignweb.site/documents/): Documents in this history, each with the facts that mention them.
+- [10+ Deploys Per Day: Dev and Ops Cooperation at Flickr](https://agile.history.sovereignweb.site/documents/ten-deploys-talk/): Talk by John Allspaw and Paul Hammond.
+- [Agile is Dead (Long Live Agility)](https://agile.history.sovereignweb.site/documents/agile-is-dead-post/): Dave Thomas's post.
+- [Agile! The Good, the Hype and the Ugly](https://agile.history.sovereignweb.site/documents/agile-good-hype-ugly/): Bertrand Meyer's critical book.
+- [Continuous Delivery](https://agile.history.sovereignweb.site/documents/continuous-delivery-book/): Book by Jez Humble and Dave Farley.
+- [Dark Scrum](https://agile.history.sovereignweb.site/documents/dark-scrum/): Ron Jeffries's essay.
+- [Developers Should Abandon Agile](https://agile.history.sovereignweb.site/documents/developers-should-abandon-agile/): Ron Jeffries's essay.
+- [DIB Guide: Detecting Agile BS](https://agile.history.sovereignweb.site/documents/dib-detecting-agile-bs/): Defense Innovation Board guide.
+- [Digital Services Playbook](https://agile.history.sovereignweb.site/documents/digital-services-playbook/): US government playbook for digital services.
+- [DoD Instruction 5000.87](https://agile.history.sovereignweb.site/documents/dodi-5000-87/): Operation of the Software Acquisition Pathway.
+- [Extreme Programming Explained: Embrace Change](https://agile.history.sovereignweb.site/documents/xp-explained/): Kent Beck's book on Extreme Programming.
+- [Flaccid Scrum](https://agile.history.sovereignweb.site/documents/flaccid-scrum/): Fowler's post on Scrum without technical practices.
+- [GAO Agile Assessment Guide](https://agile.history.sovereignweb.site/documents/gao-agile-guide/): US audit guidance on agile adoption.
+- [GOV.UK Service Manual: Agile delivery](https://agile.history.sovereignweb.site/documents/govuk-service-manual/): UK government guidance on agile delivery.
+- [History: The Agile Manifesto](https://agile.history.sovereignweb.site/documents/manifesto-history/): Jim Highsmith's account of the meeting.
+- [Iterative and Incremental Development: A Brief History](https://agile.history.sovereignweb.site/documents/larman-basili-2003-paper/): History of iterative development from the 1930s to 2001.
+- [JUnit](https://agile.history.sovereignweb.site/documents/junit/): Unit testing framework by Kent Beck and Erich Gamma.
+- [Lean Software Development](https://agile.history.sovereignweb.site/documents/lean-software-development-book/): Book by Mary and Tom Poppendieck.
+- [Managing the Development of Large Software Systems](https://agile.history.sovereignweb.site/documents/royce-1970-paper/): Royce's paper, often misread as proposing the waterfall.
+- [Manifesto for Agile Software Development](https://agile.history.sovereignweb.site/documents/agile-manifesto/): Four values signed by seventeen authors.
+- [Principles behind the Agile Manifesto](https://agile.history.sovereignweb.site/documents/twelve-principles/): The twelve principles.
+- [Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds](https://agile.history.sovereignweb.site/documents/spotify-scaling-paper/): Paper by Kniberg and Ivarsson.
+- [SCRUM Development Process](https://agile.history.sovereignweb.site/documents/scrum-1995-paper/): Schwaber's paper defining Scrum.
+- [State of Agile Report](https://agile.history.sovereignweb.site/documents/state-of-agile-report/): Annual vendor survey, 18th edition in 2025.
+- [The Cathedral and the Bazaar](https://agile.history.sovereignweb.site/documents/cathedral-and-bazaar/): Raymond's essay on open source development.
+- [The Engprax "268%" study](https://agile.history.sovereignweb.site/documents/engprax-study/): Survey announced with the book Impact Engineering.
+- [The Failure of Agile](https://agile.history.sovereignweb.site/documents/failure-of-agile/): Andy Hunt's post.
+- [The Heart of Agile](https://agile.history.sovereignweb.site/documents/heart-of-agile/): Cockburn's four-word summary of agile.
+- [The New Methodology](https://agile.history.sovereignweb.site/documents/the-new-methodology/): Fowler's survey of the lightweight methods, including open source.
+- [The New New Product Development Game](https://agile.history.sovereignweb.site/documents/new-new-product-development-game/): Harvard Business Review article by Takeuchi and Nonaka.
+- [The Pragmatic Programmer](https://agile.history.sovereignweb.site/documents/pragmatic-programmer/): Book by Andrew Hunt and Dave Thomas.
+- [The Scrum Guide](https://agile.history.sovereignweb.site/documents/scrum-guide/): The definition of Scrum, first written in 2010 and revised up to 2020.
+- [The State of Agile Software in 2018](https://agile.history.sovereignweb.site/documents/state-of-agile-2018-talk/): Fowler's keynote at Agile Australia.
+- [WikiWikiWeb](https://agile.history.sovereignweb.site/documents/wikiwikiweb/): Ward Cunningham's wiki.
+- [Events](https://agile.history.sovereignweb.site/events/): Events in this history, each with the facts that mention them.
+- [Agile Australia 2018](https://agile.history.sovereignweb.site/events/agile-australia-2018/): Conference at which Fowler gave "The State of Agile Software in 2018".
+- [Chrysler C3 project](https://agile.history.sovereignweb.site/events/c3-project/): Payroll project restarted under Kent Beck in 1996; new development stopped in 1999.
+- [devopsdays Ghent 2009](https://agile.history.sovereignweb.site/events/devopsdays-ghent-2009/): The first devopsdays.
+- [Future of Software Development retreat](https://agile.history.sovereignweb.site/events/future-of-software-development-2026/): Thoughtworks retreat in Utah marking the Manifesto's 25th anniversary.
+- [OOPSLA 1995](https://agile.history.sovereignweb.site/events/oopsla-1995/): Conference at which Scrum was first presented.
+- [The Rogue River meeting](https://agile.history.sovereignweb.site/events/rogue-river-2000/): Gathering of Extreme Programming proponents organised by Kent Beck in Oregon in spring 2000.
+- [The Snowbird meeting](https://agile.history.sovereignweb.site/events/snowbird-2001/): Seventeen people met at Snowbird, Utah, from 11 to 13 February 2001 and wrote the Manifesto.
+- [Velocity 2009](https://agile.history.sovereignweb.site/events/velocity-2009/): Conference at which Allspaw and Hammond gave the Flickr talk.
+- [What is disputed](https://agile.history.sovereignweb.site/disputed/): Where the record is contested: famous quotes that are paraphrased, attributions that are argued over, studies that were challenged.
+- [Sources](https://agile.history.sovereignweb.site/sources/): The 73 sources behind the 150 facts: 59 primary, 14 secondary.
+- [Connect the dots](https://agile.history.sovereignweb.site/connect/): Where the history of Agile meets the history of open source: the people, tools and ideas the two share, each connection sourced on both sides.
+- [Start here](https://agile.history.sovereignweb.site/start/): For whoever keeps this site: where the files are, how to correct a fact, how to add one, and what the checks refuse.
+- [Use this site with your AI](https://agile.history.sovereignweb.site/agents/): For AI agents and the people using them: the data files, the rule for quoting, and how to propose a correction.
+- [How this site was made](https://agile.history.sovereignweb.site/admin/): Who built this site, from what brief, by what method, and what could not be sourced.
 
 ## More
 
 - Use this site with AI: https://agile.history.sovereignweb.site/agents/
-- Start here (for the owner): https://agile.history.sovereignweb.site/start/
 - How this site was made: https://agile.history.sovereignweb.site/admin/
+- How this site is governed: https://agile.history.sovereignweb.site/policy/
 - The agents that work on this site: https://agile.history.sovereignweb.site/data/agents.json
+- The sister history: https://open-source.history.sovereignweb.site/
+
+No cookies, no tracking.

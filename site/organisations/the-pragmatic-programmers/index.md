@@ -1,0 +1,27 @@
+# The Pragmatic Programmers
+
+Partnership of Andrew Hunt and Dave Thomas [1].
+
+## Connect the dots
+
+- [The Pragmatic Programmer](https://agile.history.sovereignweb.site/documents/pragmatic-programmer/) (1 shared fact)
+- [Andrew Hunt](https://agile.history.sovereignweb.site/people/andrew-hunt/) (1 shared fact)
+
+## The facts
+
+### 2001: Andrew Hunt was a partner in The Pragmatic Programmers and co-author of The Pragmatic Programmer and of Programming Ruby.
+
+> Andrew Hunt is a partner in The Pragmatic Programmers, and co-author of the best-selling book The Pragmatic Programmer: From Journeyman to Master, the new Programming Ruby, and various articles.
+
+- Source (primary, document): [Authors: The Agile Manifesto](https://agilemanifesto.org/authors.html), agilemanifesto.org. Read 27 November 2026.
+- Note: The biographies on agilemanifesto.org carry no date; they describe the authors at about the time of the Manifesto, and some were updated later.
+- Connects: Andrew Hunt, The Pragmatic Programmers, The Pragmatic Programmer
+- Fact id: `bio-hunt`
+
+
+## Sources on this page
+
+1. "Andrew Hunt is a partner in The Pragmatic Programmers, and co-author of the best-selling book The Pragmatic Programmer: From Journeyman to Master, the new Programming Ruby, and various articles." (primary) [Authors: The Agile Manifesto](https://agilemanifesto.org/authors.html), agilemanifesto.org. Read 27 November 2026.
+
+---
+The history of Agile · https://agile.history.sovereignweb.site/organisations/the-pragmatic-programmers/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
