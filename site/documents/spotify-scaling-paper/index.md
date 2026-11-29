@@ -52,4 +52,4 @@ The document itself: [https://blog.crisp.se/wp-content/uploads/2012/11/SpotifySc
 1. "Disclaimer: We didn’t invent this model. Spotify is (like any good agile company) evolving fast. This article is only a snapshot of our current way of working - a journey in progress, not a journey completed." (primary) [Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf), Crisp (blog.crisp.se). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/spotify-scaling-paper/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/spotify-scaling-paper/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

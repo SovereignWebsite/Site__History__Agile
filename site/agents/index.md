@@ -33,4 +33,4 @@ Give your agent write access to the repository (see [Start here](https://agile.h
 Only for the site's owner, through the repository, on the `dev` branch, following its `CLAUDE.md` and [the start page](https://agile.history.sovereignweb.site/start/). The checks refuse a quote that is not found in the source text.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/agents/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/agents/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

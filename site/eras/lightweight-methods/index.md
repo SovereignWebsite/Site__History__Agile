@@ -2,9 +2,72 @@
 
 1990 to 2000.
 
-In the 1990s several methods took shape independently: DSDM [1], Scrum [2], Extreme Programming [3], Crystal [4], Feature-Driven Development [5] and Adaptive Software Development [6]. By 2000 they shared a label, "lightweight", that their authors did not like [7], and a plan to meet [8].
+In the 1990s several methods took shape independently: DSDM [1], Scrum [2], Extreme Programming [3], Crystal [4], Feature-Driven Development [5] and Adaptive Software Development [6]. By 2000 they shared a label, "lightweight", that their authors did not like [7], and a plan to meet [8]. By Sutherland's account the first Scrum team worked at Easel Corporation in 1993 [9].
 
 ## The facts of this era
+
+### 1993: Sutherland wrote that the first Scrum meeting was prompted by James Coplien's paper on Borland's Quattro Pro team and its intensive daily meetings.
+
+> We were prodded into setting up the first Scrum meeting after reading Coplien’s paper on Borland’s development of Quattro Pro for Windows [2]. [...] The team attained this level of productivity by intensive interaction in daily meetings
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from "Agile Development: Lessons Learned from the First Scrum" (2004). The book's dedication says the same: "The first Scrum team implemented the Scrum daily meeting after reading this paper."
+- Connects: Jeff Sutherland, James O. Coplien, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-daily-meeting-from-borland`
+
+### 1993: Sutherland wrote that his Easel team defined the Scrum roles, hired the first Product Owner and Scrum Master, and developed the first Product Backlog and Sprint Backlog.
+
+> Jeff Sutherland was the Chief Engineer for the Object Studio team that defined Scrum roles, hired the first Product Owner and Scrum Master, developed the first Product Backlog and Sprint Backlog
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); the passage is in its 2021 introduction.
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-first-roles`
+
+### 1993: In a 2006 interview Sutherland said the first team's daily meetings were kept short, typically under 30 minutes, and restricted to the three questions.
+
+> THE MEETINGS WERE KEPT SHORT, TYPICALLY UNDER 30 MINUTES AND DISCUSSION WAS RESTRICTED TO THE THREE SCRUM QUESTIONS
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); the interview (eWork-Out Business Processes, May 2006) is reprinted there in capitals. The Scrum Guide later fixed the Daily Scrum at 15 minutes (scrum-guide-2020-daily-scrum).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-meetings-under-30-minutes`
+
+### 1993: By Sutherland's account the first Scrum committed to a date six months out and split the work into six 30-day Sprints, which became the first Product Backlog.
+
+> We committed to a fixed date six months out and planned for six monthly Sprints. [...] broke it into six pieces that were achievable in 30-day Sprints. This was the Product Backlog.
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from "Agile Development: Lessons Learned from the First Scrum" (2004).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-monthly-sprints`
+
+### 1993: Sutherland wrote that the three Scrum questions were used in the very first Sprint.
+
+> The three Scrum questions were used in the first Sprint. What did you do yesterday, what will you do today, and what is getting in your way?
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from "Agile Development: Lessons Learned from the First Scrum" (2004).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-three-questions`
+
+### 1993: Sutherland wrote that Scrum for software teams was developed at Easel Corporation in 1993, where his team built an object-oriented design tool.
+
+> Scrum for software development teams was developed at Easel Corporation in 1993, where we built the first object-oriented design and analysis (OOAD) tool
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); the passage opens "Agile Development: Lessons Learned from the First Scrum", dated 2004 in the compilation. The 2020 Scrum Guide honours other companies as the first places Scrum was tried and proven (scrum-guide-2020-first-places).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-first-team-easel-1993`
+
+### 1993: Sutherland wrote that in 1993 the first Scrum team read Takeuchi and Nonaka's "The New New Product Development Game".
+
+> In 1993, the first Scrum team read “The New New Product Development Game” in the Harvard Business Review.
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from Sutherland's foreword "Ikujiro Nonaka and The Scrum Way", dated Paris, 2011.
+- Connects: Jeff Sutherland, Hirotaka Takeuchi, Ikujiro Nonaka, Easel Corporation, The Scrum Papers, The New New Product Development Game
+- Fact id: `scrum-team-read-takeuchi-nonaka-1993`
 
 ### January 1994: In January 1994 sixteen rapid application development practitioners met in the UK, drawing on James Martin's RAD teaching, and their process definition became the Dynamic Systems Development Method (DSDM).
 
@@ -15,9 +78,18 @@ In the 1990s several methods took shape independently: DSDM [1], Scrum [2], Extr
 - Connects: Craig Larman, Victor R. Basili, DSDM Consortium, Iterative and Incremental Development: A Brief History
 - Fact id: `dsdm-rad-1994`
 
-### 1995: Schwaber's paper names the method after the scrum in rugby and credits Takeuchi and Nonaka's 1986 article for the term.
+### 1995: Schwaber's 1995 paper defines a Sprint as development activities over a pre-defined period, usually one to four weeks, each followed by a review.
 
-> We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby
+> A Sprint is a set of development activities conducted over a pre-defined period, usually one to four weeks. [...] Each Sprint is followed by a review
+
+- Source (primary, document): [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org), published 1995. Read 29 November 2026.
+- Note: The saved text of the paper describes Sprints, reviews and a backlog; it does not describe a daily meeting.
+- Connects: Ken Schwaber, SCRUM Development Process, OOPSLA 1995
+- Fact id: `schwaber-1995-sprint`
+
+### 1995: Schwaber's paper names the method after the scrum in rugby, a tight formation of forwards, and credits Takeuchi and Nonaka's 1986 article for the term.
+
+> We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby -- a tight formation of forwards who bind [...] together in specific positions when a scrumdown is called.
 
 - Source (primary, document): [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org), published 1995. Read 27 November 2026.
 - Note: The saved copy, hosted on jeffsutherland.org, lists a 1996 web page among its references, so it is a slightly later revision of the paper presented at OOPSLA 1995.
@@ -217,6 +289,7 @@ Before: [Iterative roots](https://agile.history.sovereignweb.site/eras/iterative
 6. "Jim Highsmith has spent many years working with predictive methodologies. He developed them, installed them, taught them, and has concluded that they are profoundly flawed: particularly for modern businesses. His recent book focuses on the adaptive nature of new methodologies" (secondary) [The New Methodology (Original)](https://martinfowler.com/articles/newMethodologyOriginal.html), martinfowler.com. Read 27 November 2026.
 7. "During 2000 a number of articles were written that referenced the category of "Light" or "Lightweight" processes. [...] In conversations, no one really liked the moniker "Light", but it seemed to stick for the time being." (primary) [History: The Agile Manifesto](https://agilemanifesto.org/history.html), agilemanifesto.org. Read 27 November 2026.
 8. "In September 2000, Bob Martin from Object Mentor in Chicago, started the next meeting ball rolling with an email; "I'd like to convene a small (two day) conference in the January to February 2001 timeframe here in Chicago. The purpose of this conference is to get all the lightweight method leaders in one room." (primary) [History: The Agile Manifesto](https://agilemanifesto.org/history.html), agilemanifesto.org. Read 27 November 2026.
+9. "Scrum for software development teams was developed at Easel Corporation in 1993, where we built the first object-oriented design and analysis (OOAD) tool" (primary) [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com. Read 29 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/eras/lightweight-methods/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/eras/lightweight-methods/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

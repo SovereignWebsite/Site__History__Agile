@@ -48,4 +48,4 @@ Manifesto author; represented part of the software testing community at Snowbird
 1. "He came to Snowbird as a representative of a part of the software testing community" (primary) [Authors: The Agile Manifesto](https://agilemanifesto.org/authors.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/brian-marick/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/brian-marick/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

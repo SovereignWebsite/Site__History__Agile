@@ -25,4 +25,4 @@ Co-founder of the Scrum Alliance, by his own account [1].
 1. "I was a founding member of the Agile Alliance and a co-founder of the Scrum Alliance. I served on the boards of both organizations and co-taught the first Certified ScrumMaster course with Ken Schwaber in 2003." (primary) [About Mike Cohn](https://www.mountaingoatsoftware.com/about/mike-cohn), Mountain Goat Software. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/mike-cohn/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/mike-cohn/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

@@ -30,4 +30,4 @@ The first devopsdays [1].
 1. "The first devopsdays was held in Ghent, Belgium in 2009." (primary) [About devopsdays](https://devopsdays.org/about/), devopsdays.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/events/devopsdays-ghent-2009/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/events/devopsdays-ghent-2009/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

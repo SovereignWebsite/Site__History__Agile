@@ -159,6 +159,14 @@ Manifesto author; Chief Scientist of Thoughtworks [1], chronicler of the methods
 - Connects: Martin Fowler, Jim Highsmith, Robert C. Martin, The New Methodology, The Snowbird meeting
 - Fact id: `snowbird-organisers-fowler`
 
+### 30 April 2004: In 2004 Fowler wrote that capable developers saw little correlation between certification and competence, and that agile teams adapting their own process made certification harder to design.
+
+> The general view is that certification has little correlation with competence. [...] In an agile world, however, every process follows self-adaptation - that is the team is expected to alter the process to suit their local conditions. This makes any certification much harder to design.
+
+- Source (primary, own-post): [Agile Certification](https://martinfowler.com/bliki/AgileCertification.html), martinfowler.com, published 30 April 2004. Read 29 November 2026.
+- Connects: Martin Fowler
+- Fact id: `fowler-agile-certification-2004`
+
 ### 29 January 2009: In January 2009 Fowler described "Flaccid Scrum": teams that adopt Scrum, which leaves out technical practices, and then slow down under a messy code base.
 
 > Scrum is process that's centered on project management techniques and deliberately omits any technical practices, in contrast to (for example) Extreme Programming.
@@ -174,6 +182,14 @@ Manifesto author; Chief Scientist of Thoughtworks [1], chronicler of the methods
 - Source (primary, own-post): [Flaccid Scrum](https://martinfowler.com/bliki/FlaccidScrum.html), martinfowler.com, published 29 January 2009. Read 27 November 2026.
 - Connects: Martin Fowler, Flaccid Scrum
 - Fact id: `flaccid-scrum-xp-joke`
+
+### 28 March 2011: In 2011 Fowler called lousy certifications "a canker to our profession", while sympathising with trainers who offer them to bring people to a valuable course.
+
+> Lousy certifications are a canker to our profession and we should work as much as we can to remove them. Many people I know and respect offer certifications as part of their training courses. This is bad in that it reinforces the canker, but on the whole I sympathize.
+
+- Source (primary, own-post): [Certification Competence Correlation](https://martinfowler.com/bliki/CertificationCompetenceCorrelation.html), martinfowler.com, published 28 March 2011. Read 29 November 2026.
+- Connects: Martin Fowler
+- Fact id: `fowler-certification-canker-2011`
 
 ### 30 May 2013: Fowler called the book by Jez Humble and Dave Farley the foundation book on continuous delivery, which builds on continuous integration.
 
@@ -243,4 +259,4 @@ Manifesto author; Chief Scientist of Thoughtworks [1], chronicler of the methods
 3. "what is done is faux-agile, disregarding agile's values and principles." (primary) [The State of Agile Software in 2018](https://martinfowler.com/articles/agile-aus-2018.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/martin-fowler/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/martin-fowler/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

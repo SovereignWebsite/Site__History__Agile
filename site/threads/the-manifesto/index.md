@@ -179,7 +179,7 @@ Step 17. A non-profit, the Agile Alliance, was formed to carry the work on.
 - Fact id: `agile-alliance-late-2001`
 
 
-Other threads: [The methods before the Manifesto](https://agile.history.sovereignweb.site/threads/methods-before-2001/), [The spread](https://agile.history.sovereignweb.site/threads/the-spread/), [The certification industry](https://agile.history.sovereignweb.site/threads/certification-industry/), [Critiques from the authors](https://agile.history.sovereignweb.site/threads/critiques-from-the-authors/), [Where things stand](https://agile.history.sovereignweb.site/threads/state-now/), [Where Agile meets open source](https://agile.history.sovereignweb.site/threads/bridge-open-source/).
+Other threads: [The methods before the Manifesto](https://agile.history.sovereignweb.site/threads/methods-before-2001/), [The spread](https://agile.history.sovereignweb.site/threads/the-spread/), [The certification industry](https://agile.history.sovereignweb.site/threads/certification-industry/), [Critiques from the authors](https://agile.history.sovereignweb.site/threads/critiques-from-the-authors/), [Where things stand](https://agile.history.sovereignweb.site/threads/state-now/), [Where Agile meets open source](https://agile.history.sovereignweb.site/threads/bridge-open-source/), [Scrum](https://agile.history.sovereignweb.site/threads/scrum/), [Kanban](https://agile.history.sovereignweb.site/threads/kanban/), [The debate around the practices](https://agile.history.sovereignweb.site/threads/the-practices-debate/).
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/threads/the-manifesto/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/threads/the-manifesto/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

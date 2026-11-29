@@ -58,4 +58,4 @@ The document itself: [https://agilemanifesto.org/principles.html](https://agilem
 1. "Our highest priority is to satisfy the customer through early and continuous delivery of valuable software." (primary) [Principles behind the Agile Manifesto](https://agilemanifesto.org/principles.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/twelve-principles/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/twelve-principles/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

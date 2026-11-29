@@ -48,4 +48,4 @@ Manifesto author; an early adopter of Scrum [1].
 1. "Mike was privileged to be an early adopter of the Scrum method, and has introduced Scrum to 7 organizations since the mid-90's." (primary) [Authors: The Agile Manifesto](https://agilemanifesto.org/authors.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/mike-beedle/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/mike-beedle/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

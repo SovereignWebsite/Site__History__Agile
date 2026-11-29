@@ -69,4 +69,4 @@ Manifesto author; co-author of The Pragmatic Programmer and Programming Ruby [1]
 2. "The word “agile” has become sloganized; meaningless at best, jingoist at worst." (primary) [The Failure of Agile](https://toolshed.com/2015/05/the-failure-of-agile.html), toolshed.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/andrew-hunt/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/andrew-hunt/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

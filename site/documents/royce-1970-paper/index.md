@@ -53,4 +53,4 @@ The document itself: [https://www.praxisframework.org/files/royce1970.pdf](https
 1. "Many—incorrectly—view Royce’s paper as the paragon of single-pass waterfall. In reality, he recommended an approach somewhat different" (secondary) [Iterative and Incremental Development: A Brief History](https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf), IEEE Computer (copy hosted by craiglarman.com). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/royce-1970-paper/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/royce-1970-paper/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

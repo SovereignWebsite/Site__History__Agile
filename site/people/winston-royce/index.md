@@ -51,4 +51,4 @@ Author of the 1970 paper on managing large software developments [1].
 1. "I believe in this concept, but the implementation described above is risky and invites failure." (primary) [Managing the Development of Large Software Systems](https://www.praxisframework.org/files/royce1970.pdf), IEEE WESCON (copy hosted by praxisframework.org). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/winston-royce/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/winston-royce/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

@@ -116,4 +116,4 @@ Seventeen people met at Snowbird, Utah, from 11 to 13 February 2001 and wrote th
 1. "On February 11-13, 2001, at The Lodge at Snowbird ski resort in the Wasatch mountains of Utah, seventeen people met to talk, ski, relax, and try to find common ground" (primary) [History: The Agile Manifesto](https://agilemanifesto.org/history.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/events/snowbird-2001/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/events/snowbird-2001/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

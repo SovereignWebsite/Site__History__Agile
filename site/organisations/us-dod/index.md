@@ -32,4 +32,4 @@ Requires iterative methods on its software acquisition pathway [1].
 1. "Programs will require government and contractor software teams to use modern iterative software development methodologies (e.g., agile or lean)" (primary) [DoD Instruction 5000.87: Operation of the Software Acquisition Pathway](https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500087p.PDF), U.S. Department of Defense. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/us-dod/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/us-dod/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

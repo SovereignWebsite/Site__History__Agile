@@ -81,4 +81,4 @@ Co-author of the 2003 history of iterative and incremental development [1].
 1. "Although many view iterative and incremental development as a modern practice, its application dates as far back as the mid-1950s." (secondary) [Iterative and Incremental Development: A Brief History](https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf), IEEE Computer (copy hosted by craiglarman.com). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/victor-basili/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/victor-basili/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

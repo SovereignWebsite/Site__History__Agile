@@ -86,4 +86,4 @@ Manifesto author; designer of the Crystal family of methodologies [1] and later 
 2. "(2015) The Heart of Agile: Collaborate-Deliver-Reflect-Improve, the short-form expression of what agile is really about." (primary) [Dr. Alistair Cockburn (biography)](https://alistaircockburn.com/Bio), alistaircockburn.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/alistair-cockburn/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/alistair-cockburn/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

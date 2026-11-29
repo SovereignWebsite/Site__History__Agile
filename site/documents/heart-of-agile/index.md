@@ -25,4 +25,4 @@ The document itself: [https://heartofagile.com/](https://heartofagile.com/)
 1. "(2015) The Heart of Agile: Collaborate-Deliver-Reflect-Improve, the short-form expression of what agile is really about." (primary) [Dr. Alistair Cockburn (biography)](https://alistaircockburn.com/Bio), alistaircockburn.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/heart-of-agile/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/heart-of-agile/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

@@ -36,4 +36,4 @@ The document itself: [https://pragprog.com/titles/tpp20/the-pragmatic-programmer
 1. "Andrew Hunt is a partner in The Pragmatic Programmers, and co-author of the best-selling book The Pragmatic Programmer: From Journeyman to Master, the new Programming Ruby, and various articles." (primary) [Authors: The Agile Manifesto](https://agilemanifesto.org/authors.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/pragmatic-programmer/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/pragmatic-programmer/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

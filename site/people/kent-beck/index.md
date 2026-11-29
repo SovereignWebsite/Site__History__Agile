@@ -105,4 +105,4 @@ Manifesto author; led the Chrysler C3 project where Extreme Programming came tog
 2. "JUnit was born on a flight from Zurich to the 1997 OOPSLA in Atlanta. Kent was flying with Erich Gamma [...] JUnit took off like a rocket - and was essential to supporting the growing movement of Extreme Programming and Test Driven Development." (secondary) [Xunit](https://martinfowler.com/bliki/Xunit.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/kent-beck/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/kent-beck/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

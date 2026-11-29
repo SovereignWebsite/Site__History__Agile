@@ -88,11 +88,11 @@ Step 8. Scrum was presented in public for the first time.
 - Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, OOPSLA 1995
 - Fact id: `scrum-oopsla-1995`
 
-### 1995: Schwaber's paper names the method after the scrum in rugby and credits Takeuchi and Nonaka's 1986 article for the term.
+### 1995: Schwaber's paper names the method after the scrum in rugby, a tight formation of forwards, and credits Takeuchi and Nonaka's 1986 article for the term.
 
 Step 9. Its name came from rugby by way of Takeuchi and Nonaka.
 
-> We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby
+> We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby -- a tight formation of forwards who bind [...] together in specific positions when a scrumdown is called.
 
 - Source (primary, document): [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org), published 1995. Read 27 November 2026.
 - Note: The saved copy, hosted on jeffsutherland.org, lists a 1996 web page among its references, so it is a slightly later revision of the paper presented at OOPSLA 1995.
@@ -185,7 +185,7 @@ Step 17. Looking back in 2003, Larman and Basili showed how old these ideas were
 - Fact id: `larman-basili-2003-thesis`
 
 
-Other threads: [The Manifesto](https://agile.history.sovereignweb.site/threads/the-manifesto/), [The spread](https://agile.history.sovereignweb.site/threads/the-spread/), [The certification industry](https://agile.history.sovereignweb.site/threads/certification-industry/), [Critiques from the authors](https://agile.history.sovereignweb.site/threads/critiques-from-the-authors/), [Where things stand](https://agile.history.sovereignweb.site/threads/state-now/), [Where Agile meets open source](https://agile.history.sovereignweb.site/threads/bridge-open-source/).
+Other threads: [The Manifesto](https://agile.history.sovereignweb.site/threads/the-manifesto/), [The spread](https://agile.history.sovereignweb.site/threads/the-spread/), [The certification industry](https://agile.history.sovereignweb.site/threads/certification-industry/), [Critiques from the authors](https://agile.history.sovereignweb.site/threads/critiques-from-the-authors/), [Where things stand](https://agile.history.sovereignweb.site/threads/state-now/), [Where Agile meets open source](https://agile.history.sovereignweb.site/threads/bridge-open-source/), [Scrum](https://agile.history.sovereignweb.site/threads/scrum/), [Kanban](https://agile.history.sovereignweb.site/threads/kanban/), [The debate around the practices](https://agile.history.sovereignweb.site/threads/the-practices-debate/).
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/threads/methods-before-2001/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/threads/methods-before-2001/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

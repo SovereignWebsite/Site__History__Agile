@@ -33,4 +33,4 @@ Lead author of the book in which Feature-Driven Development was published [1].
 1. "P. Coad et al., “Feature-Driven Development,” in Java Modeling in Color with UML, Prentice Hall, 1999." (secondary) [Iterative and Incremental Development: A Brief History](https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf), IEEE Computer (copy hosted by craiglarman.com). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/peter-coad/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/peter-coad/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

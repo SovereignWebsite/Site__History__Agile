@@ -34,4 +34,4 @@ The document itself: [https://continuousdelivery.com/](https://continuousdeliver
 1. "Continuous Delivery book (2010)" (primary) [Continuous Delivery](https://continuousdelivery.com/), continuousdelivery.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/continuous-delivery-book/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/continuous-delivery-book/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

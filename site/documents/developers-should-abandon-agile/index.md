@@ -51,4 +51,4 @@ The document itself: [https://ronjeffries.com/articles/018-01ff/abandon-1/](http
 1. "So it breaks my heart to see the ideas we wrote about in the Agile Manifesto used to make developers’ lives worse, instead of better." (primary) [Developers Should Abandon Agile](https://ronjeffries.com/articles/018-01ff/abandon-1/), ronjeffries.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/developers-should-abandon-agile/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/developers-should-abandon-agile/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

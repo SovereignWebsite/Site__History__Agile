@@ -32,4 +32,4 @@ The document itself: [https://martinfowler.com/bliki/FlaccidScrum.html](https://
 1. "Scrum is process that's centered on project management techniques and deliberately omits any technical practices, in contrast to (for example) Extreme Programming." (primary) [Flaccid Scrum](https://martinfowler.com/bliki/FlaccidScrum.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/flaccid-scrum/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/flaccid-scrum/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

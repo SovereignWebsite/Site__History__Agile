@@ -32,4 +32,4 @@ Company whose C3 payroll project first brought the practices of Extreme Programm
 1. "was restarted under Kent Beck's lead in 1996. It was this rebooted project that first pulled together all the practices that became known as Extreme Programming" (primary) [C3](https://martinfowler.com/bliki/C3.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/chrysler/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/chrysler/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

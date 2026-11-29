@@ -532,8 +532,10 @@
     "fowler-why-agile-name",
     "manifesto-seventeen-signatories",
     "snowbird-organisers-fowler",
+    "fowler-agile-certification-2004",
     "flaccid-scrum-2009",
     "flaccid-scrum-xp-joke",
+    "fowler-certification-canker-2011",
     "continuous-delivery-fowler-2013",
     "fowler-agile-industrial-complex-2018",
     "fowler-faux-agile-2018",
@@ -1483,6 +1485,7 @@
    "summary": "Manifesto author; co-creator of Scrum [f:scrum-oopsla-1995], founder of Scrum.org [f:schwaber-founds-scrum-org-2009].",
    "type": "people",
    "facts": [
+    "schwaber-1995-sprint",
     "scrum-1995-named-after-rugby",
     "scrum-1995-unpredictable-process",
     "scrum-oopsla-1995",
@@ -1494,30 +1497,58 @@
     "schwaber-left-scrum-alliance",
     "scrum-org-break-away",
     "scrum-guide-first-2010",
-    "scrum-guide-2020-less-prescriptive"
+    "scrum-guide-2011-ordered-no-chickens",
+    "scrum-guide-2013-sprint-goal",
+    "scrum-guide-2016-values",
+    "scrum-guide-2017-servant-leader",
+    "scrum-guide-2020-less-prescriptive",
+    "scrum-guide-2020-no-daily-questions",
+    "scrum-guide-2020-one-team",
+    "scrum-guide-2020-product-goal-new",
+    "scrum-guide-2020-backlogs",
+    "scrum-guide-2020-commitments",
+    "scrum-guide-2020-daily-scrum",
+    "scrum-guide-2020-definition",
+    "scrum-guide-2020-empiricism",
+    "scrum-guide-2020-first-places",
+    "scrum-guide-2020-free-licence",
+    "scrum-guide-2020-immutable",
+    "scrum-guide-2020-increment",
+    "scrum-guide-2020-product-owner",
+    "scrum-guide-2020-retrospective",
+    "scrum-guide-2020-scrum-master",
+    "scrum-guide-2020-scrum-team",
+    "scrum-guide-2020-sprint",
+    "scrum-guide-2020-sprint-planning",
+    "scrum-guide-2020-sprint-review",
+    "scrum-guide-2020-sustainable-pace"
    ],
    "first": "1995",
-   "last": "2020",
+   "last": "2020-11",
    "related": [
     {
      "ref": "people/jeff-sutherland",
-     "shared_facts": 5
+     "shared_facts": 29
     },
     {
      "ref": "documents/scrum-guide",
+     "shared_facts": 27
+    },
+    {
+     "ref": "documents/scrum-guide-2020",
+     "shared_facts": 23
+    },
+    {
+     "ref": "documents/scrum-1995-paper",
+     "shared_facts": 3
+    },
+    {
+     "ref": "events/oopsla-1995",
      "shared_facts": 3
     },
     {
      "ref": "organisations/scrum-org",
      "shared_facts": 3
-    },
-    {
-     "ref": "documents/scrum-1995-paper",
-     "shared_facts": 2
-    },
-    {
-     "ref": "events/oopsla-1995",
-     "shared_facts": 2
     },
     {
      "ref": "organisations/agile-alliance",
@@ -1533,6 +1564,10 @@
     },
     {
      "ref": "documents/new-new-product-development-game",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/scrum-guide-2017",
      "shared_facts": 1
     },
     {
@@ -1623,26 +1658,77 @@
    "summary": "Manifesto author; co-creator of Scrum and co-author of the Scrum Guide [f:scrum-guide-first-2010].",
    "type": "people",
    "facts": [
+    "scrum-daily-meeting-from-borland",
+    "scrum-easel-first-roles",
+    "scrum-easel-meetings-under-30-minutes",
+    "scrum-easel-monthly-sprints",
+    "scrum-easel-three-questions",
+    "scrum-first-team-easel-1993",
+    "scrum-team-read-takeuchi-nonaka-1993",
     "scrum-oopsla-1995",
     "bio-schwaber",
     "bio-sutherland",
     "manifesto-seventeen-signatories",
     "scrum-guide-first-2010",
-    "scrum-guide-2020-less-prescriptive"
+    "scrum-guide-2011-ordered-no-chickens",
+    "scrum-guide-2013-sprint-goal",
+    "scrum-guide-2016-values",
+    "scrum-guide-2017-servant-leader",
+    "scrum-guide-2020-less-prescriptive",
+    "scrum-guide-2020-no-daily-questions",
+    "scrum-guide-2020-one-team",
+    "scrum-guide-2020-product-goal-new",
+    "scrum-guide-2020-backlogs",
+    "scrum-guide-2020-commitments",
+    "scrum-guide-2020-daily-scrum",
+    "scrum-guide-2020-definition",
+    "scrum-guide-2020-empiricism",
+    "scrum-guide-2020-first-places",
+    "scrum-guide-2020-free-licence",
+    "scrum-guide-2020-immutable",
+    "scrum-guide-2020-increment",
+    "scrum-guide-2020-product-owner",
+    "scrum-guide-2020-retrospective",
+    "scrum-guide-2020-scrum-master",
+    "scrum-guide-2020-scrum-team",
+    "scrum-guide-2020-sprint",
+    "scrum-guide-2020-sprint-planning",
+    "scrum-guide-2020-sprint-review",
+    "scrum-guide-2020-sustainable-pace"
    ],
-   "first": "1995",
-   "last": "2020",
+   "first": "1993",
+   "last": "2020-11",
    "related": [
     {
      "ref": "people/ken-schwaber",
-     "shared_facts": 5
+     "shared_facts": 29
     },
     {
      "ref": "documents/scrum-guide",
-     "shared_facts": 3
+     "shared_facts": 27
+    },
+    {
+     "ref": "documents/scrum-guide-2020",
+     "shared_facts": 23
+    },
+    {
+     "ref": "documents/scrum-papers",
+     "shared_facts": 7
+    },
+    {
+     "ref": "organisations/easel-corporation",
+     "shared_facts": 7
     },
     {
      "ref": "documents/agile-manifesto",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/new-new-product-development-game",
+     "shared_facts": 1
+    },
+    {
+     "ref": "documents/scrum-guide-2017",
      "shared_facts": 1
     },
     {
@@ -1671,6 +1757,18 @@
     },
     {
      "ref": "people/dave-thomas",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/hirotaka-takeuchi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ikujiro-nonaka",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-coplien",
      "shared_facts": 1
     },
     {
@@ -1883,6 +1981,7 @@
    "type": "people",
    "facts": [
     "takeuchi-nonaka-1986",
+    "scrum-team-read-takeuchi-nonaka-1993",
     "scrum-1995-named-after-rugby"
    ],
    "first": "1986-01",
@@ -1890,18 +1989,30 @@
    "related": [
     {
      "ref": "documents/new-new-product-development-game",
-     "shared_facts": 2
+     "shared_facts": 3
     },
     {
      "ref": "people/ikujiro-nonaka",
-     "shared_facts": 2
+     "shared_facts": 3
     },
     {
      "ref": "documents/scrum-1995-paper",
      "shared_facts": 1
     },
     {
+     "ref": "documents/scrum-papers",
+     "shared_facts": 1
+    },
+    {
      "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/easel-corporation",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
      "shared_facts": 1
     },
     {
@@ -1917,6 +2028,7 @@
    "type": "people",
    "facts": [
     "takeuchi-nonaka-1986",
+    "scrum-team-read-takeuchi-nonaka-1993",
     "scrum-1995-named-after-rugby"
    ],
    "first": "1986-01",
@@ -1924,18 +2036,30 @@
    "related": [
     {
      "ref": "documents/new-new-product-development-game",
-     "shared_facts": 2
+     "shared_facts": 3
     },
     {
      "ref": "people/hirotaka-takeuchi",
-     "shared_facts": 2
+     "shared_facts": 3
     },
     {
      "ref": "documents/scrum-1995-paper",
      "shared_facts": 1
     },
     {
+     "ref": "documents/scrum-papers",
+     "shared_facts": 1
+    },
+    {
      "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/easel-corporation",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
      "shared_facts": 1
     },
     {
@@ -2234,16 +2358,31 @@
   {
    "id": "david-anderson",
    "name": "David J. Anderson",
-   "summary": "Introduced kanban systems to software teams at Microsoft and Corbis [f:kanban-anderson-2004].",
+   "summary": "Introduced kanban systems to software teams at Microsoft and Corbis [f:kanban-anderson-2004]; his 2010 book is the basis of the Kanban Method [f:kanban-method-anderson-2010] and he founded Kanban University [f:kanban-university-founded-2010].",
    "type": "people",
    "facts": [
-    "kanban-anderson-2004"
+    "kanban-anderson-2004",
+    "kanban-anderson-microsoft-corbis",
+    "kanban-method-anderson-2010",
+    "kanban-university-founded-2010"
    ],
    "first": "2004",
-   "last": "2004",
+   "last": "2010",
    "related": [
     {
+     "ref": "organisations/kanban-university",
+     "shared_facts": 2
+    },
+    {
      "ref": "organisations/microsoft",
+     "shared_facts": 2
+    },
+    {
+     "ref": "documents/kanban-method-guide",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/corbis",
      "shared_facts": 1
     }
    ]
@@ -2415,14 +2554,15 @@
   {
    "id": "henrik-kniberg",
    "name": "Henrik Kniberg",
-   "summary": "Co-author of the 2012 paper on Spotify's team structure [f:spotify-paper-2012].",
+   "summary": "Co-author of the 2012 paper on Spotify's team structure [f:spotify-paper-2012]. Co-wrote a 2009 book comparing Kanban and Scrum [f:kniberg-skarin-kanban-and-scrum-2009].",
    "type": "people",
    "facts": [
+    "kniberg-skarin-kanban-and-scrum-2009",
     "spotify-paper-2012",
     "spotify-squad-like-scrum-team",
     "kniberg-not-a-framework-2015"
    ],
-   "first": "2012-10",
+   "first": "2009-12-21",
    "last": "2015-06-07",
    "related": [
     {
@@ -2436,6 +2576,14 @@
     {
      "ref": "people/anders-ivarsson",
      "shared_facts": 2
+    },
+    {
+     "ref": "documents/kanban-and-scrum-book",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mattias-skarin",
+     "shared_facts": 1
     }
    ]
   },
@@ -2576,6 +2724,160 @@
    ]
   },
   {
+   "id": "taiichi-ohno",
+   "name": "Taiichi Ohno",
+   "summary": "Toyota engineer (1912 to 1990) whom Toyota credits with the basic framework for Just-in-Time [f:toyota-ohno-jit-framework].",
+   "type": "people",
+   "facts": [
+    "toyota-ohno-jit-framework"
+   ],
+   "first": "2026-11",
+   "last": "2026-11",
+   "related": [
+    {
+     "ref": "organisations/toyota",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "kiichiro-toyoda",
+   "name": "Kiichiro Toyoda",
+   "summary": "Founder of Toyota Motor Corporation, who proposed Just-in-Time production at the Koromo Plant [f:toyota-jit-koromo-1938].",
+   "type": "people",
+   "facts": [
+    "toyota-jit-koromo-1938"
+   ],
+   "first": "1938",
+   "last": "1938",
+   "related": [
+    {
+     "ref": "organisations/toyota",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "james-coplien",
+   "name": "James O. Coplien",
+   "summary": "Author of the paper on Borland's Quattro Pro team that, by Sutherland's account, prompted the first daily Scrum meeting [f:scrum-daily-meeting-from-borland].",
+   "type": "people",
+   "facts": [
+    "scrum-daily-meeting-from-borland"
+   ],
+   "first": "1993",
+   "last": "1993",
+   "related": [
+    {
+     "ref": "documents/scrum-papers",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/easel-corporation",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "corey-ladas",
+   "name": "Corey Ladas",
+   "summary": "Wrote the paper \"Scrum-ban\" on bringing kanban into a Scrum team [f:scrumban-ladas-2008].",
+   "type": "people",
+   "facts": [
+    "scrumban-ladas-2008"
+   ],
+   "first": "2008-08",
+   "last": "2008-08",
+   "related": []
+  },
+  {
+   "id": "mattias-skarin",
+   "name": "Mattias Skarin",
+   "summary": "Co-author with Henrik Kniberg of Kanban and Scrum: Making the Most of Both [f:kniberg-skarin-kanban-and-scrum-2009].",
+   "type": "people",
+   "facts": [
+    "kniberg-skarin-kanban-and-scrum-2009"
+   ],
+   "first": "2009-12-21",
+   "last": "2009-12-21",
+   "related": [
+    {
+     "ref": "documents/kanban-and-scrum-book",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/henrik-kniberg",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "daniel-vacanti",
+   "name": "Daniel S. Vacanti",
+   "summary": "Co-author of The Kanban Guide [f:kanban-guide-2025-definition].",
+   "type": "people",
+   "facts": [
+    "kanban-guide-2025-definition"
+   ],
+   "first": "2025",
+   "last": "2025",
+   "related": [
+    {
+     "ref": "documents/kanban-guide",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/prokanban",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/john-coleman",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "john-coleman",
+   "name": "John Coleman",
+   "summary": "Co-author of The Kanban Guide [f:kanban-guide-2025-definition].",
+   "type": "people",
+   "facts": [
+    "kanban-guide-2025-definition"
+   ],
+   "first": "2025",
+   "last": "2025",
+   "related": [
+    {
+     "ref": "documents/kanban-guide",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/prokanban",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/daniel-vacanti",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "gojko-adzic",
+   "name": "Gojko Adzic",
+   "summary": "Author who argued in 2018 that the sprint metaphor had become a treadmill [f:adzic-sprint-treadmill-2018].",
+   "type": "people",
+   "facts": [
+    "adzic-sprint-treadmill-2018"
+   ],
+   "first": "2018-08-30",
+   "last": "2018-08-30",
+   "related": []
+  },
+  {
    "id": "agile-alliance",
    "name": "Agile Alliance",
    "summary": "Non-profit formed in late 2001 [f:agile-alliance-late-2001]; part of PMI as PMI Agile Alliance since the agreement of 31 December 2024 [f:pmi-agile-alliance-agreement-2024].",
@@ -2676,6 +2978,7 @@
     "schwaber-founds-scrum-org-2009",
     "schwaber-left-scrum-alliance",
     "scrum-org-break-away",
+    "flemm-scrum-master-title-2018",
     "state-of-agile-18th-no-frameworks",
     "scrum-org-certified-count-2026"
    ],
@@ -2943,13 +3246,18 @@
    "type": "organisations",
    "facts": [
     "cunningham-microsoft-2003",
-    "kanban-anderson-2004"
+    "kanban-anderson-2004",
+    "kanban-anderson-microsoft-corbis"
    ],
    "first": "2003-12",
-   "last": "2004",
+   "last": "2006",
    "related": [
     {
      "ref": "people/david-anderson",
+     "shared_facts": 2
+    },
+    {
+     "ref": "organisations/corbis",
      "shared_facts": 1
     },
     {
@@ -3176,6 +3484,146 @@
    ]
   },
   {
+   "id": "toyota",
+   "name": "Toyota Motor Corporation",
+   "summary": "Japanese carmaker whose production system gave the world the kanban: the supermarket method of 1954 [f:toyota-supermarket-method-1954] and production control by kanban from 1963 [f:toyota-kanban-1963].",
+   "type": "organisations",
+   "facts": [
+    "toyota-jit-koromo-1938",
+    "toyota-kanban-card",
+    "toyota-supermarket-method-1954",
+    "toyota-kanban-1963",
+    "toyota-ohno-jit-framework"
+   ],
+   "first": "1938",
+   "last": "2026-11",
+   "related": [
+    {
+     "ref": "people/kiichiro-toyoda",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/taiichi-ohno",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "easel-corporation",
+   "name": "Easel Corporation",
+   "summary": "Software company where, by Jeff Sutherland's account, the first Scrum team worked in 1993 [f:scrum-first-team-easel-1993].",
+   "type": "organisations",
+   "facts": [
+    "scrum-daily-meeting-from-borland",
+    "scrum-easel-first-roles",
+    "scrum-easel-meetings-under-30-minutes",
+    "scrum-easel-monthly-sprints",
+    "scrum-easel-three-questions",
+    "scrum-first-team-easel-1993",
+    "scrum-team-read-takeuchi-nonaka-1993"
+   ],
+   "first": "1993",
+   "last": "1993",
+   "related": [
+    {
+     "ref": "documents/scrum-papers",
+     "shared_facts": 7
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 7
+    },
+    {
+     "ref": "documents/new-new-product-development-game",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/hirotaka-takeuchi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ikujiro-nonaka",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-coplien",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "corbis",
+   "name": "Corbis",
+   "summary": "Company where the Kanban Method is usually said to have been identified, in 2006 to 2007 [f:kanban-anderson-microsoft-corbis].",
+   "type": "organisations",
+   "facts": [
+    "kanban-anderson-microsoft-corbis"
+   ],
+   "first": "2006",
+   "last": "2006",
+   "related": [
+    {
+     "ref": "organisations/microsoft",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/david-anderson",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "kanban-university",
+   "name": "Kanban University",
+   "summary": "Founded in 2010 by David J. Anderson and others as the home of the Kanban Method [f:kanban-university-founded-2010].",
+   "type": "organisations",
+   "facts": [
+    "kanban-method-anderson-2010",
+    "kanban-university-founded-2010",
+    "kanban-board-pull",
+    "kanban-method-practices",
+    "kanban-no-new-roles",
+    "kanban-not-a-methodology"
+   ],
+   "first": "2010",
+   "last": "2026-11",
+   "related": [
+    {
+     "ref": "documents/kanban-method-guide",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/david-anderson",
+     "shared_facts": 2
+    }
+   ]
+  },
+  {
+   "id": "prokanban",
+   "name": "ProKanban.org",
+   "summary": "Publishes The Kanban Guide by Vacanti and Coleman [f:kanban-guide-2025-definition].",
+   "type": "organisations",
+   "facts": [
+    "kanban-guide-2025-definition"
+   ],
+   "first": "2025",
+   "last": "2025",
+   "related": [
+    {
+     "ref": "documents/kanban-guide",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/daniel-vacanti",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/john-coleman",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
    "id": "snowbird-2001",
    "name": "The Snowbird meeting",
    "date": "2001-02",
@@ -3315,6 +3763,7 @@
    "summary": "Conference at which Scrum was first presented [f:scrum-oopsla-1995].",
    "type": "events",
    "facts": [
+    "schwaber-1995-sprint",
     "scrum-1995-named-after-rugby",
     "scrum-oopsla-1995"
    ],
@@ -3323,14 +3772,14 @@
    "related": [
     {
      "ref": "people/ken-schwaber",
+     "shared_facts": 3
+    },
+    {
+     "ref": "documents/scrum-1995-paper",
      "shared_facts": 2
     },
     {
      "ref": "documents/new-new-product-development-game",
-     "shared_facts": 1
-    },
-    {
-     "ref": "documents/scrum-1995-paper",
      "shared_facts": 1
     },
     {
@@ -3780,6 +4229,7 @@
    "type": "documents",
    "facts": [
     "takeuchi-nonaka-1986",
+    "scrum-team-read-takeuchi-nonaka-1993",
     "scrum-1995-named-after-rugby"
    ],
    "first": "1986-01",
@@ -3787,18 +4237,30 @@
    "related": [
     {
      "ref": "people/hirotaka-takeuchi",
-     "shared_facts": 2
+     "shared_facts": 3
     },
     {
      "ref": "people/ikujiro-nonaka",
-     "shared_facts": 2
+     "shared_facts": 3
     },
     {
      "ref": "documents/scrum-1995-paper",
      "shared_facts": 1
     },
     {
+     "ref": "documents/scrum-papers",
+     "shared_facts": 1
+    },
+    {
      "ref": "events/oopsla-1995",
+     "shared_facts": 1
+    },
+    {
+     "ref": "organisations/easel-corporation",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
      "shared_facts": 1
     },
     {
@@ -3815,6 +4277,7 @@
    "summary": "Schwaber's paper defining Scrum [f:scrum-1995-unpredictable-process].",
    "type": "documents",
    "facts": [
+    "schwaber-1995-sprint",
     "scrum-1995-named-after-rugby",
     "scrum-1995-unpredictable-process"
    ],
@@ -3823,14 +4286,14 @@
    "related": [
     {
      "ref": "people/ken-schwaber",
+     "shared_facts": 3
+    },
+    {
+     "ref": "events/oopsla-1995",
      "shared_facts": 2
     },
     {
      "ref": "documents/new-new-product-development-game",
-     "shared_facts": 1
-    },
-    {
-     "ref": "events/oopsla-1995",
      "shared_facts": 1
     },
     {
@@ -3853,19 +4316,51 @@
    "facts": [
     "scrum-oopsla-1995",
     "scrum-guide-first-2010",
+    "scrum-guide-2011-ordered-no-chickens",
+    "scrum-guide-2013-sprint-goal",
+    "scrum-guide-2016-values",
+    "scrum-guide-2017-servant-leader",
     "scrum-guide-2020-less-prescriptive",
-    "scrum-guide-revisions-list"
+    "scrum-guide-2020-no-daily-questions",
+    "scrum-guide-2020-one-team",
+    "scrum-guide-2020-product-goal-new",
+    "scrum-guide-revisions-list",
+    "scrum-guide-2020-backlogs",
+    "scrum-guide-2020-commitments",
+    "scrum-guide-2020-daily-scrum",
+    "scrum-guide-2020-definition",
+    "scrum-guide-2020-empiricism",
+    "scrum-guide-2020-first-places",
+    "scrum-guide-2020-free-licence",
+    "scrum-guide-2020-immutable",
+    "scrum-guide-2020-increment",
+    "scrum-guide-2020-product-owner",
+    "scrum-guide-2020-retrospective",
+    "scrum-guide-2020-scrum-master",
+    "scrum-guide-2020-scrum-team",
+    "scrum-guide-2020-sprint",
+    "scrum-guide-2020-sprint-planning",
+    "scrum-guide-2020-sprint-review",
+    "scrum-guide-2020-sustainable-pace"
    ],
    "first": "1995",
-   "last": "2020",
+   "last": "2020-11",
    "related": [
     {
      "ref": "people/jeff-sutherland",
-     "shared_facts": 3
+     "shared_facts": 27
     },
     {
      "ref": "people/ken-schwaber",
-     "shared_facts": 3
+     "shared_facts": 27
+    },
+    {
+     "ref": "documents/scrum-guide-2020",
+     "shared_facts": 23
+    },
+    {
+     "ref": "documents/scrum-guide-2017",
+     "shared_facts": 1
     },
     {
      "ref": "events/oopsla-1995",
@@ -4518,6 +5013,203 @@
     },
     {
      "ref": "organisations/scrum-org",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "scrum-guide-2017",
+   "name": "The Scrum Guide (November 2017)",
+   "url": "https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf",
+   "date": "2017-11",
+   "summary": "The last version with a Development Team and a \"servant-leader\" Scrum Master [f:scrum-guide-2017-servant-leader].",
+   "type": "documents",
+   "facts": [
+    "scrum-guide-2017-servant-leader"
+   ],
+   "first": "2017-11",
+   "last": "2017-11",
+   "related": [
+    {
+     "ref": "documents/scrum-guide",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "scrum-guide-2020",
+   "name": "The Scrum Guide (November 2020)",
+   "url": "https://scrumguides.org/scrum-guide.html",
+   "date": "2020-11",
+   "summary": "The current version: one Scrum Team [f:scrum-guide-2020-one-team], the Product Goal [f:scrum-guide-2020-product-goal-new], offered under Creative Commons [f:scrum-guide-2020-free-licence].",
+   "type": "documents",
+   "facts": [
+    "scrum-guide-2011-ordered-no-chickens",
+    "scrum-guide-2013-sprint-goal",
+    "scrum-guide-2016-values",
+    "scrum-guide-2020-no-daily-questions",
+    "scrum-guide-2020-one-team",
+    "scrum-guide-2020-product-goal-new",
+    "scrum-guide-2020-backlogs",
+    "scrum-guide-2020-commitments",
+    "scrum-guide-2020-daily-scrum",
+    "scrum-guide-2020-definition",
+    "scrum-guide-2020-empiricism",
+    "scrum-guide-2020-first-places",
+    "scrum-guide-2020-free-licence",
+    "scrum-guide-2020-immutable",
+    "scrum-guide-2020-increment",
+    "scrum-guide-2020-product-owner",
+    "scrum-guide-2020-retrospective",
+    "scrum-guide-2020-scrum-master",
+    "scrum-guide-2020-scrum-team",
+    "scrum-guide-2020-sprint",
+    "scrum-guide-2020-sprint-planning",
+    "scrum-guide-2020-sprint-review",
+    "scrum-guide-2020-sustainable-pace"
+   ],
+   "first": "2011",
+   "last": "2020-11",
+   "related": [
+    {
+     "ref": "documents/scrum-guide",
+     "shared_facts": 23
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 23
+    },
+    {
+     "ref": "people/ken-schwaber",
+     "shared_facts": 23
+    }
+   ]
+  },
+  {
+   "id": "scrum-papers",
+   "name": "The Scrum Papers",
+   "url": "http://jeffsutherland.com/scrumpapers.pdf",
+   "date": "2021-03-30",
+   "summary": "Jeff Sutherland's compilation of his papers on the origins of Scrum, including his account of the first team at Easel [f:scrum-first-team-easel-1993].",
+   "type": "documents",
+   "facts": [
+    "scrum-daily-meeting-from-borland",
+    "scrum-easel-first-roles",
+    "scrum-easel-meetings-under-30-minutes",
+    "scrum-easel-monthly-sprints",
+    "scrum-easel-three-questions",
+    "scrum-first-team-easel-1993",
+    "scrum-team-read-takeuchi-nonaka-1993"
+   ],
+   "first": "1993",
+   "last": "1993",
+   "related": [
+    {
+     "ref": "organisations/easel-corporation",
+     "shared_facts": 7
+    },
+    {
+     "ref": "people/jeff-sutherland",
+     "shared_facts": 7
+    },
+    {
+     "ref": "documents/new-new-product-development-game",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/hirotaka-takeuchi",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/ikujiro-nonaka",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/james-coplien",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "kanban-method-guide",
+   "name": "The Official Guide to the Kanban Method",
+   "url": "https://kanban.university/kanban-guide/",
+   "date": "2026-11",
+   "summary": "Kanban University's guide to the Kanban Method [f:kanban-not-a-methodology], based on Anderson's 2010 book [f:kanban-method-anderson-2010].",
+   "type": "documents",
+   "facts": [
+    "kanban-method-anderson-2010",
+    "kanban-board-pull",
+    "kanban-method-practices",
+    "kanban-not-a-methodology"
+   ],
+   "first": "2010",
+   "last": "2026-11",
+   "related": [
+    {
+     "ref": "organisations/kanban-university",
+     "shared_facts": 4
+    },
+    {
+     "ref": "people/david-anderson",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "kanban-guide",
+   "name": "The Kanban Guide",
+   "url": "https://prokanban.org/the-kanban-guide/",
+   "date": "2025",
+   "summary": "Definition of Kanban as a strategy for optimising flow, by Vacanti and Coleman [f:kanban-guide-2025-definition].",
+   "type": "documents",
+   "facts": [
+    "kanban-guide-2025-definition"
+   ],
+   "first": "2025",
+   "last": "2025",
+   "related": [
+    {
+     "ref": "organisations/prokanban",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/daniel-vacanti",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/john-coleman",
+     "shared_facts": 1
+    }
+   ]
+  },
+  {
+   "id": "kanban-and-scrum-book",
+   "name": "Kanban and Scrum: Making the Most of Both",
+   "url": "https://www.infoq.com/minibooks/kanban-scrum-minibook",
+   "date": "2009-12-21",
+   "summary": "Book by Henrik Kniberg and Mattias Skarin comparing the two [f:kniberg-skarin-kanban-and-scrum-2009].",
+   "type": "documents",
+   "facts": [
+    "kniberg-skarin-kanban-and-scrum-2009"
+   ],
+   "first": "2009-12-21",
+   "last": "2009-12-21",
+   "related": [
+    {
+     "ref": "people/henrik-kniberg",
+     "shared_facts": 1
+    },
+    {
+     "ref": "people/mattias-skarin",
      "shared_facts": 1
     }
    ]

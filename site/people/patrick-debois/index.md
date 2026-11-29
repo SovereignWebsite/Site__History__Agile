@@ -30,4 +30,4 @@ Founder of devopsdays [1].
 1. "Patrick Debois (founder, 2009–2014 lead)" (primary) [About devopsdays](https://devopsdays.org/about/), devopsdays.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/patrick-debois/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/patrick-debois/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

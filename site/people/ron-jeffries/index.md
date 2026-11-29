@@ -101,4 +101,4 @@ Manifesto author; the first Extreme Programming coach [1]; coined "Dark Scrum" [
 2. "Too often, at least in software, Scrum seems to oppress people." (primary) [Dark Scrum](https://ronjeffries.com/articles/016-09ff/defense/), ronjeffries.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/ron-jeffries/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/ron-jeffries/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

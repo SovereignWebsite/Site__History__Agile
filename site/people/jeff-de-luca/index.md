@@ -33,4 +33,4 @@ Described as the primary contributor to Feature-Driven Development [1].
 1. "worked with Peter and Jeff De Luca (the primary contributor to FDD) to help shape the chapter on Feature-Driven Development (FDD) in Java Modeling in Color with UML" (primary) [Authors: The Agile Manifesto](https://agilemanifesto.org/authors.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/jeff-de-luca/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/jeff-de-luca/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

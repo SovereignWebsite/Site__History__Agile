@@ -28,4 +28,4 @@ US bank reported to have cut 1,100 "agile" technology roles in January 2023 [1].
 1. "Capital One eliminated 1,100 “agile” technology roles this week, Bloomberg reported Thursday, citing unnamed sources." (secondary) [Capital One cuts 1,100 tech jobs](https://www.bankingdive.com/news/capital-one-cuts-1100-tech-jobs-agile/640861/), Banking Dive. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/capital-one/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/capital-one/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

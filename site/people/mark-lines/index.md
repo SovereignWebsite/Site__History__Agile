@@ -25,4 +25,4 @@ Co-creator of Disciplined Agile [1].
 1. "Project Management Institute (PMI), the world’s leading not-for-profit membership association for the project management profession, today announced the acquisition of Disciplined Agile (DA)." (primary) [Project Management Institute Announces Acquisition of Disciplined Agile](https://www.itweb.co.za/article/project-management-institute-announces-acquisition-of-disciplined-agile/xnklOvzbRZ1v4Ymz), Project Management Institute (press release carried by ITWeb). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/mark-lines/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/mark-lines/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

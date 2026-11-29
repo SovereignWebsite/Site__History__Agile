@@ -39,4 +39,4 @@ Manifesto author [1].
 1. "Kent Beck Mike Beedle Arie van Bennekum Alistair Cockburn Ward Cunningham Martin Fowler James Grenning Jim Highsmith Andrew Hunt Ron Jeffries Jon Kern Brian Marick Robert C. Martin Steve Mellor Ken Schwaber Jeff Sutherland Dave Thomas" (primary) [Manifesto for Agile Software Development](https://agilemanifesto.org/), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/steve-mellor/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/steve-mellor/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

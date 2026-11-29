@@ -84,4 +84,4 @@ Non-profit formed in late 2001 [1]; part of PMI as PMI Agile Alliance since the 
 2. "signed an agreement on 31 December 2024 through which Agile Alliance® joins PMI. Agile Alliance is a global non-profit membership organization founded in 2001 by some of the original authors of the Manifesto for Agile Software Development" (primary) [Agile Alliance Joins Project Management Institute (PMI)](https://markets.financialcontent.com/stocks/article/bizwire-2025-1-3-agile-alliance-joins-project-management-institute-pmi), Project Management Institute (Business Wire release carried by FinancialContent). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/agile-alliance/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/agile-alliance/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

@@ -9,4 +9,4 @@ The same facts, five ways to read them. Your choice is kept in this browser only
 - [5. Blueprint](https://agile.history.sovereignweb.site/designs/5.html): Deep blue, drawn on a grid
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/designs/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/designs/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

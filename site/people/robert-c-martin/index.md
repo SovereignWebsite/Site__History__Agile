@@ -94,4 +94,4 @@ Manifesto author; founder of Object Mentor [1], who sent the email that led to S
 2. "In September 2000, Bob Martin from Object Mentor in Chicago, started the next meeting ball rolling with an email; "I'd like to convene a small (two day) conference in the January to February 2001 timeframe here in Chicago. The purpose of this conference is to get all the lightweight method leaders in one room." (primary) [History: The Agile Manifesto](https://agilemanifesto.org/history.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/robert-c-martin/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/robert-c-martin/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

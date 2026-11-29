@@ -46,6 +46,15 @@ Training and certification body founded by Ken Schwaber in 2009 [1].
 - Connects: Ken Schwaber, Scrum.org
 - Fact id: `scrum-org-break-away`
 
+### 2 October 2018: In 2018 a Scrum Master writing on the Scrum.org blog said people saw the Scrum Master title as too ordinary and too cheap, and that Scrum Masters were calling themselves Agile Coaches instead.
+
+> I observe that people think the Scrum Master title is too common, too ordinary, too inferior and most of all: too cheap. [...] the people reacting are mostly Scrum Masters saying they are Agile Coaches
+
+- Source (primary, own-post): [Scrum Master is a great job title](https://www.scrum.org/resources/blog/scrum-master-great-job-title), Scrum.org, published 2 October 2018. Read 29 November 2026.
+- Note: A post by Roland Flemm on the Scrum.org blog: his own view, not a Scrum.org statement.
+- Connects: Scrum.org
+- Fact id: `flemm-scrum-master-title-2018`
+
 ### 2025: A Scrum.org blog post noted that the 18th report, for the first time in its history, did not ask about team-level frameworks and turned to AI instead.
 
 > For the first time in its 18-year history, Digital.ai didn’t ask about team-level frameworks.
@@ -70,4 +79,4 @@ Training and certification body founded by Ken Schwaber in 2009 [1].
 1. "since I created Scrum.org last fall. [...] This journey has been shaped by two opposing forces: the desire to do the right thing, and the desire to make money. I formed Scrum.org to refocus my efforts on doing the right thing." (primary) [About Scrum.org](https://www.scrum.org/about), Scrum.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/scrum-org/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/scrum-org/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

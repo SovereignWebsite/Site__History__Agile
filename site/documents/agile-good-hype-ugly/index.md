@@ -25,4 +25,4 @@ The document itself: [https://bertrandmeyer.com/2014/06/02/accurately-analyzing-
 1. "agile methods are a remarkable mix of the best and the worst; the book carefully weeds out — in the terminology of the title — the ugly from the hype and the truly good." (primary) [Accurately Analyzing Agility](https://bertrandmeyer.com/2014/06/02/accurately-analyzing-agility/), bertrandmeyer.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/agile-good-hype-ugly/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/agile-good-hype-ugly/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

@@ -27,4 +27,4 @@ The document itself: [https://martinfowler.com/bliki/Xunit.html](https://martinf
 1. "JUnit was born on a flight from Zurich to the 1997 OOPSLA in Atlanta. Kent was flying with Erich Gamma [...] JUnit took off like a rocket - and was essential to supporting the growing movement of Extreme Programming and Test Driven Development." (secondary) [Xunit](https://martinfowler.com/bliki/Xunit.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/junit/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/junit/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

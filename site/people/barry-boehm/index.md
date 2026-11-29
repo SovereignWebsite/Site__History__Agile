@@ -25,4 +25,4 @@ Author of the paper on the spiral model of software development [1].
 1. "A 1985 landmark in IID publications was Barry Boehm’s “A Spiral Model of Software Development and Enhancement,” (although the more frequent citation date is 1986)." (secondary) [Iterative and Incremental Development: A Brief History](https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf), IEEE Computer (copy hosted by craiglarman.com). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/barry-boehm/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/barry-boehm/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

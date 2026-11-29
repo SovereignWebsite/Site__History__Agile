@@ -25,4 +25,4 @@ The document itself: [https://www.gao.gov/products/gao-24-105506](https://www.ga
 1. "Agile is an approach to software development in which software is developed incrementally and is continuously evaluated for functionality, quality, and customer satisfaction." (primary) [GAO Agile Assessment Guide: Best Practices for Adoption and Implementation](https://www.gao.gov/products/gao-24-105506), U.S. Government Accountability Office. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/gao-agile-guide/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/gao-agile-guide/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

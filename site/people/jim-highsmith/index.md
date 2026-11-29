@@ -145,4 +145,4 @@ Manifesto author; primary developer of Adaptive Software Development [1] and wri
 2. "Now, a bigger gathering of organizational anarchists would be hard to find, so what emerged from this meeting was symbolic—a Manifesto for Agile Software Development—signed by all participants." (primary) [History: The Agile Manifesto](https://agilemanifesto.org/history.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/jim-highsmith/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/jim-highsmith/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

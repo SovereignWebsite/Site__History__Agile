@@ -52,4 +52,4 @@ Consultancy where Martin Fowler is Chief Scientist [1]; contributed CruiseContro
 2. "I originally wrote this article in 2001, with an update in 2006. [...] my colleagues at Thoughtworks, have contributed a lot of open-source tooling for Continuous Integration, in particular Cruise Control - the first CI Service." (primary) [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/thoughtworks/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/thoughtworks/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

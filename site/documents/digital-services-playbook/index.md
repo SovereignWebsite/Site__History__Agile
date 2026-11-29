@@ -33,4 +33,4 @@ The document itself: [https://playbook.usds.gov/](https://playbook.usds.gov/)
 1. "Build the service using agile and iterative practices We should use an incremental, fast-paced style of software development to reduce the risk of failure." (primary) [Digital Services Playbook](https://playbook.usds.gov/), U.S. Digital Service. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/digital-services-playbook/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/digital-services-playbook/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

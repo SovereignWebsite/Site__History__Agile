@@ -42,4 +42,4 @@ Payroll project restarted under Kent Beck in 1996 [1]; new development stopped i
 2. "The software went live in 1997 paying around ten thousand people. The project continued, intending to take on a larger proportion of the payroll but new development was stopped in 1999." (primary) [C3](https://martinfowler.com/bliki/C3.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/events/c3-project/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/events/c3-project/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

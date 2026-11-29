@@ -44,4 +44,4 @@ The document itself: [http://c2.com/doc/etymology.html](http://c2.com/doc/etymol
 1. "In 1995? Yes. I wrote similar programs earlier but they did not run on the web and they were not called wiki." (primary) [Etymology of Wiki](http://c2.com/doc/etymology.html), c2.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/wikiwikiweb/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/wikiwikiweb/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

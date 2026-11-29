@@ -24,4 +24,4 @@ Former Spotify product manager who wrote about the model in 2020 [1].
 1. "I learned the famed squad model was only ever aspirational and never fully implemented." (primary) [Spotify's Failed #SquadGoals](https://www.jeremiahlee.com/posts/failed-squad-goals/), jeremiahlee.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/jeremiah-lee/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/jeremiah-lee/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

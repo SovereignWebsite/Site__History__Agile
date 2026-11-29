@@ -32,4 +32,4 @@ Author of Impact Engineering and of the 2024 Engprax study [1].
 1. "Today, new research conducted for a new book, Impact Engineering, has shown that 65% software projects adopting Agile requirements engineering practices fail to be delivered on time and within budget, to a high standard of quality. By contrast, projects adopting a new Impact Engineering approach detailed in a new book released today only failed 10% of the time." (primary) [268% Higher Failure Rates for Agile Software Projects, Study Finds](https://www.engprax.com/post/268-higher-failure-rates-for-agile-software-projects-study-finds), Engprax. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/junade-ali/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/junade-ali/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

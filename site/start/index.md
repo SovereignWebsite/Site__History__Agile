@@ -33,4 +33,4 @@ The same steps, with a new record. The shape of a record is in `docs/SCHEMA.md` 
 Give your AI this site's [llms.txt](https://agile.history.sovereignweb.site/llms.txt) and [the page for agents](https://agile.history.sovereignweb.site/agents/). It must follow the same rule: never invent a fact, a date or a quote.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/start/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/start/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

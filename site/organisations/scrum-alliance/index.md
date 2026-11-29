@@ -55,4 +55,4 @@ Certifying body behind the Certified ScrumMaster [1]; reports nearly 1.8 million
 2. "As a global community of nearly 1.8 million professionals" (primary) [Scrum Alliance 2025 Annual Report](https://www.scrumalliance.org/about/annual-report-2025), Scrum Alliance. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/scrum-alliance/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/scrum-alliance/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

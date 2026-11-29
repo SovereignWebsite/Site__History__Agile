@@ -75,6 +75,14 @@ Training and certification began with the first ScrumMaster courses [1] [2]. Lea
 - Connects: David J. Anderson, Microsoft
 - Fact id: `kanban-anderson-2004`
 
+### 30 April 2004: In 2004 Fowler wrote that capable developers saw little correlation between certification and competence, and that agile teams adapting their own process made certification harder to design.
+
+> The general view is that certification has little correlation with competence. [...] In an agile world, however, every process follows self-adaptation - that is the team is expected to alter the process to suit their local conditions. This makes any certification much harder to design.
+
+- Source (primary, own-post): [Agile Certification](https://martinfowler.com/bliki/AgileCertification.html), martinfowler.com, published 30 April 2004. Read 29 November 2026.
+- Connects: Martin Fowler
+- Fact id: `fowler-agile-certification-2004`
+
 ### 2005: Craig Larman and Bas Vodde say they have worked together since 2005 on scaling Scrum, the work that became LeSS.
 
 > So, since 2005 we have teamed up to work with clients to scale up Scrum.
@@ -92,6 +100,32 @@ Training and certification began with the first ScrumMaster courses [1] [2]. Lea
 - Connects: Ward Cunningham, Eclipse Foundation
 - Fact id: `cunningham-eclipse-2005`
 
+### 2006: Wikipedia summarises Anderson's 2010 book as tracing the approach from a 2004 Microsoft project using drum-buffer-rope to a 2006 to 2007 project at Corbis.
+
+> David Anderson's 2010 book, Kanban,[8] describes an evolution of the approach from a 2004 project at Microsoft[12] using a theory-of-constraints approach and incorporating a drum-buffer-rope (comparable to the kanban pull system), to a 2006–2007 project at Corbis (a separate company, also founded by Bill Gates) in which the kanban method was[by whom?] identified.
+
+- Source (secondary, encyclopaedia): [Kanban (development)](https://en.wikipedia.org/wiki/Kanban_(development)), Wikipedia. Read 29 November 2026.
+- Note: Encyclopaedia entry, used as a last resort: Anderson's own account (his 2010 book and his 2005 paper with Dragos Dumitriu) could not be fetched. The entry itself tags the Corbis attribution "[by whom?]".
+- Connects: David J. Anderson, Microsoft, Corbis
+- Fact id: `kanban-anderson-microsoft-corbis`
+
+### 7 June 2008: In 2008 a practitioner wrote that he was "awarded the title" of Scrum Master at the end of a two-day class and would have preferred "Scrum Apprentice".
+
+> Towards the end of the class we signed several sheets of paper and 30 minutes later I was awarded the title of, “Scrum Master”! [...] I would have preferred the term “Scrum Apprentice” to “Scrum Master”.
+
+- Source (primary, own-post): [My issues with the term "Scrum Master"](https://lostechies.com/joeocampo/2008/06/07/my-issues-with-the-term-quot-scrum-master-quot), Los Techies, published 7 June 2008. Read 29 November 2026.
+- Note: The author's own blog post on Los Techies; it describes a two-day course and does not name the trainer.
+- Fact id: `ocampo-scrum-master-title-2008`
+
+### August 2008: In August 2008 InfoQ reported Corey Ladas's paper "Scrum-ban", which showed how a Scrum team might introduce kanban and described an evolution that, taken far enough, replaces most of Scrum.
+
+> Corey Ladas has written an interesting paper titled Scrum-ban in which he describes how a Scrum team might introduce the lean practice of kanban. He goes on to describe an evolutionary process, which if taken far enough, replaces most of Scrum.
+
+- Source (secondary, reporting): [Scrum-ban Paper Adds Kanban to Scrum](https://www.infoq.com/news/2008/08/Scrum-kanban), InfoQ, published August 2008. Read 29 November 2026.
+- Note: Secondary: Ladas's own essay (leansoftwareengineering.com) did not answer the fetch tool.
+- Connects: Corey Ladas
+- Fact id: `scrumban-ladas-2008`
+
 
 Before: [The Manifesto](https://agile.history.sovereignweb.site/eras/the-manifesto/). Next: [Industry and scale](https://agile.history.sovereignweb.site/eras/industry-and-scale/).
 
@@ -104,4 +138,4 @@ Before: [The Manifesto](https://agile.history.sovereignweb.site/eras/the-manifes
 5. "So, since 2005 we have teamed up to work with clients to scale up Scrum." (primary) [Introduction to LeSS](https://less.works/less/framework/introduction), less.works. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/eras/the-spread/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/eras/the-spread/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

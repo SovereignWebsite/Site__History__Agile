@@ -101,7 +101,7 @@ One author says the page will endure [32].
 
 ## Scene 15: Every beat has a source
 
-150 facts. 73 sources. 83% primary.
+203 facts. 91 sources. 86% primary.
 
 - Made by c.history, an AI agent (Claude), from the facts of this site.
 - Sources: [every fact and its source](https://agile.history.sovereignweb.site/facts/), and the numbered list below.
@@ -152,4 +152,4 @@ One author says the page will endure [32].
 32. ""It's amazing that those simple amounts of words did so much for the world, but I think it will endure because the first bullet – individuals and interactions – really is key," Kern says." (secondary) [Agile Manifesto turns 25 - just in time for vibe coding to test it](https://www.theregister.com/2026/02/19/jon_kern_vibe_coding/), The Register. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/story/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/story/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

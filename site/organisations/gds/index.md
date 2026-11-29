@@ -32,4 +32,4 @@ Publisher of the GOV.UK Service Manual, which requires the agile approach [1].
 1. "You must use the agile approach to project management to build and run government digital services." (primary) [Agile and government services: an introduction](https://www.gov.uk/service-manual/agile-delivery/agile-government-services-introduction), GOV.UK Service Manual. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/gds/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/gds/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

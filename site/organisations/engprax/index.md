@@ -48,4 +48,4 @@ Consultancy that published the 2024 "268%" study [1].
 1. "Study consisting of 600 UK and US software engineers finds projects adopting Agile Manifesto practices are 268% more likely to fail than those which do the opposite." (primary) [268% Higher Failure Rates for Agile Software Projects, Study Finds](https://www.engprax.com/post/268-higher-failure-rates-for-agile-software-projects-study-finds), Engprax. Read 27 November 2026. Disputed.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/engprax/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/engprax/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

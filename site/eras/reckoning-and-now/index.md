@@ -14,6 +14,33 @@ The 2020 Scrum Guide tried to become less prescriptive [1], a former employee wr
 - Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide
 - Fact id: `scrum-guide-2020-less-prescriptive`
 
+### 2020: Among the prescriptive passages the 2020 guide removed or softened were the Daily Scrum questions.
+
+> by removing or softening prescriptive language. e.g. removed Daily Scrum questions
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-no-daily-questions`
+
+### 2020: The revision history says the 2020 guide removed the separate Development Team, which had led to "us and them" behaviour, leaving one Scrum Team with three accountabilities: Product Owner, Scrum Master and Developers.
+
+> The goal was to eliminate the concept of a separate team within a team that has led to “proxy” or "us and them” behavior between the PO and Dev Team. There is now just one Scrum Team focused on the same objective, with three different sets of accountabilities: PO, SM, and Developers.
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-one-team`
+
+### 2020: The revision history says the Product Goal was new in 2020, and that the Sprint Goal and Definition of Done had earlier been "not quite artifacts".
+
+> The 2020 Scrum Guide introduces the concept of a Product Goal to provide focus for the Scrum Team toward a larger valuable objective. [...] Previous Scrum Guides described Sprint Goal and Definition of Done without really giving them an identity. They were not quite artifacts but were somewhat attached to artifacts.
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-product-goal-new`
+
 ### 2020: The Scrum Guide revision history lists changes between the 2010, 2011, 2013, 2016, 2017 and 2020 versions.
 
 > Changes between 2017 and 2020 Scrum Guides [...] Changes between 2016 and 2017 Scrum Guides [...] Changes between 2013 and 2016 Scrum Guides [...] Changes between 2011 and 2013 Scrum Guides [...] Changes between 2010 and 2011 Scrum Guides
@@ -38,6 +65,143 @@ The 2020 Scrum Guide tried to become less prescriptive [1], a former employee wr
 - Source (primary, document): [DoD Instruction 5000.87: Operation of the Software Acquisition Pathway](https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500087p.PDF), U.S. Department of Defense, published 2 October 2020. Read 27 November 2026.
 - Connects: U.S. Department of Defense, DoD Instruction 5000.87
 - Fact id: `dodi-5000-87-2020`
+
+### November 2020: The 2020 guide defines the Product Backlog as an emergent, ordered list and the single source of the team's work, and the Sprint Backlog as the Sprint Goal, the selected items and a plan.
+
+> The Product Backlog is an emergent, ordered list of what is needed to improve the product. It is the single source of work undertaken by the Scrum Team. [...] The Sprint Backlog is composed of the Sprint Goal (why), the set of Product Backlog items selected for the Sprint (what), as well as an actionable plan for delivering the Increment (how).
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-backlogs`
+
+### November 2020: In the 2020 guide each artefact carries a commitment: the Product Goal for the Product Backlog, the Sprint Goal for the Sprint Backlog, and the Definition of Done for the Increment.
+
+> For the Product Backlog it is the Product Goal. For the Sprint Backlog it is the Sprint Goal. For the Increment it is the Definition of Done.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-commitments`
+
+### November 2020: The 2020 guide makes the Daily Scrum a 15-minute event for the Developers, held at the same time and place every working day of the Sprint.
+
+> The Daily Scrum is a 15-minute event for the Developers of the Scrum Team. To reduce complexity, it is held at the same time and place every working day of the Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-daily-scrum`
+
+### November 2020: The 2020 Scrum Guide defines Scrum as a lightweight framework for generating value through adaptive solutions to complex problems.
+
+> Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-definition`
+
+### November 2020: The 2020 guide says Scrum is founded on empiricism and lean thinking, and that its events rest on three pillars: transparency, inspection and adaptation.
+
+> Scrum is founded on empiricism and lean thinking. Empiricism asserts that knowledge comes from experience and making decisions based on what is observed. [...] These events work because they implement the empirical Scrum pillars of transparency, inspection, and adaptation.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-empiricism`
+
+### November 2020: The 2020 guide honours Individual Inc., Newspage, Fidelity Investments and IDX as the first places where Scrum was tried and proven.
+
+> To honor the first places where it was tried and proven, we recognize Individual Inc., Newspage, Fidelity Investments, and IDX (now GE Medical).
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Note: The guide does not name Easel Corporation, where Sutherland places the first Scrum team in 1993 (see scrum-first-team-easel-1993).
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-first-places`
+
+### November 2020: The 2020 guide says Scrum is free, and the guide is offered under the Creative Commons Attribution Share-Alike licence.
+
+> Scrum is free and offered in this Guide. [...] This publication is offered for license under the Attribution Share-Alike license of Creative Commons
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-free-licence`
+
+### November 2020: The 2020 guide calls the framework immutable and says that implementing only parts of Scrum is possible but the result is not Scrum.
+
+> The Scrum framework, as outlined herein, is immutable. While implementing only parts of Scrum is possible, the result is not Scrum.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-immutable`
+
+### November 2020: The 2020 guide says an Increment must be usable, and that work is not part of an Increment unless it meets the Definition of Done.
+
+> An Increment is a concrete stepping stone toward the Product Goal. [...] In order to provide value, the Increment must be usable. [...] Work cannot be considered part of an Increment unless it meets the Definition of Done.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-increment`
+
+### November 2020: The 2020 guide makes the Product Owner accountable for maximising the value of the product, and says the Product Owner is one person, not a committee.
+
+> The Product Owner is accountable for maximizing the value of the product resulting from the work of the Scrum Team. [...] The Product Owner is one person, not a committee.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-product-owner`
+
+### November 2020: The 2020 guide says the Sprint Retrospective plans ways to increase quality and effectiveness, concludes the Sprint, and is time-boxed to at most three hours for a one-month Sprint.
+
+> The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness. [...] The Sprint Retrospective concludes the Sprint. It is timeboxed to a maximum of three hours for a one-month Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-retrospective`
+
+### November 2020: The 2020 guide makes the Scrum Master accountable for establishing Scrum and for the team's effectiveness, and calls Scrum Masters "true leaders who serve".
+
+> The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide. [...] The Scrum Master is accountable for the Scrum Team’s effectiveness. [...] Scrum Masters are true leaders who serve the Scrum Team and the larger organization.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-scrum-master`
+
+### November 2020: Under the 2020 guide a Scrum Team is one Scrum Master, one Product Owner and the Developers, with no sub-teams or hierarchies, and typically ten people or fewer.
+
+> The Scrum Team consists of one Scrum Master, one Product Owner, and Developers. Within a Scrum Team, there are no sub-teams or hierarchies. [...] typically 10 or fewer people.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-scrum-team`
+
+### November 2020: The 2020 guide makes Sprints fixed-length events of one month or less, each starting immediately after the previous one ends.
+
+> Sprints are the heartbeat of Scrum, where ideas are turned into value. They are fixed length events of one month or less to create consistency. A new Sprint starts immediately after the conclusion of the previous Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-sprint`
+
+### November 2020: The 2020 guide gives Sprint Planning three topics (why, what and how) and a time-box of at most eight hours for a one-month Sprint.
+
+> Topic One: Why is this Sprint valuable? [...] Topic Two: What can be Done this Sprint? [...] Topic Three: How will the chosen work get done? [...] Sprint Planning is timeboxed to a maximum of eight hours for a one-month Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-sprint-planning`
+
+### November 2020: The 2020 guide calls the Sprint Review a working session rather than a presentation, time-boxed to at most four hours for a one-month Sprint.
+
+> The Sprint Review is a working session and the Scrum Team should avoid limiting it to a presentation. The Sprint Review is the second to last event of the Sprint and is timeboxed to a maximum of four hours for a one-month Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-sprint-review`
+
+### November 2020: The 2020 guide speaks of working in Sprints at a sustainable pace.
+
+> Working in Sprints at a sustainable pace improves the Scrum Team’s focus and consistency.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-sustainable-pace`
 
 ### 8 April 2021: In the same 2021 conversation Fowler said Agile was everywhere, but that what one sees everywhere is a faux Agile rather than the real thing.
 
@@ -161,6 +325,15 @@ The 2020 Scrum Guide tried to become less prescriptive [1], a former employee wr
 - Connects: Project Management Institute (PMI), Agile Alliance
 - Fact id: `pmi-agile-alliance-agreement-2024`
 
+### 2025: The Kanban Guide by Daniel Vacanti and John Coleman defines Kanban as a strategy for optimising the flow of value through a process, made of three practices.
+
+> Kanban is a strategy for optimizing the flow of value through a process. It comprises the following three practices working in tandem:
+
+- Source (primary, document): [The Kanban Guide (2025 edition)](https://prokanban.org/the-kanban-guide/), ProKanban.org, published 2025. Read 29 November 2026.
+- Note: Read on ProKanban.org, which says it renders the 2025 edition verbatim; the guide carries the notice "© 2019-2025 Orderly Disruption Limited, Daniel S. Vacanti, Inc." and the CC BY-SA 4.0 licence. Authorship (John Coleman and Daniel Vacanti) is from kanbanguides.org.
+- Connects: Daniel S. Vacanti, John Coleman, ProKanban.org, The Kanban Guide
+- Fact id: `kanban-guide-2025-definition`
+
 ### 2025: In its 2025 annual report the Scrum Alliance describes itself as a global community of nearly 1.8 million professionals.
 
 > As a global community of nearly 1.8 million professionals
@@ -250,6 +423,39 @@ The 2020 Scrum Guide tried to become less prescriptive [1], a former employee wr
 - Connects: Jon Kern, Manifesto for Agile Software Development
 - Fact id: `kern-2026-manifesto-will-endure`
 
+### November 2026: Kanban University's guide says boards are the most common way to visualise a Kanban system and that limiting work in progress creates a pull system, drawing in new work only when there is capacity.
+
+> Kanban boards are the most common way to visualize a Kanban system. Work is pulled from left to right [...] It also creates a pull system: new work is drawn in only when there is capacity
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-board-pull`
+
+### November 2026: Kanban University's guide lists six general practices: visualise, limit work in progress, manage flow, make policies explicit, implement feedback loops, and improve collaboratively.
+
+> Visualize [...] Limit Work in Progress (WIP) [...] Manage Flow [...] Make Policies Explicit [...] Implement Feedback Loops [...] Improve Collaboratively, Evolve Experimentally
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Note: Read in version 2.1 of the guide (November 2026), which says its content is unchanged from the previous edition; the earlier edition's date was not found.
+- Connects: Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-method-practices`
+
+### November 2026: Kanban University says that starting Kanban needs no reorganisation and no new job titles or roles.
+
+> No reorganisation is required to begin improving. No one needs a new job title, role, or set of responsibilities.
+
+- Source (primary, document): [About Kanban University](https://kanban.university/about/), Kanban University. Read 29 November 2026.
+- Connects: Kanban University
+- Fact id: `kanban-no-new-roles`
+
+### November 2026: Kanban University says Kanban is neither a methodology nor a process framework, and that the choice is never Kanban versus a framework but Kanban added to an existing way of working.
+
+> Kanban is not a methodology nor a process framework. Rather, it is a management method or approach that should be applied to an existing process or way of working. There is never a question of using Kanban versus a given methodology or framework. Rather, it is always adding Kanban using an existing methodology, framework, or way of working.
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-not-a-methodology`
+
 ### November 2026: Scaled Agile's own page said, when read in November 2026, that more than 1,000,000 practitioners had been trained in SAFe and more than 20,000 enterprises had adopted it.
 
 > has been adopted by more than 20,000 enterprises across the globe. More than 1,000,000 practitioners have been trained through a role-based curriculum
@@ -268,6 +474,15 @@ The 2020 Scrum Guide tried to become less prescriptive [1], a former employee wr
 - Connects: Scrum.org
 - Fact id: `scrum-org-certified-count-2026`
 
+### November 2026: Toyota's own page on its production system credits Taiichi Ohno (1912 to 1990), backed by Eiji Toyoda, with helping establish the Toyota Production System and creating the basic framework for Just-in-Time.
+
+> With strong backing from Eiji Toyoda, Taiichi Ohno built the foundation of the Toyota spirit of monozukuri by helping establish the Toyota Production System, and creating the basic framework for the Just-in-Time method.
+
+- Source (primary, document): [Toyota Production System](https://global.toyota/en/company/vision-and-philosophy/production-system/), Toyota Motor Corporation. Read 29 November 2026.
+- Note: The page gives Ohno's dates (1912 to 1990) but no date for his work, so the fact is dated to when Toyota's page was read. The page does not use the word kanban.
+- Connects: Taiichi Ohno, Toyota Motor Corporation
+- Fact id: `toyota-ohno-jit-framework`
+
 
 Before: [Industry and scale](https://agile.history.sovereignweb.site/eras/industry-and-scale/).
 
@@ -280,4 +495,4 @@ Before: [Industry and scale](https://agile.history.sovereignweb.site/eras/indust
 5. "is marking the 25th anniversary of the Agile Manifesto by convening clients, practitioners and industry leaders for the Future of Software Development Retreat. [...] Taking place February 1–3 in Park City, Utah" (primary) [Thoughtworks marks 25th anniversary of Agile Manifesto with Future of Software Development Retreat](https://www.thoughtworks.com/en-us/about-us/news/2026/future-of-software-development-retreat), Thoughtworks. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/eras/reckoning-and-now/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/eras/reckoning-and-now/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

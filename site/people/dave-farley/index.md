@@ -32,4 +32,4 @@ Co-author of Continuous Delivery [1].
 1. "The book by Jez Humble and Dave Farley is the foundation book on this topic [...] Continuous Delivery builds on this, dealing with the final stages required for production deployment." (primary) [Continuous Delivery](https://martinfowler.com/bliki/ContinuousDelivery.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/dave-farley/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/dave-farley/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

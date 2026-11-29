@@ -43,4 +43,4 @@ Author of The Cathedral and the Bazaar [1].
 1. "Revision 1.1621 May 1997esr First official presentation at the Linux Kongress." (primary) [The Cathedral and the Bazaar (version 3.0, title page and revision history)](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/), catb.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/eric-raymond/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/eric-raymond/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

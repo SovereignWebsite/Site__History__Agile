@@ -32,6 +32,74 @@
    "quote_status": "verified"
   },
   {
+   "date": "1938",
+   "fact": "toyota-jit-koromo-1938",
+   "claim": "Toyota's own history says Kiichiro Toyoda proposed Just-in-Time production when the Koromo Plant began operating, the beginning of Just-in-Time in the Toyota Production System.",
+   "era": "iterative-roots",
+   "threads": [
+    "kanban"
+   ],
+   "people": [
+    "kiichiro-toyoda"
+   ],
+   "organisations": [
+    "toyota"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "archive",
+    "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section4/item5.html",
+    "title": "75 Years of Toyota: Item 5. The Origins of Just-in-Time"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1954",
+   "fact": "toyota-kanban-card",
+   "claim": "Toyota's history says the supermarket method became the Kanban System by adding a production instruction card, and then the Just-in-Time system of producing only what is needed, when it is needed.",
+   "era": "iterative-roots",
+   "threads": [
+    "kanban"
+   ],
+   "people": [],
+   "organisations": [
+    "toyota"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "archive",
+    "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html",
+    "title": "75 Years of Toyota: Item 4. Supermarket Method"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1954",
+   "fact": "toyota-supermarket-method-1954",
+   "claim": "Toyota's history says it introduced the \"supermarket method\" in 1954, treating each later process as a customer that takes parts from the earlier process, after reading of the method at a Lockheed aircraft plant.",
+   "era": "iterative-roots",
+   "threads": [
+    "kanban"
+   ],
+   "people": [],
+   "organisations": [
+    "toyota"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "archive",
+    "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html",
+    "title": "75 Years of Toyota: Item 4. Supermarket Method"
+   },
+   "quote_status": "verified"
+  },
+  {
    "date": "1957",
    "fact": "incremental-development-1957",
    "claim": "Gerald Weinberg recalled, in a personal communication quoted by Larman and Basili, that his team was doing incremental development as early as 1957 in Los Angeles.",
@@ -54,6 +122,28 @@
     "kind": "report",
     "url": "https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf",
     "title": "Iterative and Incremental Development: A Brief History"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1963",
+   "fact": "toyota-kanban-1963",
+   "claim": "Toyota's chronological table records that production control using kanban began in 1963.",
+   "era": "iterative-roots",
+   "threads": [
+    "kanban"
+   ],
+   "people": [],
+   "organisations": [
+    "toyota"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "archive",
+    "url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html",
+    "title": "75 Years of Toyota: Overall Chronological Table, 1961-1970"
    },
    "quote_status": "verified"
   },
@@ -137,7 +227,8 @@
    "claim": "In January 1986 Hirotaka Takeuchi and Ikujiro Nonaka wrote in Harvard Business Review that winning at new product development now also took speed and flexibility.",
    "era": "iterative-roots",
    "threads": [
-    "methods-before-2001"
+    "methods-before-2001",
+    "scrum"
    ],
    "people": [
     "hirotaka-takeuchi",
@@ -153,6 +244,192 @@
     "kind": "document",
     "url": "https://hbr.org/1986/01/the-new-new-product-development-game",
     "title": "The New New Product Development Game"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1993",
+   "fact": "scrum-daily-meeting-from-borland",
+   "claim": "Sutherland wrote that the first Scrum meeting was prompted by James Coplien's paper on Borland's Quattro Pro team and its intensive daily meetings.",
+   "era": "lightweight-methods",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "jeff-sutherland",
+    "james-coplien"
+   ],
+   "organisations": [
+    "easel-corporation"
+   ],
+   "events": [],
+   "documents": [
+    "scrum-papers"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "http://jeffsutherland.com/scrumpapers.pdf",
+    "title": "The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1993",
+   "fact": "scrum-easel-first-roles",
+   "claim": "Sutherland wrote that his Easel team defined the Scrum roles, hired the first Product Owner and Scrum Master, and developed the first Product Backlog and Sprint Backlog.",
+   "era": "lightweight-methods",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "jeff-sutherland"
+   ],
+   "organisations": [
+    "easel-corporation"
+   ],
+   "events": [],
+   "documents": [
+    "scrum-papers"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "http://jeffsutherland.com/scrumpapers.pdf",
+    "title": "The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1993",
+   "fact": "scrum-easel-meetings-under-30-minutes",
+   "claim": "In a 2006 interview Sutherland said the first team's daily meetings were kept short, typically under 30 minutes, and restricted to the three questions.",
+   "era": "lightweight-methods",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "jeff-sutherland"
+   ],
+   "organisations": [
+    "easel-corporation"
+   ],
+   "events": [],
+   "documents": [
+    "scrum-papers"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "http://jeffsutherland.com/scrumpapers.pdf",
+    "title": "The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1993",
+   "fact": "scrum-easel-monthly-sprints",
+   "claim": "By Sutherland's account the first Scrum committed to a date six months out and split the work into six 30-day Sprints, which became the first Product Backlog.",
+   "era": "lightweight-methods",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "jeff-sutherland"
+   ],
+   "organisations": [
+    "easel-corporation"
+   ],
+   "events": [],
+   "documents": [
+    "scrum-papers"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "http://jeffsutherland.com/scrumpapers.pdf",
+    "title": "The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1993",
+   "fact": "scrum-easel-three-questions",
+   "claim": "Sutherland wrote that the three Scrum questions were used in the very first Sprint.",
+   "era": "lightweight-methods",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "jeff-sutherland"
+   ],
+   "organisations": [
+    "easel-corporation"
+   ],
+   "events": [],
+   "documents": [
+    "scrum-papers"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "http://jeffsutherland.com/scrumpapers.pdf",
+    "title": "The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1993",
+   "fact": "scrum-first-team-easel-1993",
+   "claim": "Sutherland wrote that Scrum for software teams was developed at Easel Corporation in 1993, where his team built an object-oriented design tool.",
+   "era": "lightweight-methods",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "jeff-sutherland"
+   ],
+   "organisations": [
+    "easel-corporation"
+   ],
+   "events": [],
+   "documents": [
+    "scrum-papers"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "http://jeffsutherland.com/scrumpapers.pdf",
+    "title": "The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1993",
+   "fact": "scrum-team-read-takeuchi-nonaka-1993",
+   "claim": "Sutherland wrote that in 1993 the first Scrum team read Takeuchi and Nonaka's \"The New New Product Development Game\".",
+   "era": "lightweight-methods",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "jeff-sutherland",
+    "hirotaka-takeuchi",
+    "ikujiro-nonaka"
+   ],
+   "organisations": [
+    "easel-corporation"
+   ],
+   "events": [],
+   "documents": [
+    "scrum-papers",
+    "new-new-product-development-game"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "http://jeffsutherland.com/scrumpapers.pdf",
+    "title": "The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework"
    },
    "quote_status": "verified"
   },
@@ -185,11 +462,38 @@
   },
   {
    "date": "1995",
-   "fact": "scrum-1995-named-after-rugby",
-   "claim": "Schwaber's paper names the method after the scrum in rugby and credits Takeuchi and Nonaka's 1986 article for the term.",
+   "fact": "schwaber-1995-sprint",
+   "claim": "Schwaber's 1995 paper defines a Sprint as development activities over a pre-defined period, usually one to four weeks, each followed by a review.",
    "era": "lightweight-methods",
    "threads": [
-    "methods-before-2001"
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber"
+   ],
+   "organisations": [],
+   "events": [
+    "oopsla-1995"
+   ],
+   "documents": [
+    "scrum-1995-paper"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "http://www.jeffsutherland.org/oopsla/schwapub.pdf",
+    "title": "SCRUM Development Process"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "1995",
+   "fact": "scrum-1995-named-after-rugby",
+   "claim": "Schwaber's paper names the method after the scrum in rugby, a tight formation of forwards, and credits Takeuchi and Nonaka's 1986 article for the term.",
+   "era": "lightweight-methods",
+   "threads": [
+    "methods-before-2001",
+    "scrum"
    ],
    "people": [
     "ken-schwaber",
@@ -242,7 +546,8 @@
    "claim": "Ken Schwaber and Jeff Sutherland say they developed Scrum in the early 1990s and first presented it together at the OOPSLA conference in 1995.",
    "era": "lightweight-methods",
    "threads": [
-    "methods-before-2001"
+    "methods-before-2001",
+    "scrum"
    ],
    "people": [
     "ken-schwaber",
@@ -1681,7 +1986,8 @@
    "era": "the-spread",
    "threads": [
     "the-spread",
-    "certification-industry"
+    "certification-industry",
+    "the-practices-debate"
    ],
    "people": [
     "mike-cohn",
@@ -1835,7 +2141,8 @@
    "claim": "InfoQ reported that David Anderson introduced an electronic kanban system at Microsoft in 2004 and extended the technique at Corbis.",
    "era": "the-spread",
    "threads": [
-    "the-spread"
+    "the-spread",
+    "kanban"
    ],
    "people": [
     "david-anderson"
@@ -1850,6 +2157,28 @@
     "kind": "reporting",
     "url": "https://www.infoq.com/news/2009/03/kanban-for-software",
     "title": "Presentation: A Kanban System for Software Engineering"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2004-04-30",
+   "fact": "fowler-agile-certification-2004",
+   "claim": "In 2004 Fowler wrote that capable developers saw little correlation between certification and competence, and that agile teams adapting their own process made certification harder to design.",
+   "era": "the-spread",
+   "threads": [
+    "the-practices-debate"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "own-post",
+    "url": "https://martinfowler.com/bliki/AgileCertification.html",
+    "title": "Agile Certification"
    },
    "quote_status": "verified"
   },
@@ -1897,6 +2226,74 @@
     "kind": "press-release",
     "url": "https://www.eclipse.org/org/press-release/20051019cunningham.html",
     "title": "Ward Cunningham Joins the Eclipse Foundation"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2006",
+   "fact": "kanban-anderson-microsoft-corbis",
+   "claim": "Wikipedia summarises Anderson's 2010 book as tracing the approach from a 2004 Microsoft project using drum-buffer-rope to a 2006 to 2007 project at Corbis.",
+   "era": "the-spread",
+   "threads": [
+    "kanban"
+   ],
+   "people": [
+    "david-anderson"
+   ],
+   "organisations": [
+    "microsoft",
+    "corbis"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "secondary",
+    "kind": "encyclopaedia",
+    "url": "https://en.wikipedia.org/wiki/Kanban_(development)",
+    "title": "Kanban (development)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2008-06-07",
+   "fact": "ocampo-scrum-master-title-2008",
+   "claim": "In 2008 a practitioner wrote that he was \"awarded the title\" of Scrum Master at the end of a two-day class and would have preferred \"Scrum Apprentice\".",
+   "era": "the-spread",
+   "threads": [
+    "the-practices-debate"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "own-post",
+    "url": "https://lostechies.com/joeocampo/2008/06/07/my-issues-with-the-term-quot-scrum-master-quot",
+    "title": "My issues with the term \"Scrum Master\""
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2008-08",
+   "fact": "scrumban-ladas-2008",
+   "claim": "In August 2008 InfoQ reported Corey Ladas's paper \"Scrum-ban\", which showed how a Scrum team might introduce kanban and described an evolution that, taken far enough, replaces most of Scrum.",
+   "era": "the-spread",
+   "threads": [
+    "kanban",
+    "the-practices-debate"
+   ],
+   "people": [
+    "corey-ladas"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "secondary",
+    "kind": "reporting",
+    "url": "https://www.infoq.com/news/2008/08/Scrum-kanban",
+    "title": "Scrum-ban Paper Adds Kanban to Scrum"
    },
    "quote_status": "verified"
   },
@@ -2054,7 +2451,8 @@
    "era": "industry-and-scale",
    "threads": [
     "critiques-from-the-authors",
-    "the-spread"
+    "the-spread",
+    "the-practices-debate"
    ],
    "people": [
     "martin-fowler"
@@ -2078,7 +2476,8 @@
    "claim": "Fowler passed on the Extreme Programmers' joke that Scrum is XP without the technical practices that make it work.",
    "era": "industry-and-scale",
    "threads": [
-    "critiques-from-the-authors"
+    "critiques-from-the-authors",
+    "the-practices-debate"
    ],
    "people": [
     "martin-fowler"
@@ -2156,6 +2555,31 @@
    "quote_status": "verified"
   },
   {
+   "date": "2009-12-21",
+   "fact": "kniberg-skarin-kanban-and-scrum-2009",
+   "claim": "Henrik Kniberg and Mattias Skarin's 2009 book compared Kanban and Scrum \"for understanding, not for judgement\".",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-practices-debate"
+   ],
+   "people": [
+    "henrik-kniberg",
+    "mattias-skarin"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "kanban-and-scrum-book"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "book",
+    "url": "https://www.infoq.com/minibooks/kanban-scrum-minibook",
+    "title": "Kanban and Scrum - Making the Most of Both"
+   },
+   "quote_status": "verified"
+  },
+  {
    "date": "2010",
    "fact": "continuous-delivery-book-2010",
    "claim": "Jez Humble's site dates the Continuous Delivery book to 2010.",
@@ -2204,11 +2628,62 @@
   },
   {
    "date": "2010",
+   "fact": "kanban-method-anderson-2010",
+   "claim": "Kanban University says the Kanban Method is based on David J. Anderson's 2010 book and has its roots in lean manufacturing.",
+   "era": "industry-and-scale",
+   "threads": [
+    "kanban"
+   ],
+   "people": [
+    "david-anderson"
+   ],
+   "organisations": [
+    "kanban-university"
+   ],
+   "events": [],
+   "documents": [
+    "kanban-method-guide"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://kanban.university/kanban-guide/",
+    "title": "The Official Guide to the Kanban Method"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2010",
+   "fact": "kanban-university-founded-2010",
+   "claim": "Kanban University says it was founded in 2010 by David J. Anderson and others as the home of the Kanban Method.",
+   "era": "industry-and-scale",
+   "threads": [
+    "kanban"
+   ],
+   "people": [
+    "david-anderson"
+   ],
+   "organisations": [
+    "kanban-university"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://kanban.university/about/",
+    "title": "About Kanban University"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2010",
    "fact": "scrum-guide-first-2010",
    "claim": "Schwaber and Sutherland wrote the first version of the Scrum Guide in 2010.",
    "era": "industry-and-scale",
    "threads": [
-    "the-spread"
+    "the-spread",
+    "scrum"
    ],
    "people": [
     "ken-schwaber",
@@ -2253,6 +2728,54 @@
    "quote_status": "verified"
   },
   {
+   "date": "2011",
+   "fact": "scrum-guide-2011-ordered-no-chickens",
+   "claim": "The 2011 revision made the Product Backlog \"ordered\" rather than \"prioritized\" and removed the reference to chickens and pigs.",
+   "era": "industry-and-scale",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/revisions.html",
+    "title": "Scrum Guide Revision History"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2011-03-28",
+   "fact": "fowler-certification-canker-2011",
+   "claim": "In 2011 Fowler called lousy certifications \"a canker to our profession\", while sympathising with trainers who offer them to bring people to a valuable course.",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-practices-debate"
+   ],
+   "people": [
+    "martin-fowler"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "own-post",
+    "url": "https://martinfowler.com/bliki/CertificationCompetenceCorrelation.html",
+    "title": "Certification Competence Correlation"
+   },
+   "quote_status": "verified"
+  },
+  {
    "date": "2011-05-24",
    "fact": "beck-2011-fine-for-its-time",
    "claim": "Asked ten years on what he would change in the Manifesto, Kent Beck told SD Times it was fine for its time and that delivering working software is not valuable if working software is not what is most needed.",
@@ -2271,6 +2794,26 @@
     "kind": "interview",
     "url": "https://sdtimes.com/agile/ten-years-after-snowbird-kent-beck-looks-down-the-path-for-agile/",
     "title": "Ten years after Snowbird, Kent Beck looks down the path for agile"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2012-07-30",
+   "fact": "kanban-team-sprint-tempo-2012",
+   "claim": "A director of software development quoted by CIO in 2012 welcomed the end of end-of-sprint crunches when his teams moved to Kanban, but worried that losing sprint boundaries lost a sense of urgency.",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-practices-debate"
+   ],
+   "people": [],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "secondary",
+    "kind": "reporting",
+    "url": "https://www.cio.com/article/2393677/how-the-kanban-method-changes-software-engineering.html",
+    "title": "How the Kanban Method Changes Software Engineering"
    },
    "quote_status": "verified"
   },
@@ -2325,6 +2868,32 @@
     "kind": "document",
     "url": "https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf",
     "title": "Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2013",
+   "fact": "scrum-guide-2013-sprint-goal",
+   "claim": "The 2013 revision made Sprint Planning one event, formally included the Sprint Goal, and spoke of refining rather than grooming the Product Backlog.",
+   "era": "industry-and-scale",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/revisions.html",
+    "title": "Scrum Guide Revision History"
    },
    "quote_status": "verified"
   },
@@ -2694,6 +3263,32 @@
    "quote_status": "verified"
   },
   {
+   "date": "2016",
+   "fact": "scrum-guide-2016-values",
+   "claim": "The 2016 revision added a section on the Scrum Values: commitment, courage, focus, openness and respect.",
+   "era": "industry-and-scale",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/revisions.html",
+    "title": "Scrum Guide Revision History"
+   },
+   "quote_status": "verified"
+  },
+  {
    "date": "2016-02-16",
    "fact": "govuk-must-use-agile",
    "claim": "The GOV.UK Service Manual says UK government digital services must be built and run with the agile approach.",
@@ -2748,7 +3343,8 @@
    "claim": "In September 2016 Ron Jeffries named \"Dark Scrum\": Scrum that, too often, seems to oppress people rather than help them.",
    "era": "industry-and-scale",
    "threads": [
-    "critiques-from-the-authors"
+    "critiques-from-the-authors",
+    "the-practices-debate"
    ],
    "people": [
     "ron-jeffries"
@@ -2772,7 +3368,8 @@
    "claim": "Jeffries added that Scrum done even fairly well is a good framework, and that Dark Scrum is the reality falling short.",
    "era": "industry-and-scale",
    "threads": [
-    "critiques-from-the-authors"
+    "critiques-from-the-authors",
+    "the-practices-debate"
    ],
    "people": [
     "ron-jeffries"
@@ -2787,6 +3384,32 @@
     "kind": "own-post",
     "url": "https://ronjeffries.com/articles/016-09ff/defense/",
     "title": "Dark Scrum"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2017-11",
+   "fact": "scrum-guide-2017-servant-leader",
+   "claim": "The November 2017 Scrum Guide described the Scrum Master as a servant-leader for the Scrum Team.",
+   "era": "industry-and-scale",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2017"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf",
+    "title": "The Scrum Guide (November 2017)"
    },
    "quote_status": "verified"
   },
@@ -2822,7 +3445,8 @@
    "era": "industry-and-scale",
    "threads": [
     "critiques-from-the-authors",
-    "certification-industry"
+    "certification-industry",
+    "the-practices-debate"
    ],
    "people": [
     "ron-jeffries"
@@ -2947,6 +3571,28 @@
    "quote_status": "verified"
   },
   {
+   "date": "2018-08-30",
+   "fact": "adzic-sprint-treadmill-2018",
+   "claim": "In 2018 Gojko Adzic wrote that the sprint metaphor had taken on a dangerous literal meaning, with teams running at full speed on a continuous treadmill, and urged a return to XP's \"iterations\".",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-practices-debate"
+   ],
+   "people": [
+    "gojko-adzic"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "own-post",
+    "url": "https://gojko.net/2018/08/30/sprints-marathons-root-canals.html",
+    "title": "Sprints, marathons and root canals"
+   },
+   "quote_status": "verified"
+  },
+  {
    "date": "2018-10",
    "fact": "dib-detecting-agile-bs-2018",
    "claim": "In October 2018 the U.S. Defense Innovation Board published a guide for telling real agile projects from waterfall ones \"in agile clothing\", since nearly every Department of Defense software project was now called agile.",
@@ -2967,6 +3613,28 @@
     "kind": "document",
     "url": "https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/DIB_DETECTING_AGILE_BS_2018.10.05.PDF",
     "title": "DIB Guide: Detecting Agile BS"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2018-10-02",
+   "fact": "flemm-scrum-master-title-2018",
+   "claim": "In 2018 a Scrum Master writing on the Scrum.org blog said people saw the Scrum Master title as too ordinary and too cheap, and that Scrum Masters were calling themselves Agile Coaches instead.",
+   "era": "industry-and-scale",
+   "threads": [
+    "the-practices-debate"
+   ],
+   "people": [],
+   "organisations": [
+    "scrum-org"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "own-post",
+    "url": "https://www.scrum.org/resources/blog/scrum-master-great-job-title",
+    "title": "Scrum Master is a great job title"
    },
    "quote_status": "verified"
   },
@@ -3004,7 +3672,8 @@
    "era": "reckoning-and-now",
    "threads": [
     "the-spread",
-    "state-now"
+    "state-now",
+    "scrum"
    ],
    "people": [
     "ken-schwaber",
@@ -3025,11 +3694,90 @@
   },
   {
    "date": "2020",
+   "fact": "scrum-guide-2020-no-daily-questions",
+   "claim": "Among the prescriptive passages the 2020 guide removed or softened were the Daily Scrum questions.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/revisions.html",
+    "title": "Scrum Guide Revision History"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020",
+   "fact": "scrum-guide-2020-one-team",
+   "claim": "The revision history says the 2020 guide removed the separate Development Team, which had led to \"us and them\" behaviour, leaving one Scrum Team with three accountabilities: Product Owner, Scrum Master and Developers.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/revisions.html",
+    "title": "Scrum Guide Revision History"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020",
+   "fact": "scrum-guide-2020-product-goal-new",
+   "claim": "The revision history says the Product Goal was new in 2020, and that the Sprint Goal and Definition of Done had earlier been \"not quite artifacts\".",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/revisions.html",
+    "title": "Scrum Guide Revision History"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020",
    "fact": "scrum-guide-revisions-list",
    "claim": "The Scrum Guide revision history lists changes between the 2010, 2011, 2013, 2016, 2017 and 2020 versions.",
    "era": "reckoning-and-now",
    "threads": [
-    "the-spread"
+    "the-spread",
+    "scrum"
    ],
    "people": [],
    "organisations": [],
@@ -3094,6 +3842,451 @@
     "kind": "document",
     "url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500087p.PDF",
     "title": "DoD Instruction 5000.87: Operation of the Software Acquisition Pathway"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-backlogs",
+   "claim": "The 2020 guide defines the Product Backlog as an emergent, ordered list and the single source of the team's work, and the Sprint Backlog as the Sprint Goal, the selected items and a plan.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-commitments",
+   "claim": "In the 2020 guide each artefact carries a commitment: the Product Goal for the Product Backlog, the Sprint Goal for the Sprint Backlog, and the Definition of Done for the Increment.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-daily-scrum",
+   "claim": "The 2020 guide makes the Daily Scrum a 15-minute event for the Developers, held at the same time and place every working day of the Sprint.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-definition",
+   "claim": "The 2020 Scrum Guide defines Scrum as a lightweight framework for generating value through adaptive solutions to complex problems.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-empiricism",
+   "claim": "The 2020 guide says Scrum is founded on empiricism and lean thinking, and that its events rest on three pillars: transparency, inspection and adaptation.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-first-places",
+   "claim": "The 2020 guide honours Individual Inc., Newspage, Fidelity Investments and IDX as the first places where Scrum was tried and proven.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-free-licence",
+   "claim": "The 2020 guide says Scrum is free, and the guide is offered under the Creative Commons Attribution Share-Alike licence.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-immutable",
+   "claim": "The 2020 guide calls the framework immutable and says that implementing only parts of Scrum is possible but the result is not Scrum.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum",
+    "the-practices-debate"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-increment",
+   "claim": "The 2020 guide says an Increment must be usable, and that work is not part of an Increment unless it meets the Definition of Done.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-product-owner",
+   "claim": "The 2020 guide makes the Product Owner accountable for maximising the value of the product, and says the Product Owner is one person, not a committee.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-retrospective",
+   "claim": "The 2020 guide says the Sprint Retrospective plans ways to increase quality and effectiveness, concludes the Sprint, and is time-boxed to at most three hours for a one-month Sprint.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-scrum-master",
+   "claim": "The 2020 guide makes the Scrum Master accountable for establishing Scrum and for the team's effectiveness, and calls Scrum Masters \"true leaders who serve\".",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum",
+    "the-practices-debate"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-scrum-team",
+   "claim": "Under the 2020 guide a Scrum Team is one Scrum Master, one Product Owner and the Developers, with no sub-teams or hierarchies, and typically ten people or fewer.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-sprint",
+   "claim": "The 2020 guide makes Sprints fixed-length events of one month or less, each starting immediately after the previous one ends.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-sprint-planning",
+   "claim": "The 2020 guide gives Sprint Planning three topics (why, what and how) and a time-box of at most eight hours for a one-month Sprint.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-sprint-review",
+   "claim": "The 2020 guide calls the Sprint Review a working session rather than a presentation, time-boxed to at most four hours for a one-month Sprint.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2020-11",
+   "fact": "scrum-guide-2020-sustainable-pace",
+   "claim": "The 2020 guide speaks of working in Sprints at a sustainable pace.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "scrum",
+    "the-practices-debate"
+   ],
+   "people": [
+    "ken-schwaber",
+    "jeff-sutherland"
+   ],
+   "organisations": [],
+   "events": [],
+   "documents": [
+    "scrum-guide",
+    "scrum-guide-2020"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "title": "The Scrum Guide (2020)"
    },
    "quote_status": "verified"
   },
@@ -3434,6 +4627,33 @@
   },
   {
    "date": "2025",
+   "fact": "kanban-guide-2025-definition",
+   "claim": "The Kanban Guide by Daniel Vacanti and John Coleman defines Kanban as a strategy for optimising the flow of value through a process, made of three practices.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "kanban"
+   ],
+   "people": [
+    "daniel-vacanti",
+    "john-coleman"
+   ],
+   "organisations": [
+    "prokanban"
+   ],
+   "events": [],
+   "documents": [
+    "kanban-guide"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://prokanban.org/the-kanban-guide/",
+    "title": "The Kanban Guide (2025 edition)"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2025",
    "fact": "scrum-alliance-community-2025",
    "claim": "In its 2025 annual report the Scrum Alliance describes itself as a global community of nearly 1.8 million professionals.",
    "era": "reckoning-and-now",
@@ -3678,6 +4898,101 @@
   },
   {
    "date": "2026-11",
+   "fact": "kanban-board-pull",
+   "claim": "Kanban University's guide says boards are the most common way to visualise a Kanban system and that limiting work in progress creates a pull system, drawing in new work only when there is capacity.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "kanban"
+   ],
+   "people": [],
+   "organisations": [
+    "kanban-university"
+   ],
+   "events": [],
+   "documents": [
+    "kanban-method-guide"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://kanban.university/kanban-guide/",
+    "title": "The Official Guide to the Kanban Method"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2026-11",
+   "fact": "kanban-method-practices",
+   "claim": "Kanban University's guide lists six general practices: visualise, limit work in progress, manage flow, make policies explicit, implement feedback loops, and improve collaboratively.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "kanban"
+   ],
+   "people": [],
+   "organisations": [
+    "kanban-university"
+   ],
+   "events": [],
+   "documents": [
+    "kanban-method-guide"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://kanban.university/kanban-guide/",
+    "title": "The Official Guide to the Kanban Method"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2026-11",
+   "fact": "kanban-no-new-roles",
+   "claim": "Kanban University says that starting Kanban needs no reorganisation and no new job titles or roles.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "the-practices-debate"
+   ],
+   "people": [],
+   "organisations": [
+    "kanban-university"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://kanban.university/about/",
+    "title": "About Kanban University"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2026-11",
+   "fact": "kanban-not-a-methodology",
+   "claim": "Kanban University says Kanban is neither a methodology nor a process framework, and that the choice is never Kanban versus a framework but Kanban added to an existing way of working.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "kanban",
+    "the-practices-debate"
+   ],
+   "people": [],
+   "organisations": [
+    "kanban-university"
+   ],
+   "events": [],
+   "documents": [
+    "kanban-method-guide"
+   ],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://kanban.university/kanban-guide/",
+    "title": "The Official Guide to the Kanban Method"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2026-11",
    "fact": "safe-trained-count-2026",
    "claim": "Scaled Agile's own page said, when read in November 2026, that more than 1,000,000 practitioners had been trained in SAFe and more than 20,000 enterprises had adopted it.",
    "era": "reckoning-and-now",
@@ -3719,6 +5034,30 @@
     "kind": "document",
     "url": "https://www.scrum.org/professional-scrum-certifications/count",
     "title": "Professional Scrum Certification Count"
+   },
+   "quote_status": "verified"
+  },
+  {
+   "date": "2026-11",
+   "fact": "toyota-ohno-jit-framework",
+   "claim": "Toyota's own page on its production system credits Taiichi Ohno (1912 to 1990), backed by Eiji Toyoda, with helping establish the Toyota Production System and creating the basic framework for Just-in-Time.",
+   "era": "reckoning-and-now",
+   "threads": [
+    "kanban"
+   ],
+   "people": [
+    "taiichi-ohno"
+   ],
+   "organisations": [
+    "toyota"
+   ],
+   "events": [],
+   "documents": [],
+   "source": {
+    "type": "primary",
+    "kind": "document",
+    "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+    "title": "Toyota Production System"
    },
    "quote_status": "verified"
   }

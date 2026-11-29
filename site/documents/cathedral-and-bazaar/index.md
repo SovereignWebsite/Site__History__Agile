@@ -45,4 +45,4 @@ The document itself: [http://www.catb.org/~esr/writings/cathedral-bazaar/cathedr
 1. "7. Release early. Release often. And listen to your customers." (primary) [The Cathedral and the Bazaar: Release Early, Release Often](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/ar01s04.html), catb.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/cathedral-and-bazaar/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/cathedral-and-bazaar/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

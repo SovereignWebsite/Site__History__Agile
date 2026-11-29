@@ -23,4 +23,4 @@ Co-author of Lean Software Development [1].
 1. "In 2003, the book Lean Software Development (Poppendieck, 2003) merged lean manufacturing principles with agile practices and the latest product development thinking" (primary) [Lean Software Development: The Backstory](http://www.leanessays.com/2015/06/lean-software-development-history.html), leanessays.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/mary-poppendieck/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/mary-poppendieck/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

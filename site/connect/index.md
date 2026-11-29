@@ -259,4 +259,4 @@ Two Manifesto authors, Dave Thomas and Andy Hunt, co-wrote Programming Ruby, and
 
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/connect/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/connect/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

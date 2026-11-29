@@ -34,4 +34,4 @@ The document itself: [https://martinfowler.com/articles/agile-aus-2018.html](htt
 1. "And yet what I'm hearing so much is the Agile Industrial Complex imposing methods upon people, and that to me is an absolute travesty." (primary) [The State of Agile Software in 2018](https://martinfowler.com/articles/agile-aus-2018.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/state-of-agile-2018-talk/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/state-of-agile-2018-talk/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

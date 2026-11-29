@@ -35,4 +35,4 @@ The document itself: [https://digital.ai/resource-center/analyst-reports/state-o
 1. "Digital.ai, provider of the only AI-powered software delivery platform for the enterprise, today released its 18th annual State of Agile Report [...] AI adoption has surged: From 68% to 84%" (primary) [Digital.ai's 18th State of Agile Report Marks the Start of the Fourth Wave of Software Delivery](https://markets.financialcontent.com/lightport.lightport1/article/bizwire-2025-10-28-digitalais-18th-state-of-agile-report-marks-the-start-of-the-fourth-wave-of-software-delivery-ai-is-transforming-agile-from-a-team-practice-into-an-enterprise-wide-advantage), Digital.ai (Business Wire release carried by FinancialContent). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/state-of-agile-report/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/state-of-agile-report/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

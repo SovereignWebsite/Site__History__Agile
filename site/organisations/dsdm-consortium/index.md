@@ -36,4 +36,4 @@ Body behind the Dynamic Systems Development Method [1], which grew from a 1994 m
 2. "In January 1994, a group of 16 rapid application development (RAD) practitioners met in the UK to discuss the definition of a standard iterative process to support RAD development. The group drew inspiration from James Martin’s RAD teachings. [...] The RAD group’s process definition would eventually become the Dynamic Systems Development Method (DSDM)" (secondary) [Iterative and Incremental Development: A Brief History](https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf), IEEE Computer (copy hosted by craiglarman.com). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/dsdm-consortium/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/dsdm-consortium/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

@@ -68,4 +68,4 @@ The document itself: [https://pragdave.me/thoughts/active/2014-03-04-time-to-kil
 1. "The word “agile” has been subverted to the point where it is effectively meaningless, and what passes for an agile community seems to be largely an arena for consultants and vendors to hawk services and products." (primary) [Agile is Dead (Long Live Agility)](https://pragdave.me/thoughts/active/2014-03-04-time-to-kill-agile.html), pragdave.me. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/agile-is-dead-post/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/agile-is-dead-post/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

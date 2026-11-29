@@ -767,5 +767,261 @@
   "content_type": "text/html; charset=UTF-8",
   "chars": 41278,
   "sha256": "92099b06d94a9ea7e9ee8d30eaef8d03a0b9fc765d39b112a53972200c79c250"
+ },
+ "scrum-guide-2017": {
+  "url": "https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf",
+  "fetched": "2026-11-29T14:13Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 51381,
+  "sha256": "f96d506621937a8017d7646f06e1e3b327ccb7fa04f2c4b447e504a61f0fc266"
+ },
+ "toyota-tps": {
+  "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+  "fetched": "2026-11-29T14:13Z",
+  "http": 200,
+  "content_type": "text/html;charset=UTF-8",
+  "chars": 10106,
+  "sha256": "34e45989185eebc3f46e3d89a7da3a15bb754093c21f2b5854ce3619eacb6f99"
+ },
+ "kanban-guide-ku": {
+  "url": "https://kanban.university/kanban-guide/",
+  "fetched": "2026-11-29T14:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 40625,
+  "sha256": "98dbeda50fd314ca0cf2878d99aa4bc8bbb0c3bdf534833d739f495050de426c"
+ },
+ "prokanban-guide": {
+  "url": "https://prokanban.org/the-kanban-guide/",
+  "fetched": "2026-11-29T14:13Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 21540,
+  "sha256": "3e6748f6d30fc998fbfa67e197e3e9f2a249813a08fd4f301b6cc28d13791ff1"
+ },
+ "infoq-roots-of-scrum": {
+  "url": "https://www.infoq.com/news/The-Roots-of-Scrum",
+  "fetched": "2026-11-29T14:14Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 11817,
+  "sha256": "68b4893e8d9f33d79c7245f7dcc8fe94b68e4e2d33803efdcc3a3e5409bc6fd7"
+ },
+ "toyota-75-kanban": {
+  "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html",
+  "fetched": "2026-11-29T14:14Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 20326,
+  "sha256": "34321c59938f2f7375ca93550dca85a90656c04cf991b45d0256fcc5a1c897c7"
+ },
+ "sutherland-scrum-papers": {
+  "url": "http://jeffsutherland.com/scrumpapers.pdf",
+  "fetched": "2026-11-29T14:14Z",
+  "http": 200,
+  "content_type": "application/pdf",
+  "chars": 612523,
+  "sha256": "fc8653aa12d7c6a3720b1a894e601653b07dbea8827e1ba1636045b02a3a5ed2"
+ },
+ "infoq-scrumban-2008": {
+  "url": "https://www.infoq.com/news/2008/08/Scrum-kanban",
+  "fetched": "2026-11-29T14:14Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 12898,
+  "sha256": "eaa0f2b3a48ce4f537ad2b152e3f48ed28ed469ff11b23613a5b3b96513485ea"
+ },
+ "infoq-kanban-scrum-minibook": {
+  "url": "https://www.infoq.com/minibooks/kanban-scrum-minibook",
+  "fetched": "2026-11-29T14:14Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 14844,
+  "sha256": "f34c40ce6485118506a419e0fa1f6eb48eb9bd3c0122d5996a74a5ee9a367a0c"
+ },
+ "cio-kanban-anderson": {
+  "url": "https://www.cio.com/article/2393677/how-the-kanban-method-changes-software-engineering.html",
+  "fetched": "2026-11-29T14:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 14814,
+  "sha256": "16bf03077e845cab605a20252e13012fc29c2b13bf3a10704149a34cf0f35b60"
+ },
+ "anderson-10-years": {
+  "url": "https://www2.slideshare.net/agilemanager/10-years-of-kanban-what-have-we-learned",
+  "fetched": "2026-11-29T14:14Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 227,
+  "sha256": "65c46a036936b3a21bec7a39b3ee33b81efa583ce2e872ebd7aba90481da1efe"
+ },
+ "djaa-home": {
+  "url": "https://djaa.com/",
+  "fetched": "2026-11-29T14:15Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 3929,
+  "sha256": "b1539cf9e65f410372d065f8ae3acc5868466e4221d3f2a40cc46b190b2bebfb"
+ },
+ "ku-about": {
+  "url": "https://kanban.university/about/",
+  "fetched": "2026-11-29T14:15Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 4848,
+  "sha256": "bd2f5576a63e2f200d290ccd590d06e74b7194f1c76149aab69e9fd7090b41fc"
+ },
+ "wikipedia-kanban-dev": {
+  "url": "https://en.wikipedia.org/wiki/Kanban_(development)",
+  "fetched": "2026-11-29T14:15Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 15933,
+  "sha256": "769c9a5624e27b8d0ada36afb200296d049041ecafc0df34c707d48f3362fa57"
+ },
+ "djaa-anderson": {
+  "url": "https://djaa.com/david-j-anderson/",
+  "fetched": "2026-11-29T14:15Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 3762,
+  "sha256": "3f82da589b818a8029e1a9de64d7eea53b89f9b42d347e705322803038bd9bbc"
+ },
+ "djaa-about": {
+  "url": "https://djaa.com/about-djasom/",
+  "fetched": "2026-11-29T14:15Z",
+  "http": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "chars": 7247,
+  "sha256": "190ebd3a741592a4db38f976fedb503b8e6f9f0fe58d67006cbcf917ef096643"
+ },
+ "toyota-75-jit": {
+  "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section4/item5.html",
+  "fetched": "2026-11-29T14:15Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 21315,
+  "sha256": "d2b57aa435e0be92e3830c55e8962e74919ba88ce5d2f67e1d2f93b6ab90a528"
+ },
+ "toyota-75-chrono-1961": {
+  "url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html",
+  "fetched": "2026-11-29T14:15Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 16696,
+  "sha256": "9db5078cfc6a32d81f0093107800f96f8fa32b2c4e1e55c8c23622bb2423d2d5"
+ },
+ "fowler-agile-certification": {
+  "url": "https://martinfowler.com/bliki/AgileCertification.html",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 3293,
+  "sha256": "8de72b25cd137775e262f68f8c54c25ab2e7f577a66458d44ed2ac8526f87533"
+ },
+ "fowler-cert-competence": {
+  "url": "https://martinfowler.com/bliki/CertificationCompetenceCorrelation.html",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 3949,
+  "sha256": "b7e356073196c296b7197bf2cc44a9b4a61ae48ccd8bc44ff79d57656f372777"
+ },
+ "infoq-waqb-2009": {
+  "url": "https://www.infoq.com/news/2009/04/anti-agile-cert-WAQB",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 15101,
+  "sha256": "6421d8298f5c6edc429741c56f1509768be4d8913f2ece8ce405dc5822b48cab"
+ },
+ "scrumorg-sm-great-title": {
+  "url": "https://www.scrum.org/resources/blog/scrum-master-great-job-title",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 20044,
+  "sha256": "4dd7124d097d12e23cd48f64b6168772af4a23dcc1c375d62169ccc6dd23eff5"
+ },
+ "scrumorg-no-junior-sm": {
+  "url": "https://www.scrum.org/resources/blog/there-no-such-thing-junior-scrum-master",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 23298,
+  "sha256": "19d5038c58124fdd4fc947c357a793aeaca87c6143f2efadd1955e4720484bc6"
+ },
+ "ocampo-scrum-master-term-2008": {
+  "url": "https://lostechies.com/joeocampo/2008/06/07/my-issues-with-the-term-quot-scrum-master-quot",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 5376,
+  "sha256": "d149ddba2d7651cdf46e171d58a51b9b0f55be568ac5d95ea08ec7c250bb7424"
+ },
+ "infoq-sprint-bad-2008": {
+  "url": "https://www.infoq.com/news/2008/09/sprint-bad",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 13337,
+  "sha256": "878946f17901fe813d2730e553f060cbec652b452905dbb96d24262a03df4caa"
+ },
+ "infoq-sprint-misnomer-2008": {
+  "url": "https://www.infoq.com/news/2008/11/sprint-misnomer",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html;charset=utf-8",
+  "chars": 13132,
+  "sha256": "87692ebba0c6e395133af51fcd16af177e1bf79f778b12895d475017d954a547"
+ },
+ "adzic-sprints-marathons-2018": {
+  "url": "https://gojko.net/2018/08/30/sprints-marathons-root-canals.html",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 19517,
+  "sha256": "b7393f086dd98aa2b9a096d3246a22391f79c981e4a80ff9cab1a0925d82d048"
+ },
+ "scrumorg-kanban-guide-scrum-teams": {
+  "url": "https://www.scrum.org/resources/kanban-guide-scrum-teams",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 14145,
+  "sha256": "fb8d9653e3b90f90c658a8afc76cddb74c88b49b65de661d1da0865fcbf8139a"
+ },
+ "kanbanguides-org": {
+  "url": "https://kanbanguides.org/",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html",
+  "chars": 3724,
+  "sha256": "a9db7990df31f512e88c451f642e4656243db6f3f7e48dd74e3c1aa877dd2a15"
+ },
+ "scrumguides-home": {
+  "url": "https://scrumguides.org/",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 1326,
+  "sha256": "1f231f70a87a4edb304fba1e0bd64a5208bd85aeefe60d648694a234ff7dc7ac"
+ },
+ "scrumguides-faq": {
+  "url": "https://scrumguides.org/faq.html",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 703,
+  "sha256": "ff13e6e1685333b4e045d44812365b311527ed42c70a00614b64257ff18d2a29"
+ },
+ "scrumguides-jeff": {
+  "url": "https://scrumguides.org/jeff.html",
+  "fetched": "2026-11-29T14:16Z",
+  "http": 200,
+  "content_type": "text/html; charset=utf-8",
+  "chars": 1273,
+  "sha256": "f9a4a03f71d18a50c0e9d23d75149131e93382487b497d9217d80889e386f46f"
  }
 }

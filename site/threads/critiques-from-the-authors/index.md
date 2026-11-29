@@ -211,7 +211,7 @@ Step 20. At twenty-five years he said it would endure.
 - Fact id: `kern-2026-manifesto-will-endure`
 
 
-Other threads: [The methods before the Manifesto](https://agile.history.sovereignweb.site/threads/methods-before-2001/), [The Manifesto](https://agile.history.sovereignweb.site/threads/the-manifesto/), [The spread](https://agile.history.sovereignweb.site/threads/the-spread/), [The certification industry](https://agile.history.sovereignweb.site/threads/certification-industry/), [Where things stand](https://agile.history.sovereignweb.site/threads/state-now/), [Where Agile meets open source](https://agile.history.sovereignweb.site/threads/bridge-open-source/).
+Other threads: [The methods before the Manifesto](https://agile.history.sovereignweb.site/threads/methods-before-2001/), [The Manifesto](https://agile.history.sovereignweb.site/threads/the-manifesto/), [The spread](https://agile.history.sovereignweb.site/threads/the-spread/), [The certification industry](https://agile.history.sovereignweb.site/threads/certification-industry/), [Where things stand](https://agile.history.sovereignweb.site/threads/state-now/), [Where Agile meets open source](https://agile.history.sovereignweb.site/threads/bridge-open-source/), [Scrum](https://agile.history.sovereignweb.site/threads/scrum/), [Kanban](https://agile.history.sovereignweb.site/threads/kanban/), [The debate around the practices](https://agile.history.sovereignweb.site/threads/the-practices-debate/).
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/threads/critiques-from-the-authors/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/threads/critiques-from-the-authors/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

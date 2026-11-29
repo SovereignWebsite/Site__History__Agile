@@ -333,4 +333,4 @@ Before: [The lightweight methods](https://agile.history.sovereignweb.site/eras/l
 4. "So in late 2001 they formed the Agile Alliance as a non-profit organization to act as a center for furthering agile methods." (primary) [Writing The Agile Manifesto](https://martinfowler.com/articles/agileStory.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/eras/the-manifesto/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/eras/the-manifesto/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

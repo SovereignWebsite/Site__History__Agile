@@ -37,4 +37,4 @@ The document itself: [https://paulhammond.org/2009/06/velocity/10deploys.pdf](ht
 1. "Ops’ job is NOT to keep the site stable and fast Ops’ job is to enable the business (this is dev’s job too)" (primary) [10 deploys per day: Dev & ops cooperation at Flickr (slides)](https://paulhammond.org/2009/06/velocity/10deploys.pdf), paulhammond.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/ten-deploys-talk/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/ten-deploys-talk/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

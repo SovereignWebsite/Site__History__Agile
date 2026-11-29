@@ -11,6 +11,32 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Craig Larman, Victor R. Basili, Iterative and Incremental Development: A Brief History
 - Fact id: `iid-roots-shewhart-1930s`
 
+### 1938: Toyota's own history says Kiichiro Toyoda proposed Just-in-Time production when the Koromo Plant began operating, the beginning of Just-in-Time in the Toyota Production System.
+
+> Kiichiro Toyoda proposed Just-in-Time production when operations began at the Koromo Plant. This was the beginning of Just-in-Time used in the current Toyota Production System.
+
+- Source (primary, archive): [75 Years of Toyota: Item 5. The Origins of Just-in-Time](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section4/item5.html), Toyota Motor Corporation. Read 29 November 2026.
+- Note: The year is from Toyota's Toyota Production System page, which says the Koromo Plant was "completed in 1938"; the history page itself also notes that wartime rationing from 1939 suspended the effort.
+- Connects: Kiichiro Toyoda, Toyota Motor Corporation
+- Fact id: `toyota-jit-koromo-1938`
+
+### 1954: Toyota's history says the supermarket method became the Kanban System by adding a production instruction card, and then the Just-in-Time system of producing only what is needed, when it is needed.
+
+> The supermarket method evolved into the Kanban System with the addition of a production instruction sheet known as the Kanban (card or board indicating the product name, product number, and quantity). The system further developed into the Just-in-Time system, a method of producing only what is needed, when it is needed, and in the amount needed
+
+- Source (primary, archive): [75 Years of Toyota: Item 4. Supermarket Method](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html), Toyota Motor Corporation. Read 29 November 2026.
+- Note: The page dates the supermarket method to 1954 but does not date this step; Toyota's chronology dates production control by kanban to 1963 (toyota-kanban-1963).
+- Connects: Toyota Motor Corporation
+- Fact id: `toyota-kanban-card`
+
+### 1954: Toyota's history says it introduced the "supermarket method" in 1954, treating each later process as a customer that takes parts from the earlier process, after reading of the method at a Lockheed aircraft plant.
+
+> in 1954, the 'supermarket method' was introduced. [...] The supermarket method was introduced based on hints obtained from a report on a Lockheed aircraft plant in the United States [...] Toyota Motor Co., Ltd. inferred from the article that the subsequent process is the 'customer' and the prior process is the 'supermarket'.
+
+- Source (primary, archive): [75 Years of Toyota: Item 4. Supermarket Method](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html), Toyota Motor Corporation. Read 29 November 2026.
+- Connects: Toyota Motor Corporation
+- Fact id: `toyota-supermarket-method-1954`
+
 ### 1957: Gerald Weinberg recalled, in a personal communication quoted by Larman and Basili, that his team was doing incremental development as early as 1957 in Los Angeles.
 
 > We were doing incremental development as early as 1957, in Los Angeles, under the direction of Bernie Dimsdale [at IBM’s Service Bureau Corporation].
@@ -19,6 +45,15 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Note: A recollection reported decades later, not a contemporary record.
 - Connects: Gerald M. Weinberg, Craig Larman, Victor R. Basili, Iterative and Incremental Development: A Brief History
 - Fact id: `incremental-development-1957`
+
+### 1963: Toyota's chronological table records that production control using kanban began in 1963.
+
+> Production control method using 'Kanban' commenced this year
+
+- Source (primary, archive): [75 Years of Toyota: Overall Chronological Table, 1961-1970](https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html), Toyota Motor Corporation. Read 29 November 2026.
+- Note: The row stands under 1963 in Toyota's table for 1961 to 1970.
+- Connects: Toyota Motor Corporation
+- Fact id: `toyota-kanban-1963`
 
 ### August 1970: Royce recommended that a program developed for the first time be built twice, so that the version delivered to the customer is in effect the second one.
 
@@ -55,6 +90,69 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Hirotaka Takeuchi, Ikujiro Nonaka, The New New Product Development Game
 - Fact id: `takeuchi-nonaka-1986`
 
+### 1993: Sutherland wrote that the first Scrum meeting was prompted by James Coplien's paper on Borland's Quattro Pro team and its intensive daily meetings.
+
+> We were prodded into setting up the first Scrum meeting after reading Coplien’s paper on Borland’s development of Quattro Pro for Windows [2]. [...] The team attained this level of productivity by intensive interaction in daily meetings
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from "Agile Development: Lessons Learned from the First Scrum" (2004). The book's dedication says the same: "The first Scrum team implemented the Scrum daily meeting after reading this paper."
+- Connects: Jeff Sutherland, James O. Coplien, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-daily-meeting-from-borland`
+
+### 1993: Sutherland wrote that his Easel team defined the Scrum roles, hired the first Product Owner and Scrum Master, and developed the first Product Backlog and Sprint Backlog.
+
+> Jeff Sutherland was the Chief Engineer for the Object Studio team that defined Scrum roles, hired the first Product Owner and Scrum Master, developed the first Product Backlog and Sprint Backlog
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); the passage is in its 2021 introduction.
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-first-roles`
+
+### 1993: In a 2006 interview Sutherland said the first team's daily meetings were kept short, typically under 30 minutes, and restricted to the three questions.
+
+> THE MEETINGS WERE KEPT SHORT, TYPICALLY UNDER 30 MINUTES AND DISCUSSION WAS RESTRICTED TO THE THREE SCRUM QUESTIONS
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); the interview (eWork-Out Business Processes, May 2006) is reprinted there in capitals. The Scrum Guide later fixed the Daily Scrum at 15 minutes (scrum-guide-2020-daily-scrum).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-meetings-under-30-minutes`
+
+### 1993: By Sutherland's account the first Scrum committed to a date six months out and split the work into six 30-day Sprints, which became the first Product Backlog.
+
+> We committed to a fixed date six months out and planned for six monthly Sprints. [...] broke it into six pieces that were achievable in 30-day Sprints. This was the Product Backlog.
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from "Agile Development: Lessons Learned from the First Scrum" (2004).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-monthly-sprints`
+
+### 1993: Sutherland wrote that the three Scrum questions were used in the very first Sprint.
+
+> The three Scrum questions were used in the first Sprint. What did you do yesterday, what will you do today, and what is getting in your way?
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from "Agile Development: Lessons Learned from the First Scrum" (2004).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-three-questions`
+
+### 1993: Sutherland wrote that Scrum for software teams was developed at Easel Corporation in 1993, where his team built an object-oriented design tool.
+
+> Scrum for software development teams was developed at Easel Corporation in 1993, where we built the first object-oriented design and analysis (OOAD) tool
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); the passage opens "Agile Development: Lessons Learned from the First Scrum", dated 2004 in the compilation. The 2020 Scrum Guide honours other companies as the first places Scrum was tried and proven (scrum-guide-2020-first-places).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-first-team-easel-1993`
+
+### 1993: Sutherland wrote that in 1993 the first Scrum team read Takeuchi and Nonaka's "The New New Product Development Game".
+
+> In 1993, the first Scrum team read “The New New Product Development Game” in the Harvard Business Review.
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from Sutherland's foreword "Ikujiro Nonaka and The Scrum Way", dated Paris, 2011.
+- Connects: Jeff Sutherland, Hirotaka Takeuchi, Ikujiro Nonaka, Easel Corporation, The Scrum Papers, The New New Product Development Game
+- Fact id: `scrum-team-read-takeuchi-nonaka-1993`
+
 ### January 1994: In January 1994 sixteen rapid application development practitioners met in the UK, drawing on James Martin's RAD teaching, and their process definition became the Dynamic Systems Development Method (DSDM).
 
 > In January 1994, a group of 16 rapid application development (RAD) practitioners met in the UK to discuss the definition of a standard iterative process to support RAD development. The group drew inspiration from James Martin’s RAD teachings. [...] The RAD group’s process definition would eventually become the Dynamic Systems Development Method (DSDM)
@@ -64,9 +162,18 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Craig Larman, Victor R. Basili, DSDM Consortium, Iterative and Incremental Development: A Brief History
 - Fact id: `dsdm-rad-1994`
 
-### 1995: Schwaber's paper names the method after the scrum in rugby and credits Takeuchi and Nonaka's 1986 article for the term.
+### 1995: Schwaber's 1995 paper defines a Sprint as development activities over a pre-defined period, usually one to four weeks, each followed by a review.
 
-> We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby
+> A Sprint is a set of development activities conducted over a pre-defined period, usually one to four weeks. [...] Each Sprint is followed by a review
+
+- Source (primary, document): [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org), published 1995. Read 29 November 2026.
+- Note: The saved text of the paper describes Sprints, reviews and a backlog; it does not describe a daily meeting.
+- Connects: Ken Schwaber, SCRUM Development Process, OOPSLA 1995
+- Fact id: `schwaber-1995-sprint`
+
+### 1995: Schwaber's paper names the method after the scrum in rugby, a tight formation of forwards, and credits Takeuchi and Nonaka's 1986 article for the term.
+
+> We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby -- a tight formation of forwards who bind [...] together in specific positions when a scrumdown is called.
 
 - Source (primary, document): [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org), published 1995. Read 27 November 2026.
 - Note: The saved copy, hosted on jeffsutherland.org, lists a 1996 web page among its references, so it is a slightly later revision of the paper presented at OOPSLA 1995.
@@ -638,6 +745,14 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: David J. Anderson, Microsoft
 - Fact id: `kanban-anderson-2004`
 
+### 30 April 2004: In 2004 Fowler wrote that capable developers saw little correlation between certification and competence, and that agile teams adapting their own process made certification harder to design.
+
+> The general view is that certification has little correlation with competence. [...] In an agile world, however, every process follows self-adaptation - that is the team is expected to alter the process to suit their local conditions. This makes any certification much harder to design.
+
+- Source (primary, own-post): [Agile Certification](https://martinfowler.com/bliki/AgileCertification.html), martinfowler.com, published 30 April 2004. Read 29 November 2026.
+- Connects: Martin Fowler
+- Fact id: `fowler-agile-certification-2004`
+
 ### 2005: Craig Larman and Bas Vodde say they have worked together since 2005 on scaling Scrum, the work that became LeSS.
 
 > So, since 2005 we have teamed up to work with clients to scale up Scrum.
@@ -654,6 +769,32 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Note: The saved text of the bulletin has no date; the month comes from its address on eclipse.org (20051019).
 - Connects: Ward Cunningham, Eclipse Foundation
 - Fact id: `cunningham-eclipse-2005`
+
+### 2006: Wikipedia summarises Anderson's 2010 book as tracing the approach from a 2004 Microsoft project using drum-buffer-rope to a 2006 to 2007 project at Corbis.
+
+> David Anderson's 2010 book, Kanban,[8] describes an evolution of the approach from a 2004 project at Microsoft[12] using a theory-of-constraints approach and incorporating a drum-buffer-rope (comparable to the kanban pull system), to a 2006–2007 project at Corbis (a separate company, also founded by Bill Gates) in which the kanban method was[by whom?] identified.
+
+- Source (secondary, encyclopaedia): [Kanban (development)](https://en.wikipedia.org/wiki/Kanban_(development)), Wikipedia. Read 29 November 2026.
+- Note: Encyclopaedia entry, used as a last resort: Anderson's own account (his 2010 book and his 2005 paper with Dragos Dumitriu) could not be fetched. The entry itself tags the Corbis attribution "[by whom?]".
+- Connects: David J. Anderson, Microsoft, Corbis
+- Fact id: `kanban-anderson-microsoft-corbis`
+
+### 7 June 2008: In 2008 a practitioner wrote that he was "awarded the title" of Scrum Master at the end of a two-day class and would have preferred "Scrum Apprentice".
+
+> Towards the end of the class we signed several sheets of paper and 30 minutes later I was awarded the title of, “Scrum Master”! [...] I would have preferred the term “Scrum Apprentice” to “Scrum Master”.
+
+- Source (primary, own-post): [My issues with the term "Scrum Master"](https://lostechies.com/joeocampo/2008/06/07/my-issues-with-the-term-quot-scrum-master-quot), Los Techies, published 7 June 2008. Read 29 November 2026.
+- Note: The author's own blog post on Los Techies; it describes a two-day course and does not name the trainer.
+- Fact id: `ocampo-scrum-master-title-2008`
+
+### August 2008: In August 2008 InfoQ reported Corey Ladas's paper "Scrum-ban", which showed how a Scrum team might introduce kanban and described an evolution that, taken far enough, replaces most of Scrum.
+
+> Corey Ladas has written an interesting paper titled Scrum-ban in which he describes how a Scrum team might introduce the lean practice of kanban. He goes on to describe an evolutionary process, which if taken far enough, replaces most of Scrum.
+
+- Source (secondary, reporting): [Scrum-ban Paper Adds Kanban to Scrum](https://www.infoq.com/news/2008/08/Scrum-kanban), InfoQ, published August 2008. Read 29 November 2026.
+- Note: Secondary: Ladas's own essay (leansoftwareengineering.com) did not answer the fetch tool.
+- Connects: Corey Ladas
+- Fact id: `scrumban-ladas-2008`
 
 ### 2009: devopsdays.org names Patrick Debois as founder of devopsdays and its lead from 2009 to 2014.
 
@@ -739,6 +880,15 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: John Allspaw, Paul Hammond, Flickr, 10+ Deploys Per Day: Dev and Ops Cooperation at Flickr, Velocity 2009
 - Fact id: `ten-deploys-2009`
 
+### 21 December 2009: Henrik Kniberg and Mattias Skarin's 2009 book compared Kanban and Scrum "for understanding, not for judgement".
+
+> Part I illustrates the similarities and differences between Kanban and Scrum, comparing for understanding, not for judgement. There is no such thing as a good or bad tool
+
+- Source (primary, book): [Kanban and Scrum - Making the Most of Both](https://www.infoq.com/minibooks/kanban-scrum-minibook), InfoQ, published 21 December 2009. Read 29 November 2026.
+- Note: The book's own description on InfoQ, which published it free as a minibook; the book's full text was not fetched.
+- Connects: Henrik Kniberg, Mattias Skarin, Kanban and Scrum: Making the Most of Both
+- Fact id: `kniberg-skarin-kanban-and-scrum-2009`
+
 ### 2010: Jez Humble's site dates the Continuous Delivery book to 2010.
 
 > Continuous Delivery book (2010)
@@ -754,6 +904,22 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Source (primary, document): [About ICA](https://www.icagile.com/about-us), International Certification Alliance (formerly ICAgile). Read 27 November 2026.
 - Connects: ICAgile (International Certification Alliance)
 - Fact id: `icagile-2010`
+
+### 2010: Kanban University says the Kanban Method is based on David J. Anderson's 2010 book and has its roots in lean manufacturing.
+
+> The roots of the method are found in Lean Manufacturing. [...] The Kanban Method as described here is based on Kanban: Successful Evolutionary Change for Your Technology Business, by David J Anderson, 2010.
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: David J. Anderson, Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-method-anderson-2010`
+
+### 2010: Kanban University says it was founded in 2010 by David J. Anderson and others as the home of the Kanban Method.
+
+> Founded in 2010 by David J Anderson and a group of dedicated Kanban enthusiasts, Kanban University is the global home of the Kanban Method.
+
+- Source (primary, document): [About Kanban University](https://kanban.university/about/), Kanban University. Read 29 November 2026.
+- Connects: David J. Anderson, Kanban University
+- Fact id: `kanban-university-founded-2010`
 
 ### 2010: Schwaber and Sutherland wrote the first version of the Scrum Guide in 2010.
 
@@ -772,6 +938,23 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Dean Leffingwell, Scaled Agile, Inc.
 - Fact id: `safe-2011`
 
+### 2011: The 2011 revision made the Product Backlog "ordered" rather than "prioritized" and removed the reference to chickens and pigs.
+
+> The Product Backlog is "ordered," instead of "prioritized," providing flexibility to the Product Owner to optimize value in his or her unique circumstances. [...] Removed the reference to chickens and pigs.
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2011-ordered-no-chickens`
+
+### 28 March 2011: In 2011 Fowler called lousy certifications "a canker to our profession", while sympathising with trainers who offer them to bring people to a valuable course.
+
+> Lousy certifications are a canker to our profession and we should work as much as we can to remove them. Many people I know and respect offer certifications as part of their training courses. This is bad in that it reinforces the canker, but on the whole I sympathize.
+
+- Source (primary, own-post): [Certification Competence Correlation](https://martinfowler.com/bliki/CertificationCompetenceCorrelation.html), martinfowler.com, published 28 March 2011. Read 29 November 2026.
+- Connects: Martin Fowler
+- Fact id: `fowler-certification-canker-2011`
+
 ### 24 May 2011: Asked ten years on what he would change in the Manifesto, Kent Beck told SD Times it was fine for its time and that delivering working software is not valuable if working software is not what is most needed.
 
 > I think it was fine for its time. Now I think the focus needs to shift to using a mature, transparent, responsible development process to create the greatest possible value in a larger context. Delivering working software isn’t valuable if working software isn’t what is needed most.
@@ -780,6 +963,14 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Note: An interview: SD Times is the record of the words; no transcript by Beck himself was found.
 - Connects: Kent Beck
 - Fact id: `beck-2011-fine-for-its-time`
+
+### 30 July 2012: A director of software development quoted by CIO in 2012 welcomed the end of end-of-sprint crunches when his teams moved to Kanban, but worried that losing sprint boundaries lost a sense of urgency.
+
+> no more exhausted testers at the end of the sprint, working late hours to meet a commitment made two weeks before. Worried, he continues, at the lack of iteration boundaries; as awkward as they were, the firm commitments did create a sense of urgency, a sort of operational tempo.
+
+- Source (secondary, reporting): [How the Kanban Method Changes Software Engineering](https://www.cio.com/article/2393677/how-the-kanban-method-changes-software-engineering.html), CIO, published 30 July 2012. Read 29 November 2026.
+- Note: Secondary: a practitioner quoted in a CIO feature by Matthew Heusser.
+- Fact id: `kanban-team-sprint-tempo-2012`
 
 ### October 2012: In October 2012 Henrik Kniberg and Anders Ivarsson published a paper on how Spotify organised its teams, with a disclaimer that they did not invent the model and that it was only a snapshot.
 
@@ -796,6 +987,15 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Source (primary, document): [Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf), Crisp (blog.crisp.se), published October 2012. Read 27 November 2026.
 - Connects: Henrik Kniberg, Anders Ivarsson, Spotify, Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds
 - Fact id: `spotify-squad-like-scrum-team`
+
+### 2013: The 2013 revision made Sprint Planning one event, formally included the Sprint Goal, and spoke of refining rather than grooming the Product Backlog.
+
+> Sprint Planning is now one event. [...] Note the formal inclusion of a Sprint Goal. The Product Backlog is refined rather than groomed.
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2013-sprint-goal`
 
 ### 30 May 2013: Fowler called the book by Jez Humble and Dave Farley the foundation book on continuous delivery, which builds on continuous integration.
 
@@ -921,6 +1121,15 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Robert C. Martin
 - Fact id: `martin-waterfall-battle-2015`
 
+### 2016: The 2016 revision added a section on the Scrum Values: commitment, courage, focus, openness and respect.
+
+> A section on Scrum Values. When the values of commitment, courage, focus, openness and respect are embodied and lived by the Scrum Team
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2016-values`
+
 ### 16 February 2016: The GOV.UK Service Manual says UK government digital services must be built and run with the agile approach.
 
 > You must use the agile approach to project management to build and run government digital services.
@@ -953,6 +1162,15 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Source (primary, own-post): [Dark Scrum](https://ronjeffries.com/articles/016-09ff/defense/), ronjeffries.com, published 8 September 2016. Read 27 November 2026.
 - Connects: Ron Jeffries, Dark Scrum
 - Fact id: `jeffries-dark-scrum-good-framework`
+
+### November 2017: The November 2017 Scrum Guide described the Scrum Master as a servant-leader for the Scrum Team.
+
+> The Scrum Master is a servant-leader for the Scrum Team.
+
+- Source (primary, document): [The Scrum Guide (November 2017)](https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf), scrumguides.org, published November 2017. Read 29 November 2026.
+- Note: The 2020 guide no longer uses the word "servant-leader"; it says Scrum Masters are "true leaders who serve" (see scrum-guide-2020-scrum-master). The revision history does not itself mention this change of wording.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2017)
+- Fact id: `scrum-guide-2017-servant-leader`
 
 ### 10 May 2018: In May 2018 Jeffries wrote that it broke his heart to see the Manifesto's ideas used to make developers' lives worse, and that developers should abandon "Agile".
 
@@ -1003,6 +1221,14 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Martin Fowler, The State of Agile Software in 2018, Agile Australia 2018
 - Fact id: `fowler-faux-agile-2018`
 
+### 30 August 2018: In 2018 Gojko Adzic wrote that the sprint metaphor had taken on a dangerous literal meaning, with teams running at full speed on a continuous treadmill, and urged a return to XP's "iterations".
+
+> The sprint metaphor has now taken on a dangerous literal meaning. [...] to run at full speed on a continuous treadmill. [...] please stop thinking about sprints and go back to the more neutral idea of iterations from XP
+
+- Source (primary, own-post): [Sprints, marathons and root canals](https://gojko.net/2018/08/30/sprints-marathons-root-canals.html), gojko.net, published 30 August 2018. Read 29 November 2026.
+- Connects: Gojko Adzic
+- Fact id: `adzic-sprint-treadmill-2018`
+
 ### October 2018: In October 2018 the U.S. Defense Innovation Board published a guide for telling real agile projects from waterfall ones "in agile clothing", since nearly every Department of Defense software project was now called agile.
 
 > Agile is a buzzword of software development, and so all DoD software development projects are, almost by default, now declared to be “agile.”
@@ -1011,6 +1237,15 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Note: The document is marked "WORKING DOCUMENT // DRAFT", version 0.4, cleared for open publication on 9 October 2018.
 - Connects: U.S. Department of Defense, DIB Guide: Detecting Agile BS
 - Fact id: `dib-detecting-agile-bs-2018`
+
+### 2 October 2018: In 2018 a Scrum Master writing on the Scrum.org blog said people saw the Scrum Master title as too ordinary and too cheap, and that Scrum Masters were calling themselves Agile Coaches instead.
+
+> I observe that people think the Scrum Master title is too common, too ordinary, too inferior and most of all: too cheap. [...] the people reacting are mostly Scrum Masters saying they are Agile Coaches
+
+- Source (primary, own-post): [Scrum Master is a great job title](https://www.scrum.org/resources/blog/scrum-master-great-job-title), Scrum.org, published 2 October 2018. Read 29 November 2026.
+- Note: A post by Roland Flemm on the Scrum.org blog: his own view, not a Scrum.org statement.
+- Connects: Scrum.org
+- Fact id: `flemm-scrum-master-title-2018`
 
 ### 9 August 2019: On 9 August 2019 the Project Management Institute announced that it had acquired Disciplined Agile.
 
@@ -1028,6 +1263,33 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 27 November 2026.
 - Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide
 - Fact id: `scrum-guide-2020-less-prescriptive`
+
+### 2020: Among the prescriptive passages the 2020 guide removed or softened were the Daily Scrum questions.
+
+> by removing or softening prescriptive language. e.g. removed Daily Scrum questions
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-no-daily-questions`
+
+### 2020: The revision history says the 2020 guide removed the separate Development Team, which had led to "us and them" behaviour, leaving one Scrum Team with three accountabilities: Product Owner, Scrum Master and Developers.
+
+> The goal was to eliminate the concept of a separate team within a team that has led to “proxy” or "us and them” behavior between the PO and Dev Team. There is now just one Scrum Team focused on the same objective, with three different sets of accountabilities: PO, SM, and Developers.
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-one-team`
+
+### 2020: The revision history says the Product Goal was new in 2020, and that the Sprint Goal and Definition of Done had earlier been "not quite artifacts".
+
+> The 2020 Scrum Guide introduces the concept of a Product Goal to provide focus for the Scrum Team toward a larger valuable objective. [...] Previous Scrum Guides described Sprint Goal and Definition of Done without really giving them an identity. They were not quite artifacts but were somewhat attached to artifacts.
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-product-goal-new`
 
 ### 2020: The Scrum Guide revision history lists changes between the 2010, 2011, 2013, 2016, 2017 and 2020 versions.
 
@@ -1053,6 +1315,143 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Source (primary, document): [DoD Instruction 5000.87: Operation of the Software Acquisition Pathway](https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500087p.PDF), U.S. Department of Defense, published 2 October 2020. Read 27 November 2026.
 - Connects: U.S. Department of Defense, DoD Instruction 5000.87
 - Fact id: `dodi-5000-87-2020`
+
+### November 2020: The 2020 guide defines the Product Backlog as an emergent, ordered list and the single source of the team's work, and the Sprint Backlog as the Sprint Goal, the selected items and a plan.
+
+> The Product Backlog is an emergent, ordered list of what is needed to improve the product. It is the single source of work undertaken by the Scrum Team. [...] The Sprint Backlog is composed of the Sprint Goal (why), the set of Product Backlog items selected for the Sprint (what), as well as an actionable plan for delivering the Increment (how).
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-backlogs`
+
+### November 2020: In the 2020 guide each artefact carries a commitment: the Product Goal for the Product Backlog, the Sprint Goal for the Sprint Backlog, and the Definition of Done for the Increment.
+
+> For the Product Backlog it is the Product Goal. For the Sprint Backlog it is the Sprint Goal. For the Increment it is the Definition of Done.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-commitments`
+
+### November 2020: The 2020 guide makes the Daily Scrum a 15-minute event for the Developers, held at the same time and place every working day of the Sprint.
+
+> The Daily Scrum is a 15-minute event for the Developers of the Scrum Team. To reduce complexity, it is held at the same time and place every working day of the Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-daily-scrum`
+
+### November 2020: The 2020 Scrum Guide defines Scrum as a lightweight framework for generating value through adaptive solutions to complex problems.
+
+> Scrum is a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-definition`
+
+### November 2020: The 2020 guide says Scrum is founded on empiricism and lean thinking, and that its events rest on three pillars: transparency, inspection and adaptation.
+
+> Scrum is founded on empiricism and lean thinking. Empiricism asserts that knowledge comes from experience and making decisions based on what is observed. [...] These events work because they implement the empirical Scrum pillars of transparency, inspection, and adaptation.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-empiricism`
+
+### November 2020: The 2020 guide honours Individual Inc., Newspage, Fidelity Investments and IDX as the first places where Scrum was tried and proven.
+
+> To honor the first places where it was tried and proven, we recognize Individual Inc., Newspage, Fidelity Investments, and IDX (now GE Medical).
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Note: The guide does not name Easel Corporation, where Sutherland places the first Scrum team in 1993 (see scrum-first-team-easel-1993).
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-first-places`
+
+### November 2020: The 2020 guide says Scrum is free, and the guide is offered under the Creative Commons Attribution Share-Alike licence.
+
+> Scrum is free and offered in this Guide. [...] This publication is offered for license under the Attribution Share-Alike license of Creative Commons
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-free-licence`
+
+### November 2020: The 2020 guide calls the framework immutable and says that implementing only parts of Scrum is possible but the result is not Scrum.
+
+> The Scrum framework, as outlined herein, is immutable. While implementing only parts of Scrum is possible, the result is not Scrum.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-immutable`
+
+### November 2020: The 2020 guide says an Increment must be usable, and that work is not part of an Increment unless it meets the Definition of Done.
+
+> An Increment is a concrete stepping stone toward the Product Goal. [...] In order to provide value, the Increment must be usable. [...] Work cannot be considered part of an Increment unless it meets the Definition of Done.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-increment`
+
+### November 2020: The 2020 guide makes the Product Owner accountable for maximising the value of the product, and says the Product Owner is one person, not a committee.
+
+> The Product Owner is accountable for maximizing the value of the product resulting from the work of the Scrum Team. [...] The Product Owner is one person, not a committee.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-product-owner`
+
+### November 2020: The 2020 guide says the Sprint Retrospective plans ways to increase quality and effectiveness, concludes the Sprint, and is time-boxed to at most three hours for a one-month Sprint.
+
+> The purpose of the Sprint Retrospective is to plan ways to increase quality and effectiveness. [...] The Sprint Retrospective concludes the Sprint. It is timeboxed to a maximum of three hours for a one-month Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-retrospective`
+
+### November 2020: The 2020 guide makes the Scrum Master accountable for establishing Scrum and for the team's effectiveness, and calls Scrum Masters "true leaders who serve".
+
+> The Scrum Master is accountable for establishing Scrum as defined in the Scrum Guide. [...] The Scrum Master is accountable for the Scrum Team’s effectiveness. [...] Scrum Masters are true leaders who serve the Scrum Team and the larger organization.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-scrum-master`
+
+### November 2020: Under the 2020 guide a Scrum Team is one Scrum Master, one Product Owner and the Developers, with no sub-teams or hierarchies, and typically ten people or fewer.
+
+> The Scrum Team consists of one Scrum Master, one Product Owner, and Developers. Within a Scrum Team, there are no sub-teams or hierarchies. [...] typically 10 or fewer people.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-scrum-team`
+
+### November 2020: The 2020 guide makes Sprints fixed-length events of one month or less, each starting immediately after the previous one ends.
+
+> Sprints are the heartbeat of Scrum, where ideas are turned into value. They are fixed length events of one month or less to create consistency. A new Sprint starts immediately after the conclusion of the previous Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-sprint`
+
+### November 2020: The 2020 guide gives Sprint Planning three topics (why, what and how) and a time-box of at most eight hours for a one-month Sprint.
+
+> Topic One: Why is this Sprint valuable? [...] Topic Two: What can be Done this Sprint? [...] Topic Three: How will the chosen work get done? [...] Sprint Planning is timeboxed to a maximum of eight hours for a one-month Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-sprint-planning`
+
+### November 2020: The 2020 guide calls the Sprint Review a working session rather than a presentation, time-boxed to at most four hours for a one-month Sprint.
+
+> The Sprint Review is a working session and the Scrum Team should avoid limiting it to a presentation. The Sprint Review is the second to last event of the Sprint and is timeboxed to a maximum of four hours for a one-month Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-sprint-review`
+
+### November 2020: The 2020 guide speaks of working in Sprints at a sustainable pace.
+
+> Working in Sprints at a sustainable pace improves the Scrum Team’s focus and consistency.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-sustainable-pace`
 
 ### 8 April 2021: In the same 2021 conversation Fowler said Agile was everywhere, but that what one sees everywhere is a faux Agile rather than the real thing.
 
@@ -1176,6 +1575,15 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Project Management Institute (PMI), Agile Alliance
 - Fact id: `pmi-agile-alliance-agreement-2024`
 
+### 2025: The Kanban Guide by Daniel Vacanti and John Coleman defines Kanban as a strategy for optimising the flow of value through a process, made of three practices.
+
+> Kanban is a strategy for optimizing the flow of value through a process. It comprises the following three practices working in tandem:
+
+- Source (primary, document): [The Kanban Guide (2025 edition)](https://prokanban.org/the-kanban-guide/), ProKanban.org, published 2025. Read 29 November 2026.
+- Note: Read on ProKanban.org, which says it renders the 2025 edition verbatim; the guide carries the notice "© 2019-2025 Orderly Disruption Limited, Daniel S. Vacanti, Inc." and the CC BY-SA 4.0 licence. Authorship (John Coleman and Daniel Vacanti) is from kanbanguides.org.
+- Connects: Daniel S. Vacanti, John Coleman, ProKanban.org, The Kanban Guide
+- Fact id: `kanban-guide-2025-definition`
+
 ### 2025: In its 2025 annual report the Scrum Alliance describes itself as a global community of nearly 1.8 million professionals.
 
 > As a global community of nearly 1.8 million professionals
@@ -1265,6 +1673,39 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Jon Kern, Manifesto for Agile Software Development
 - Fact id: `kern-2026-manifesto-will-endure`
 
+### November 2026: Kanban University's guide says boards are the most common way to visualise a Kanban system and that limiting work in progress creates a pull system, drawing in new work only when there is capacity.
+
+> Kanban boards are the most common way to visualize a Kanban system. Work is pulled from left to right [...] It also creates a pull system: new work is drawn in only when there is capacity
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-board-pull`
+
+### November 2026: Kanban University's guide lists six general practices: visualise, limit work in progress, manage flow, make policies explicit, implement feedback loops, and improve collaboratively.
+
+> Visualize [...] Limit Work in Progress (WIP) [...] Manage Flow [...] Make Policies Explicit [...] Implement Feedback Loops [...] Improve Collaboratively, Evolve Experimentally
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Note: Read in version 2.1 of the guide (November 2026), which says its content is unchanged from the previous edition; the earlier edition's date was not found.
+- Connects: Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-method-practices`
+
+### November 2026: Kanban University says that starting Kanban needs no reorganisation and no new job titles or roles.
+
+> No reorganisation is required to begin improving. No one needs a new job title, role, or set of responsibilities.
+
+- Source (primary, document): [About Kanban University](https://kanban.university/about/), Kanban University. Read 29 November 2026.
+- Connects: Kanban University
+- Fact id: `kanban-no-new-roles`
+
+### November 2026: Kanban University says Kanban is neither a methodology nor a process framework, and that the choice is never Kanban versus a framework but Kanban added to an existing way of working.
+
+> Kanban is not a methodology nor a process framework. Rather, it is a management method or approach that should be applied to an existing process or way of working. There is never a question of using Kanban versus a given methodology or framework. Rather, it is always adding Kanban using an existing methodology, framework, or way of working.
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-not-a-methodology`
+
 ### November 2026: Scaled Agile's own page said, when read in November 2026, that more than 1,000,000 practitioners had been trained in SAFe and more than 20,000 enterprises had adopted it.
 
 > has been adopted by more than 20,000 enterprises across the globe. More than 1,000,000 practitioners have been trained through a role-based curriculum
@@ -1283,6 +1724,15 @@ One record per claim: the claim in our words, the exact words of the source, the
 - Connects: Scrum.org
 - Fact id: `scrum-org-certified-count-2026`
 
+### November 2026: Toyota's own page on its production system credits Taiichi Ohno (1912 to 1990), backed by Eiji Toyoda, with helping establish the Toyota Production System and creating the basic framework for Just-in-Time.
+
+> With strong backing from Eiji Toyoda, Taiichi Ohno built the foundation of the Toyota spirit of monozukuri by helping establish the Toyota Production System, and creating the basic framework for the Just-in-Time method.
+
+- Source (primary, document): [Toyota Production System](https://global.toyota/en/company/vision-and-philosophy/production-system/), Toyota Motor Corporation. Read 29 November 2026.
+- Note: The page gives Ohno's dates (1912 to 1990) but no date for his work, so the fact is dated to when Toyota's page was read. The page does not use the word kanban.
+- Connects: Taiichi Ohno, Toyota Motor Corporation
+- Fact id: `toyota-ohno-jit-framework`
+
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/facts/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/facts/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

@@ -66,4 +66,4 @@ The document itself: [https://martinfowler.com/articles/newMethodologyOriginal.h
 1. "However there is a definite way of doing things in the open source community, and much of their approach is as applicable to closed source projects as it is to open source." (primary) [The New Methodology (Original)](https://martinfowler.com/articles/newMethodologyOriginal.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/the-new-methodology/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/the-new-methodology/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

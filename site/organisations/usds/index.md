@@ -31,4 +31,4 @@ US government unit launched in August 2014 with the Digital Services Playbook [1
 1. "With today’s announcement, the Administration is also releasing for public comment two crucial components in our growing IT toolkit that will help enable agencies to do their best work – the Digital Services Playbook and the TechFAR Handbook." (primary) [Delivering a Customer-Focused Government Through Smarter IT](https://obamawhitehouse.archives.gov/blog/2014/08/11/delivering-customer-focused-government-through-smarter-it), The White House (Obama administration archive). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/usds/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/usds/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

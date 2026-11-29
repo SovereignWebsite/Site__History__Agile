@@ -23,4 +23,4 @@ Creator of the Scaled Agile Framework [1].
 1. "the book Agile Software Requirements had just been published in 2011. And you’ll also recognize this book as the foundation and initial version of the Scaled Agile Framework." (primary) [A Decade in SAFe Adaptation: The Scaled Agile Framework, 10 Years Later](https://scaledagile.com/blog/a-decade-in-adaptation-the-scaled-agile-framework-10-years-later/), Scaled Agile, Inc.. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/dean-leffingwell/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/dean-leffingwell/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

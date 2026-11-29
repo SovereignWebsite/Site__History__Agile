@@ -23,4 +23,4 @@ Open source foundation that Ward Cunningham joined in 2005 [1].
 1. "Ward Cunningham is joining the Eclipse Foundation as Director, Committer Community Development. Ward's track record of invention in areas such as wikis, patterns and agile development are known worldwide. His current interests in open source and developing communities of developers are a perfect match for the work we need to do at Eclipse." (primary) [Ward Cunningham Joins the Eclipse Foundation](https://www.eclipse.org/org/press-release/20051019cunningham.html), Eclipse Foundation. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/eclipse-foundation/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/eclipse-foundation/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

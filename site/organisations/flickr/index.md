@@ -35,4 +35,4 @@ Photo site whose engineers gave the 2009 talk on developers and operations coope
 1. "Here are the slides: 10+ Deploys Per Day: Dev and Ops Cooperation at Flickr" (primary) [Slides for Velocity Talk 2009](https://www.kitchensoap.com/tag/velocity-conference/), Kitchen Soap (kitchensoap.com). Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/flickr/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/flickr/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

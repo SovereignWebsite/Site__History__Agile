@@ -88,4 +88,4 @@ Manifesto author; helped shape the published description of Feature-Driven Devel
 2. ""It's amazing that those simple amounts of words did so much for the world, but I think it will endure because the first bullet – individuals and interactions – really is key," Kern says." (secondary) [Agile Manifesto turns 25 - just in time for vibe coding to test it](https://www.theregister.com/2026/02/19/jon_kern_vibe_coding/), The Register. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/jon-kern/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/jon-kern/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

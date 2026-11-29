@@ -44,4 +44,4 @@ Robert C. Martin's firm [1]; host of the first ScrumMaster course [2].
 2. "I went on to develop a two-day ScrumMaster course, the first of which was conducted at ObjectMentor in Chicago in 2002." (primary) [About Scrum.org](https://www.scrum.org/about), Scrum.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/organisations/object-mentor/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/organisations/object-mentor/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

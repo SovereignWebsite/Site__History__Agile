@@ -90,6 +90,15 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Connects: John Allspaw, Paul Hammond, Flickr, 10+ Deploys Per Day: Dev and Ops Cooperation at Flickr, Velocity 2009
 - Fact id: `ten-deploys-2009`
 
+### 21 December 2009: Henrik Kniberg and Mattias Skarin's 2009 book compared Kanban and Scrum "for understanding, not for judgement".
+
+> Part I illustrates the similarities and differences between Kanban and Scrum, comparing for understanding, not for judgement. There is no such thing as a good or bad tool
+
+- Source (primary, book): [Kanban and Scrum - Making the Most of Both](https://www.infoq.com/minibooks/kanban-scrum-minibook), InfoQ, published 21 December 2009. Read 29 November 2026.
+- Note: The book's own description on InfoQ, which published it free as a minibook; the book's full text was not fetched.
+- Connects: Henrik Kniberg, Mattias Skarin, Kanban and Scrum: Making the Most of Both
+- Fact id: `kniberg-skarin-kanban-and-scrum-2009`
+
 ### 2010: Jez Humble's site dates the Continuous Delivery book to 2010.
 
 > Continuous Delivery book (2010)
@@ -105,6 +114,22 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Source (primary, document): [About ICA](https://www.icagile.com/about-us), International Certification Alliance (formerly ICAgile). Read 27 November 2026.
 - Connects: ICAgile (International Certification Alliance)
 - Fact id: `icagile-2010`
+
+### 2010: Kanban University says the Kanban Method is based on David J. Anderson's 2010 book and has its roots in lean manufacturing.
+
+> The roots of the method are found in Lean Manufacturing. [...] The Kanban Method as described here is based on Kanban: Successful Evolutionary Change for Your Technology Business, by David J Anderson, 2010.
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: David J. Anderson, Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-method-anderson-2010`
+
+### 2010: Kanban University says it was founded in 2010 by David J. Anderson and others as the home of the Kanban Method.
+
+> Founded in 2010 by David J Anderson and a group of dedicated Kanban enthusiasts, Kanban University is the global home of the Kanban Method.
+
+- Source (primary, document): [About Kanban University](https://kanban.university/about/), Kanban University. Read 29 November 2026.
+- Connects: David J. Anderson, Kanban University
+- Fact id: `kanban-university-founded-2010`
 
 ### 2010: Schwaber and Sutherland wrote the first version of the Scrum Guide in 2010.
 
@@ -123,6 +148,23 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Connects: Dean Leffingwell, Scaled Agile, Inc.
 - Fact id: `safe-2011`
 
+### 2011: The 2011 revision made the Product Backlog "ordered" rather than "prioritized" and removed the reference to chickens and pigs.
+
+> The Product Backlog is "ordered," instead of "prioritized," providing flexibility to the Product Owner to optimize value in his or her unique circumstances. [...] Removed the reference to chickens and pigs.
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2011-ordered-no-chickens`
+
+### 28 March 2011: In 2011 Fowler called lousy certifications "a canker to our profession", while sympathising with trainers who offer them to bring people to a valuable course.
+
+> Lousy certifications are a canker to our profession and we should work as much as we can to remove them. Many people I know and respect offer certifications as part of their training courses. This is bad in that it reinforces the canker, but on the whole I sympathize.
+
+- Source (primary, own-post): [Certification Competence Correlation](https://martinfowler.com/bliki/CertificationCompetenceCorrelation.html), martinfowler.com, published 28 March 2011. Read 29 November 2026.
+- Connects: Martin Fowler
+- Fact id: `fowler-certification-canker-2011`
+
 ### 24 May 2011: Asked ten years on what he would change in the Manifesto, Kent Beck told SD Times it was fine for its time and that delivering working software is not valuable if working software is not what is most needed.
 
 > I think it was fine for its time. Now I think the focus needs to shift to using a mature, transparent, responsible development process to create the greatest possible value in a larger context. Delivering working software isn’t valuable if working software isn’t what is needed most.
@@ -131,6 +173,14 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Note: An interview: SD Times is the record of the words; no transcript by Beck himself was found.
 - Connects: Kent Beck
 - Fact id: `beck-2011-fine-for-its-time`
+
+### 30 July 2012: A director of software development quoted by CIO in 2012 welcomed the end of end-of-sprint crunches when his teams moved to Kanban, but worried that losing sprint boundaries lost a sense of urgency.
+
+> no more exhausted testers at the end of the sprint, working late hours to meet a commitment made two weeks before. Worried, he continues, at the lack of iteration boundaries; as awkward as they were, the firm commitments did create a sense of urgency, a sort of operational tempo.
+
+- Source (secondary, reporting): [How the Kanban Method Changes Software Engineering](https://www.cio.com/article/2393677/how-the-kanban-method-changes-software-engineering.html), CIO, published 30 July 2012. Read 29 November 2026.
+- Note: Secondary: a practitioner quoted in a CIO feature by Matthew Heusser.
+- Fact id: `kanban-team-sprint-tempo-2012`
 
 ### October 2012: In October 2012 Henrik Kniberg and Anders Ivarsson published a paper on how Spotify organised its teams, with a disclaimer that they did not invent the model and that it was only a snapshot.
 
@@ -147,6 +197,15 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Source (primary, document): [Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds](https://blog.crisp.se/wp-content/uploads/2012/11/SpotifyScaling.pdf), Crisp (blog.crisp.se), published October 2012. Read 27 November 2026.
 - Connects: Henrik Kniberg, Anders Ivarsson, Spotify, Scaling Agile @ Spotify with Tribes, Squads, Chapters & Guilds
 - Fact id: `spotify-squad-like-scrum-team`
+
+### 2013: The 2013 revision made Sprint Planning one event, formally included the Sprint Goal, and spoke of refining rather than grooming the Product Backlog.
+
+> Sprint Planning is now one event. [...] Note the formal inclusion of a Sprint Goal. The Product Backlog is refined rather than groomed.
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2013-sprint-goal`
 
 ### 30 May 2013: Fowler called the book by Jez Humble and Dave Farley the foundation book on continuous delivery, which builds on continuous integration.
 
@@ -272,6 +331,15 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Connects: Robert C. Martin
 - Fact id: `martin-waterfall-battle-2015`
 
+### 2016: The 2016 revision added a section on the Scrum Values: commitment, courage, focus, openness and respect.
+
+> A section on Scrum Values. When the values of commitment, courage, focus, openness and respect are embodied and lived by the Scrum Team
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2016-values`
+
 ### 16 February 2016: The GOV.UK Service Manual says UK government digital services must be built and run with the agile approach.
 
 > You must use the agile approach to project management to build and run government digital services.
@@ -304,6 +372,15 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Source (primary, own-post): [Dark Scrum](https://ronjeffries.com/articles/016-09ff/defense/), ronjeffries.com, published 8 September 2016. Read 27 November 2026.
 - Connects: Ron Jeffries, Dark Scrum
 - Fact id: `jeffries-dark-scrum-good-framework`
+
+### November 2017: The November 2017 Scrum Guide described the Scrum Master as a servant-leader for the Scrum Team.
+
+> The Scrum Master is a servant-leader for the Scrum Team.
+
+- Source (primary, document): [The Scrum Guide (November 2017)](https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-US.pdf), scrumguides.org, published November 2017. Read 29 November 2026.
+- Note: The 2020 guide no longer uses the word "servant-leader"; it says Scrum Masters are "true leaders who serve" (see scrum-guide-2020-scrum-master). The revision history does not itself mention this change of wording.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2017)
+- Fact id: `scrum-guide-2017-servant-leader`
 
 ### 10 May 2018: In May 2018 Jeffries wrote that it broke his heart to see the Manifesto's ideas used to make developers' lives worse, and that developers should abandon "Agile".
 
@@ -354,6 +431,14 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Connects: Martin Fowler, The State of Agile Software in 2018, Agile Australia 2018
 - Fact id: `fowler-faux-agile-2018`
 
+### 30 August 2018: In 2018 Gojko Adzic wrote that the sprint metaphor had taken on a dangerous literal meaning, with teams running at full speed on a continuous treadmill, and urged a return to XP's "iterations".
+
+> The sprint metaphor has now taken on a dangerous literal meaning. [...] to run at full speed on a continuous treadmill. [...] please stop thinking about sprints and go back to the more neutral idea of iterations from XP
+
+- Source (primary, own-post): [Sprints, marathons and root canals](https://gojko.net/2018/08/30/sprints-marathons-root-canals.html), gojko.net, published 30 August 2018. Read 29 November 2026.
+- Connects: Gojko Adzic
+- Fact id: `adzic-sprint-treadmill-2018`
+
 ### October 2018: In October 2018 the U.S. Defense Innovation Board published a guide for telling real agile projects from waterfall ones "in agile clothing", since nearly every Department of Defense software project was now called agile.
 
 > Agile is a buzzword of software development, and so all DoD software development projects are, almost by default, now declared to be “agile.”
@@ -362,6 +447,15 @@ Agile became the default and an industry. Scrum.org split from the Scrum Allianc
 - Note: The document is marked "WORKING DOCUMENT // DRAFT", version 0.4, cleared for open publication on 9 October 2018.
 - Connects: U.S. Department of Defense, DIB Guide: Detecting Agile BS
 - Fact id: `dib-detecting-agile-bs-2018`
+
+### 2 October 2018: In 2018 a Scrum Master writing on the Scrum.org blog said people saw the Scrum Master title as too ordinary and too cheap, and that Scrum Masters were calling themselves Agile Coaches instead.
+
+> I observe that people think the Scrum Master title is too common, too ordinary, too inferior and most of all: too cheap. [...] the people reacting are mostly Scrum Masters saying they are Agile Coaches
+
+- Source (primary, own-post): [Scrum Master is a great job title](https://www.scrum.org/resources/blog/scrum-master-great-job-title), Scrum.org, published 2 October 2018. Read 29 November 2026.
+- Note: A post by Roland Flemm on the Scrum.org blog: his own view, not a Scrum.org statement.
+- Connects: Scrum.org
+- Fact id: `flemm-scrum-master-title-2018`
 
 ### 9 August 2019: On 9 August 2019 the Project Management Institute announced that it had acquired Disciplined Agile.
 
@@ -386,4 +480,4 @@ Before: [The spread](https://agile.history.sovereignweb.site/eras/the-spread/). 
 7. "And yet what I'm hearing so much is the Agile Industrial Complex imposing methods upon people, and that to me is an absolute travesty." (primary) [The State of Agile Software in 2018](https://martinfowler.com/articles/agile-aus-2018.html), martinfowler.com. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/eras/industry-and-scale/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/eras/industry-and-scale/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

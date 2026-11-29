@@ -163,4 +163,4 @@ The document itself: [https://agilemanifesto.org/](https://agilemanifesto.org/)
 1. "Individuals and interactions over processes and tools Working software over comprehensive documentation Customer collaboration over contract negotiation Responding to change over following a plan" (primary) [Manifesto for Agile Software Development](https://agilemanifesto.org/), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/agile-manifesto/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/agile-manifesto/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

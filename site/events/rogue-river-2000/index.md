@@ -24,4 +24,4 @@ Gathering of Extreme Programming proponents organised by Kent Beck in Oregon in 
 1. "The meeting at Snowbird was incubated at an earlier get together of Extreme Programming proponents, and a few "outsiders," organized by Kent Beck at the Rogue River Lodge in Oregon in the spring of 2000." (primary) [History: The Agile Manifesto](https://agilemanifesto.org/history.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/events/rogue-river-2000/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/events/rogue-river-2000/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

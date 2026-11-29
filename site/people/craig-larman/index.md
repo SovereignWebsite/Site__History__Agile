@@ -91,4 +91,4 @@ Co-author of the 2003 history of iterative development [1] and co-creator of LeS
 2. "So, since 2005 we have teamed up to work with clients to scale up Scrum." (primary) [Introduction to LeSS](https://less.works/less/framework/introduction), less.works. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/craig-larman/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/craig-larman/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

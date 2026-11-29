@@ -42,4 +42,4 @@ Thoughtworks retreat in Utah marking the Manifesto's 25th anniversary [1].
 1. "is marking the 25th anniversary of the Agile Manifesto by convening clients, practitioners and industry leaders for the Future of Software Development Retreat. [...] Taking place February 1–3 in Park City, Utah" (primary) [Thoughtworks marks 25th anniversary of Agile Manifesto with Future of Software Development Retreat](https://www.thoughtworks.com/en-us/about-us/news/2026/future-of-software-development-retreat), Thoughtworks. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/events/future-of-software-development-2026/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/events/future-of-software-development-2026/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

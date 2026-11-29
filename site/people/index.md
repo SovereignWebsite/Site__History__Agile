@@ -10,31 +10,38 @@ Public, professional facts only, each with its source.
 - [Bas Vodde](https://agile.history.sovereignweb.site/people/bas-vodde/) (1 fact, 2005): Co-creator of LeSS with Craig Larman.
 - [Bertrand Meyer](https://agile.history.sovereignweb.site/people/bertrand-meyer/) (1 fact, 2014): Software engineering author of Agile! The Good, the Hype and the Ugly.
 - [Brian Marick](https://agile.history.sovereignweb.site/people/brian-marick/) (2 facts, 2001): Manifesto author; represented part of the software testing community at Snowbird.
+- [Corey Ladas](https://agile.history.sovereignweb.site/people/corey-ladas/) (1 fact, 2008): Wrote the paper "Scrum-ban" on bringing kanban into a Scrum team.
 - [Craig Larman](https://agile.history.sovereignweb.site/people/craig-larman/) (8 facts, 1930 to 2005): Co-author of the 2003 history of iterative development and co-creator of LeSS.
+- [Daniel S. Vacanti](https://agile.history.sovereignweb.site/people/daniel-vacanti/) (1 fact, 2025): Co-author of The Kanban Guide.
 - [Dave Farley](https://agile.history.sovereignweb.site/people/dave-farley/) (2 facts, 2010 to 2013): Co-author of Continuous Delivery.
 - [Dave Thomas](https://agile.history.sovereignweb.site/people/dave-thomas/) (8 facts, 2001 to 2014): Manifesto author; co-author of The Pragmatic Programmer; wrote "Agile is Dead (Long Live Agility)" in 2014.
-- [David J. Anderson](https://agile.history.sovereignweb.site/people/david-anderson/) (1 fact, 2004): Introduced kanban systems to software teams at Microsoft and Corbis.
+- [David J. Anderson](https://agile.history.sovereignweb.site/people/david-anderson/) (4 facts, 2004 to 2010): Introduced kanban systems to software teams at Microsoft and Corbis; his 2010 book is the basis of the Kanban Method and he founded Kanban University.
 - [Dean Leffingwell](https://agile.history.sovereignweb.site/people/dean-leffingwell/) (1 fact, 2011): Creator of the Scaled Agile Framework.
 - [Eric S. Raymond](https://agile.history.sovereignweb.site/people/eric-raymond/) (3 facts, 1997 to 2000): Author of The Cathedral and the Bazaar.
 - [Erich Gamma](https://agile.history.sovereignweb.site/people/erich-gamma/) (1 fact, 1997): Co-author of JUnit with Kent Beck.
 - [Gerald M. Weinberg](https://agile.history.sovereignweb.site/people/gerald-weinberg/) (1 fact, 1957): Software author who recalled incremental development in 1957.
-- [Henrik Kniberg](https://agile.history.sovereignweb.site/people/henrik-kniberg/) (3 facts, 2012 to 2015): Co-author of the 2012 paper on Spotify's team structure.
-- [Hirotaka Takeuchi](https://agile.history.sovereignweb.site/people/hirotaka-takeuchi/) (2 facts, 1986 to 1995): Co-author of "The New New Product Development Game".
-- [Ikujiro Nonaka](https://agile.history.sovereignweb.site/people/ikujiro-nonaka/) (2 facts, 1986 to 1995): Co-author of "The New New Product Development Game".
+- [Gojko Adzic](https://agile.history.sovereignweb.site/people/gojko-adzic/) (1 fact, 2018): Author who argued in 2018 that the sprint metaphor had become a treadmill.
+- [Henrik Kniberg](https://agile.history.sovereignweb.site/people/henrik-kniberg/) (4 facts, 2009 to 2015): Co-author of the 2012 paper on Spotify's team structure. Co-wrote a 2009 book comparing Kanban and Scrum.
+- [Hirotaka Takeuchi](https://agile.history.sovereignweb.site/people/hirotaka-takeuchi/) (3 facts, 1986 to 1995): Co-author of "The New New Product Development Game".
+- [Ikujiro Nonaka](https://agile.history.sovereignweb.site/people/ikujiro-nonaka/) (3 facts, 1986 to 1995): Co-author of "The New New Product Development Game".
 - [James Grenning](https://agile.history.sovereignweb.site/people/james-grenning/) (1 fact, 2001): Manifesto author.
+- [James O. Coplien](https://agile.history.sovereignweb.site/people/james-coplien/) (1 fact, 1993): Author of the paper on Borland's Quattro Pro team that, by Sutherland's account, prompted the first daily Scrum meeting.
 - [Jeff De Luca](https://agile.history.sovereignweb.site/people/jeff-de-luca/) (2 facts, 1999 to 2001): Described as the primary contributor to Feature-Driven Development.
-- [Jeff Sutherland](https://agile.history.sovereignweb.site/people/jeff-sutherland/) (6 facts, 1995 to 2020): Manifesto author; co-creator of Scrum and co-author of the Scrum Guide.
+- [Jeff Sutherland](https://agile.history.sovereignweb.site/people/jeff-sutherland/) (37 facts, 1993 to 2020): Manifesto author; co-creator of Scrum and co-author of the Scrum Guide.
 - [Jeremiah Lee](https://agile.history.sovereignweb.site/people/jeremiah-lee/) (1 fact, 2020): Former Spotify product manager who wrote about the model in 2020.
 - [Jez Humble](https://agile.history.sovereignweb.site/people/jez-humble/) (2 facts, 2010 to 2013): Co-author of Continuous Delivery.
 - [Jim Highsmith](https://agile.history.sovereignweb.site/people/jim-highsmith/) (13 facts, 2000 to 2021): Manifesto author; primary developer of Adaptive Software Development and writer of the Manifesto's history page.
 - [John Allspaw](https://agile.history.sovereignweb.site/people/john-allspaw/) (2 facts, 2009): Co-presenter of the 2009 Flickr talk on developers and operations.
+- [John Coleman](https://agile.history.sovereignweb.site/people/john-coleman/) (1 fact, 2025): Co-author of The Kanban Guide.
 - [Jon Kern](https://agile.history.sovereignweb.site/people/jon-kern/) (6 facts, 2001 to 2026): Manifesto author; helped shape the published description of Feature-Driven Development; still speaking for the Manifesto in 2026.
 - [Junade Ali](https://agile.history.sovereignweb.site/people/junade-ali/) (2 facts, 2024): Author of Impact Engineering and of the 2024 Engprax study.
-- [Ken Schwaber](https://agile.history.sovereignweb.site/people/ken-schwaber/) (12 facts, 1995 to 2020): Manifesto author; co-creator of Scrum, founder of Scrum.org.
+- [Ken Schwaber](https://agile.history.sovereignweb.site/people/ken-schwaber/) (37 facts, 1995 to 2020): Manifesto author; co-creator of Scrum, founder of Scrum.org.
 - [Kent Beck](https://agile.history.sovereignweb.site/people/kent-beck/) (8 facts, 1996 to 2014): Manifesto author; led the Chrysler C3 project where Extreme Programming came together, and co-wrote JUnit.
+- [Kiichiro Toyoda](https://agile.history.sovereignweb.site/people/kiichiro-toyoda/) (1 fact, 1938): Founder of Toyota Motor Corporation, who proposed Just-in-Time production at the Koromo Plant.
 - [Mark Lines](https://agile.history.sovereignweb.site/people/mark-lines/) (1 fact, 2019): Co-creator of Disciplined Agile.
-- [Martin Fowler](https://agile.history.sovereignweb.site/people/martin-fowler/) (24 facts, 1996 to 2026): Manifesto author; Chief Scientist of Thoughtworks, chronicler of the methods and a critic of "faux-agile".
+- [Martin Fowler](https://agile.history.sovereignweb.site/people/martin-fowler/) (26 facts, 1996 to 2026): Manifesto author; Chief Scientist of Thoughtworks, chronicler of the methods and a critic of "faux-agile".
 - [Mary Poppendieck](https://agile.history.sovereignweb.site/people/mary-poppendieck/) (1 fact, 2003): Co-author of Lean Software Development.
+- [Mattias Skarin](https://agile.history.sovereignweb.site/people/mattias-skarin/) (1 fact, 2009): Co-author with Henrik Kniberg of Kanban and Scrum: Making the Most of Both.
 - [Mike Beedle](https://agile.history.sovereignweb.site/people/mike-beedle/) (2 facts, 2001): Manifesto author; an early adopter of Scrum.
 - [Mike Cohn](https://agile.history.sovereignweb.site/people/mike-cohn/) (1 fact, 2003): Co-founder of the Scrum Alliance, by his own account.
 - [Patrick Debois](https://agile.history.sovereignweb.site/people/patrick-debois/) (2 facts, 2009): Founder of devopsdays.
@@ -44,10 +51,11 @@ Public, professional facts only, each with its source.
 - [Ron Jeffries](https://agile.history.sovereignweb.site/people/ron-jeffries/) (8 facts, 2001 to 2018): Manifesto author; the first Extreme Programming coach; coined "Dark Scrum".
 - [Scott Ambler](https://agile.history.sovereignweb.site/people/scott-ambler/) (1 fact, 2019): Co-creator of Disciplined Agile.
 - [Steve Mellor](https://agile.history.sovereignweb.site/people/steve-mellor/) (1 fact, 2001): Manifesto author.
+- [Taiichi Ohno](https://agile.history.sovereignweb.site/people/taiichi-ohno/) (1 fact, 2026): Toyota engineer (1912 to 1990) whom Toyota credits with the basic framework for Just-in-Time.
 - [Tom Poppendieck](https://agile.history.sovereignweb.site/people/tom-poppendieck/) (1 fact, 2003): Co-author of Lean Software Development.
 - [Victor R. Basili](https://agile.history.sovereignweb.site/people/victor-basili/) (7 facts, 1930 to 2003): Co-author of the 2003 history of iterative and incremental development.
 - [Ward Cunningham](https://agile.history.sovereignweb.site/people/ward-cunningham/) (7 facts, 1995 to 2005): Manifesto author; creator of the wiki, an early collaborator of Kent Beck, later at the Eclipse Foundation.
 - [Winston W. Royce](https://agile.history.sovereignweb.site/people/winston-royce/) (4 facts, 1970 to 2003): Author of the 1970 paper on managing large software developments.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

@@ -25,4 +25,4 @@ The document itself: [https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/D
 1. "Agile is a buzzword of software development, and so all DoD software development projects are, almost by default, now declared to be “agile.”" (primary) [DIB Guide: Detecting Agile BS](https://media.defense.gov/2018/Oct/09/2002049591/-1/-1/0/DIB_DETECTING_AGILE_BS_2018.10.05.PDF), U.S. Department of Defense, Defense Innovation Board. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/documents/dib-detecting-agile-bs/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/documents/dib-detecting-agile-bs/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

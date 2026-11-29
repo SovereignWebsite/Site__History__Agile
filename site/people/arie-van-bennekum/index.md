@@ -49,4 +49,4 @@ Manifesto author; involved in DSDM and the DSDM Consortium from 1997 [1].
 1. "Arie van Bennekum has been actively involved in DSDM and the DSDM Consortium since 1997." (primary) [Authors: The Agile Manifesto](https://agilemanifesto.org/authors.html), agilemanifesto.org. Read 27 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/people/arie-van-bennekum/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/people/arie-van-bennekum/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

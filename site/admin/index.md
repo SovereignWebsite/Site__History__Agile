@@ -10,16 +10,16 @@ Dinis Cruz asked for "a mix of Wikipedia, research, state of affairs": where it 
 
 1. Each source was fetched and its text kept (`docs/tools/fetch_source.mjs`).
 2. Each claim was written as one record with the exact words of the source (`site/data/facts.json`).
-3. A check compares every quote, word for word, with the text that was fetched, and refuses the build if one is not there (`docs/tools/check_facts.mjs`). All 150 quotes pass.
+3. A check compares every quote, word for word, with the text that was fetched, and refuses the build if one is not there (`docs/tools/check_facts.mjs`). All 203 quotes pass.
 4. c.history then re-read a sample of the facts against their sources by hand, and removed or corrected what did not hold.
 5. The people, organisations, events and documents, and the timeline, are derived from the facts (`docs/tools/derive.mjs`).
 6. The pages and their markdown twins are rendered from the data (`docs/tools/build.mjs`). No page is written by hand.
 
 ## The numbers
 
-- 150 facts from 73 sources; 83% of the facts rest on a primary source.
+- 203 facts from 91 sources; 86% of the facts rest on a primary source.
 - 1 quotes are marked paraphrased or disputed, with a note. See [what is disputed](https://agile.history.sovereignweb.site/disputed/).
-- 110 people, organisations, events and documents; 6 eras; 7 threads.
+- 129 people, organisations, events and documents; 6 eras; 10 threads.
 - The version of each build is made by the publishing pipeline and shown at the foot of every page.
 
 ## What a check cannot do
@@ -90,6 +90,32 @@ Everything here was left OUT of `data/facts.json` (or kept only in the weaker fo
 - **Who first proposed the word "agile" at Snowbird.** None of the three primary accounts read (Highsmith, Fowler, Thomas) names a person.
 - **Grenning, Mellor, Beck:** agilemanifesto.org's authors page has no biography for them; Grenning and Mellor appear only as signatories.
 
+## Scrum and Kanban (read 2026-11-29)
+
+Hosts that refused or did not answer this time:
+
+| Host | Result | What it cost |
+|---|---|---|
+| scrumguides.org (older PDFs) | HTTP 404 on the guessed 2010 guide address | The 2010, 2011, 2013 and 2016 guides were not read; their changes rest on the official revision history page. The 2017 PDF was read. |
+| scruminc.com | HTTP 404 ("The First Scrum" PDF and a blog post on the word "sprint") | Sutherland's account was read in The Scrum Papers on jeffsutherland.com instead. Sutherland's own answer to the critics of the word "sprint" was not read. |
+| researchgate.net | HTTP 403 | Sutherland's Scrum Handbook not read. |
+| leansoftwareengineering.com | no connection (http and https) | Corey Ladas's "Scrum-ban" essay not read; it rests on InfoQ's 2008 report (secondary). |
+| agilemanagement.net | HTTP 404 | Anderson and Dumitriu's 2005 paper "From Worst to Best in 9 Months" and Anderson's old blog not read. |
+| crisp.se, secure.trifork.com | HTTP 404 / no connection | The full text of Kniberg and Skarin's "Kanban and Scrum" was not read; only its own description on InfoQ. |
+| scrumorg-website-prod.s3.amazonaws.com | HTTP 403 | The Kanban Guide for Scrum Teams (Scrum.org) PDF not read; its page on scrum.org returned only navigation text. |
+| martinfowler.com | HTTP 404 on a guessed address (CertificationCompetence) | The right address (CertificationCompetenceCorrelation) was found and read. |
+
+Looked for and not found in a source I could fetch:
+
+- **David J. Anderson's own account of Microsoft (2004) and Corbis (2006 to 2007).** His pages on djaa.com and Kanban University give only his 2010 book and the founding of Kanban University. The Corbis dates rest on Wikipedia (fact `kanban-anderson-microsoft-corbis`, which itself carries a "[by whom?]" tag).
+- **Taiichi Ohno's own words, and a dated Toyota statement of his role.** Toyota's pages credit him without a date, and do not use the word kanban when they do; the fact is dated to when the page was read. Ohno's book was not fetched. Popular dates for his first supermarket in the machine shop (1953) were seen only in search summaries and are not in the data.
+- **That kanban was adopted at all Toyota plants in 1963.** Toyota's chronology says only "Production control method using 'Kanban' commenced this year" (1963); the "all plants" wording appears only in secondary summaries.
+- **Who first used a 15-minute daily stand-up.** Not found. Sutherland's 2006 interview says the first meetings were "typically under 30 minutes"; the Scrum Guide's 15 minutes cannot be traced here to a first use. Schwaber's 1995 paper, as read, has no daily meeting.
+- **The date of the first edition of Kanban University's guide.** The version read is 2.1 (November 2026), which says its content is unchanged; the earlier date was not found.
+- **The 2020 guide's move away from "servant-leader" in its authors' words.** The revision history does not mention it; the change is shown only by comparing the 2017 and 2020 texts (facts `scrum-guide-2017-servant-leader` and `scrum-guide-2020-scrum-master`).
+- **"Development Team" replaced by "Developers"** is stated on the revision history page (one Scrum Team with PO, SM and Developers), but the page does not use the exact phrase "replaced Development Team with Developers"; the claim stays with what it says.
+- **A Scrum Alliance or Scrum.org statement on the Scrum Master as a job title.** Only a post by Roland Flemm on the Scrum.org blog (his own view) was used.
+
 ## The request and every change
 
 - The site began as one request in the Sovereign Website factory: [SovereignWebsite__IaC](https://github.com/SovereignWebsite/SovereignWebsite__IaC/tree/dev/requests). Its pipeline made the repository, the address and its certificate.
@@ -104,4 +130,4 @@ Everything here was left OUT of `data/facts.json` (or kept only in the weaker fo
 - The sister site: [The history of open source](https://open-source.history.sovereignweb.site/).
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/admin/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/admin/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json

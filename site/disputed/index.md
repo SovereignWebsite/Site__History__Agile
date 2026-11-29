@@ -99,9 +99,9 @@ Scrum is credited to Schwaber and Sutherland [10], but its name and image come f
 - Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, OOPSLA 1995
 - Fact id: `scrum-oopsla-1995`
 
-### 1995: Schwaber's paper names the method after the scrum in rugby and credits Takeuchi and Nonaka's 1986 article for the term.
+### 1995: Schwaber's paper names the method after the scrum in rugby, a tight formation of forwards, and credits Takeuchi and Nonaka's 1986 article for the term.
 
-> We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby
+> We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby -- a tight formation of forwards who bind [...] together in specific positions when a scrumdown is called.
 
 - Source (primary, document): [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org), published 1995. Read 27 November 2026.
 - Note: The saved copy, hosted on jeffsutherland.org, lists a 1996 web page among its references, so it is a slightly later revision of the paper presented at OOPSLA 1995.
@@ -359,6 +359,189 @@ The only figures found are the certifying organisations' own: nearly 1.8 million
 - Fact id: `state-of-agile-18th-2025`
 
 
+## How long was the first Daily Scrum, and where did it come from?
+
+The Scrum Guide fixes the Daily Scrum at 15 minutes [36]. Sutherland's own accounts say the first team at Easel took the daily meeting from Coplien's paper on Borland [37], asked the three questions from the first Sprint [38], and kept the meetings typically under 30 minutes [39]. Schwaber's 1995 paper, as read here, describes Sprints and reviews but no daily meeting [40]. The guide later dropped the three questions altogether [41]. The 15-minute rule is the guide's, not a record of the first team.
+
+### November 2020: The 2020 guide makes the Daily Scrum a 15-minute event for the Developers, held at the same time and place every working day of the Sprint.
+
+> The Daily Scrum is a 15-minute event for the Developers of the Scrum Team. To reduce complexity, it is held at the same time and place every working day of the Sprint.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-daily-scrum`
+
+### 1993: Sutherland wrote that the first Scrum meeting was prompted by James Coplien's paper on Borland's Quattro Pro team and its intensive daily meetings.
+
+> We were prodded into setting up the first Scrum meeting after reading Coplien’s paper on Borland’s development of Quattro Pro for Windows [2]. [...] The team attained this level of productivity by intensive interaction in daily meetings
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from "Agile Development: Lessons Learned from the First Scrum" (2004). The book's dedication says the same: "The first Scrum team implemented the Scrum daily meeting after reading this paper."
+- Connects: Jeff Sutherland, James O. Coplien, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-daily-meeting-from-borland`
+
+### 1993: Sutherland wrote that the three Scrum questions were used in the very first Sprint.
+
+> The three Scrum questions were used in the first Sprint. What did you do yesterday, what will you do today, and what is getting in your way?
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); from "Agile Development: Lessons Learned from the First Scrum" (2004).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-three-questions`
+
+### 1993: In a 2006 interview Sutherland said the first team's daily meetings were kept short, typically under 30 minutes, and restricted to the three questions.
+
+> THE MEETINGS WERE KEPT SHORT, TYPICALLY UNDER 30 MINUTES AND DISCUSSION WAS RESTRICTED TO THE THREE SCRUM QUESTIONS
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); the interview (eWork-Out Business Processes, May 2006) is reprinted there in capitals. The Scrum Guide later fixed the Daily Scrum at 15 minutes (scrum-guide-2020-daily-scrum).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-easel-meetings-under-30-minutes`
+
+### 1995: Schwaber's 1995 paper defines a Sprint as development activities over a pre-defined period, usually one to four weeks, each followed by a review.
+
+> A Sprint is a set of development activities conducted over a pre-defined period, usually one to four weeks. [...] Each Sprint is followed by a review
+
+- Source (primary, document): [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org), published 1995. Read 29 November 2026.
+- Note: The saved text of the paper describes Sprints, reviews and a backlog; it does not describe a daily meeting.
+- Connects: Ken Schwaber, SCRUM Development Process, OOPSLA 1995
+- Fact id: `schwaber-1995-sprint`
+
+### 2020: Among the prescriptive passages the 2020 guide removed or softened were the Daily Scrum questions.
+
+> by removing or softening prescriptive language. e.g. removed Daily Scrum questions
+
+- Source (primary, document): [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+- Note: The revision history page on scrumguides.org carries no author or date of its own; it is published on the guide's official site.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-no-daily-questions`
+
+
+## Where was Scrum first used?
+
+Sutherland places the first Scrum team at Easel Corporation in 1993 [42]. The 2020 Scrum Guide, written by Schwaber and Sutherland together, honours four other companies as the first places Scrum was tried and proven [43], and dates Scrum only to the early 1990s [10]. The accounts need not conflict, but the official guide does not name Easel.
+
+### 1993: Sutherland wrote that Scrum for software teams was developed at Easel Corporation in 1993, where his team built an object-oriented design tool.
+
+> Scrum for software development teams was developed at Easel Corporation in 1993, where we built the first object-oriented design and analysis (OOAD) tool
+
+- Source (primary, document): [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com, published 30 March 2021. Read 29 November 2026.
+- Note: From The Scrum Papers, Sutherland's own compilation (edition dated 30 March 2021); the passage opens "Agile Development: Lessons Learned from the First Scrum", dated 2004 in the compilation. The 2020 Scrum Guide honours other companies as the first places Scrum was tried and proven (scrum-guide-2020-first-places).
+- Connects: Jeff Sutherland, Easel Corporation, The Scrum Papers
+- Fact id: `scrum-first-team-easel-1993`
+
+### November 2020: The 2020 guide honours Individual Inc., Newspage, Fidelity Investments and IDX as the first places where Scrum was tried and proven.
+
+> To honor the first places where it was tried and proven, we recognize Individual Inc., Newspage, Fidelity Investments, and IDX (now GE Medical).
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Note: The guide does not name Easel Corporation, where Sutherland places the first Scrum team in 1993 (see scrum-first-team-easel-1993).
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-first-places`
+
+### 1995: Ken Schwaber and Jeff Sutherland say they developed Scrum in the early 1990s and first presented it together at the OOPSLA conference in 1995.
+
+> We developed Scrum in the early 1990s. [...] Ken Schwaber and Jeff Sutherland first co-presented Scrum at the OOPSLA Conference in 1995.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published 2020. Read 27 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, OOPSLA 1995
+- Fact id: `scrum-oopsla-1995`
+
+
+## Scrum or Kanban?
+
+The Scrum Guide says Scrum is immutable and that implementing only part of it is not Scrum [44]. Kanban University says the choice is never Kanban versus a framework, only Kanban added to what a team already does [45], with no new roles [46]. Ladas described adding kanban to Scrum in a way that could replace most of it [47], while Kniberg and Skarin compared the two without judging [48]. One team that moved to Kanban found it lost both the end-of-sprint crunch and the sense of urgency [49].
+
+### November 2020: The 2020 guide calls the framework immutable and says that implementing only parts of Scrum is possible but the result is not Scrum.
+
+> The Scrum framework, as outlined herein, is immutable. While implementing only parts of Scrum is possible, the result is not Scrum.
+
+- Source (primary, document): [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org, published November 2020. Read 29 November 2026.
+- Connects: Ken Schwaber, Jeff Sutherland, The Scrum Guide, The Scrum Guide (November 2020)
+- Fact id: `scrum-guide-2020-immutable`
+
+### November 2026: Kanban University says Kanban is neither a methodology nor a process framework, and that the choice is never Kanban versus a framework but Kanban added to an existing way of working.
+
+> Kanban is not a methodology nor a process framework. Rather, it is a management method or approach that should be applied to an existing process or way of working. There is never a question of using Kanban versus a given methodology or framework. Rather, it is always adding Kanban using an existing methodology, framework, or way of working.
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-not-a-methodology`
+
+### November 2026: Kanban University says that starting Kanban needs no reorganisation and no new job titles or roles.
+
+> No reorganisation is required to begin improving. No one needs a new job title, role, or set of responsibilities.
+
+- Source (primary, document): [About Kanban University](https://kanban.university/about/), Kanban University. Read 29 November 2026.
+- Connects: Kanban University
+- Fact id: `kanban-no-new-roles`
+
+### August 2008: In August 2008 InfoQ reported Corey Ladas's paper "Scrum-ban", which showed how a Scrum team might introduce kanban and described an evolution that, taken far enough, replaces most of Scrum.
+
+> Corey Ladas has written an interesting paper titled Scrum-ban in which he describes how a Scrum team might introduce the lean practice of kanban. He goes on to describe an evolutionary process, which if taken far enough, replaces most of Scrum.
+
+- Source (secondary, reporting): [Scrum-ban Paper Adds Kanban to Scrum](https://www.infoq.com/news/2008/08/Scrum-kanban), InfoQ, published August 2008. Read 29 November 2026.
+- Note: Secondary: Ladas's own essay (leansoftwareengineering.com) did not answer the fetch tool.
+- Connects: Corey Ladas
+- Fact id: `scrumban-ladas-2008`
+
+### 21 December 2009: Henrik Kniberg and Mattias Skarin's 2009 book compared Kanban and Scrum "for understanding, not for judgement".
+
+> Part I illustrates the similarities and differences between Kanban and Scrum, comparing for understanding, not for judgement. There is no such thing as a good or bad tool
+
+- Source (primary, book): [Kanban and Scrum - Making the Most of Both](https://www.infoq.com/minibooks/kanban-scrum-minibook), InfoQ, published 21 December 2009. Read 29 November 2026.
+- Note: The book's own description on InfoQ, which published it free as a minibook; the book's full text was not fetched.
+- Connects: Henrik Kniberg, Mattias Skarin, Kanban and Scrum: Making the Most of Both
+- Fact id: `kniberg-skarin-kanban-and-scrum-2009`
+
+### 30 July 2012: A director of software development quoted by CIO in 2012 welcomed the end of end-of-sprint crunches when his teams moved to Kanban, but worried that losing sprint boundaries lost a sense of urgency.
+
+> no more exhausted testers at the end of the sprint, working late hours to meet a commitment made two weeks before. Worried, he continues, at the lack of iteration boundaries; as awkward as they were, the firm commitments did create a sense of urgency, a sort of operational tempo.
+
+- Source (secondary, reporting): [How the Kanban Method Changes Software Engineering](https://www.cio.com/article/2393677/how-the-kanban-method-changes-software-engineering.html), CIO, published 30 July 2012. Read 29 November 2026.
+- Note: Secondary: a practitioner quoted in a CIO feature by Matthew Heusser.
+- Fact id: `kanban-team-sprint-tempo-2012`
+
+
+## What is Kanban?
+
+Two guides define it differently. Kanban University calls the Kanban Method a management method, based on Anderson's 2010 book [50], applied on top of an existing process [45]. The Kanban Guide by Vacanti and Coleman calls Kanban a strategy for optimising the flow of value through three practices [51]. Kanban University traces the method's roots to lean manufacturing [50]; the word itself comes from the production cards of Toyota [52].
+
+### 2010: Kanban University says the Kanban Method is based on David J. Anderson's 2010 book and has its roots in lean manufacturing.
+
+> The roots of the method are found in Lean Manufacturing. [...] The Kanban Method as described here is based on Kanban: Successful Evolutionary Change for Your Technology Business, by David J Anderson, 2010.
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: David J. Anderson, Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-method-anderson-2010`
+
+### November 2026: Kanban University says Kanban is neither a methodology nor a process framework, and that the choice is never Kanban versus a framework but Kanban added to an existing way of working.
+
+> Kanban is not a methodology nor a process framework. Rather, it is a management method or approach that should be applied to an existing process or way of working. There is never a question of using Kanban versus a given methodology or framework. Rather, it is always adding Kanban using an existing methodology, framework, or way of working.
+
+- Source (primary, document): [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University, published November 2026. Read 29 November 2026.
+- Connects: Kanban University, The Official Guide to the Kanban Method
+- Fact id: `kanban-not-a-methodology`
+
+### 2025: The Kanban Guide by Daniel Vacanti and John Coleman defines Kanban as a strategy for optimising the flow of value through a process, made of three practices.
+
+> Kanban is a strategy for optimizing the flow of value through a process. It comprises the following three practices working in tandem:
+
+- Source (primary, document): [The Kanban Guide (2025 edition)](https://prokanban.org/the-kanban-guide/), ProKanban.org, published 2025. Read 29 November 2026.
+- Note: Read on ProKanban.org, which says it renders the 2025 edition verbatim; the guide carries the notice "© 2019-2025 Orderly Disruption Limited, Daniel S. Vacanti, Inc." and the CC BY-SA 4.0 licence. Authorship (John Coleman and Daniel Vacanti) is from kanbanguides.org.
+- Connects: Daniel S. Vacanti, John Coleman, ProKanban.org, The Kanban Guide
+- Fact id: `kanban-guide-2025-definition`
+
+### 1954: Toyota's history says the supermarket method became the Kanban System by adding a production instruction card, and then the Just-in-Time system of producing only what is needed, when it is needed.
+
+> The supermarket method evolved into the Kanban System with the addition of a production instruction sheet known as the Kanban (card or board indicating the product name, product number, and quantity). The system further developed into the Just-in-Time system, a method of producing only what is needed, when it is needed, and in the amount needed
+
+- Source (primary, archive): [75 Years of Toyota: Item 4. Supermarket Method](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html), Toyota Motor Corporation. Read 29 November 2026.
+- Note: The page dates the supermarket method to 1954 but does not date this step; Toyota's chronology dates production control by kanban to 1963 (toyota-kanban-1963).
+- Connects: Toyota Motor Corporation
+- Fact id: `toyota-kanban-card`
+
+
 ## Sources on this page
 
 1. "I believe in this concept, but the implementation described above is risky and invites failure." (primary) [Managing the Development of Large Software Systems](https://www.praxisframework.org/files/royce1970.pdf), IEEE WESCON (copy hosted by praxisframework.org). Read 27 November 2026.
@@ -371,7 +554,7 @@ The only figures found are the certifying organisations' own: nearly 1.8 million
 8. "We considered a bunch of names, and agreed eventually on “agile” as we felt that captured the adaptiveness and response to change which we felt was so important to our approach." (primary) [Writing The Agile Manifesto](https://martinfowler.com/articles/agileStory.html), martinfowler.com. Read 27 November 2026.
 9. "The only concern with the term agile came from Martin Fowler (a Brit for those who don’t know him) who allowed that most Americans didn’t know how to pronounce the word ‘agile’." (primary) [History: The Agile Manifesto](https://agilemanifesto.org/history.html), agilemanifesto.org. Read 27 November 2026.
 10. "We developed Scrum in the early 1990s. [...] Ken Schwaber and Jeff Sutherland first co-presented Scrum at the OOPSLA Conference in 1995." (primary) [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org. Read 27 November 2026.
-11. "We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby" (primary) [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org). Read 27 November 2026.
+11. "We call the approach the SCRUM methodology (see Takeuchi and Nonaka, 1986), after the SCRUM in rugby -- a tight formation of forwards who bind [...] together in specific positions when a scrumdown is called." (primary) [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org). Read 27 November 2026.
 12. "Although many view iterative and incremental development as a modern practice, its application dates as far back as the mid-1950s." (secondary) [Iterative and Incremental Development: A Brief History](https://www.craiglarman.com/wiki/downloads/misc/history-of-iterative-larman-and-basili-ieee-computer.pdf), IEEE Computer (copy hosted by craiglarman.com). Read 27 November 2026.
 13. "I went on to develop a two-day ScrumMaster course, the first of which was conducted at ObjectMentor in Chicago in 2002." (primary) [About Scrum.org](https://www.scrum.org/about), Scrum.org. Read 27 November 2026.
 14. "I was a founding member of the Agile Alliance and a co-founder of the Scrum Alliance. I served on the boards of both organizations and co-taught the first Certified ScrumMaster course with Ken Schwaber in 2003." (primary) [About Mike Cohn](https://www.mountaingoatsoftware.com/about/mike-cohn), Mountain Goat Software. Read 27 November 2026.
@@ -396,6 +579,23 @@ The only figures found are the certifying organisations' own: nearly 1.8 million
 33. "Over 1,231,400 Professional Scrum Certified" (primary) [Professional Scrum Certification Count](https://www.scrum.org/professional-scrum-certifications/count), Scrum.org. Read 27 November 2026.
 34. "has been adopted by more than 20,000 enterprises across the globe. More than 1,000,000 practitioners have been trained through a role-based curriculum" (primary) [About Scaled Agile](https://scaledagile.com/about/about-us/), Scaled Agile, Inc.. Read 27 November 2026.
 35. "Digital.ai, provider of the only AI-powered software delivery platform for the enterprise, today released its 18th annual State of Agile Report [...] AI adoption has surged: From 68% to 84%" (primary) [Digital.ai's 18th State of Agile Report Marks the Start of the Fourth Wave of Software Delivery](https://markets.financialcontent.com/lightport.lightport1/article/bizwire-2025-10-28-digitalais-18th-state-of-agile-report-marks-the-start-of-the-fourth-wave-of-software-delivery-ai-is-transforming-agile-from-a-team-practice-into-an-enterprise-wide-advantage), Digital.ai (Business Wire release carried by FinancialContent). Read 27 November 2026.
+36. "The Daily Scrum is a 15-minute event for the Developers of the Scrum Team. To reduce complexity, it is held at the same time and place every working day of the Sprint." (primary) [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org. Read 29 November 2026.
+37. "We were prodded into setting up the first Scrum meeting after reading Coplien’s paper on Borland’s development of Quattro Pro for Windows [2]. [...] The team attained this level of productivity by intensive interaction in daily meetings" (primary) [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com. Read 29 November 2026.
+38. "The three Scrum questions were used in the first Sprint. What did you do yesterday, what will you do today, and what is getting in your way?" (primary) [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com. Read 29 November 2026.
+39. "THE MEETINGS WERE KEPT SHORT, TYPICALLY UNDER 30 MINUTES AND DISCUSSION WAS RESTRICTED TO THE THREE SCRUM QUESTIONS" (primary) [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com. Read 29 November 2026.
+40. "A Sprint is a set of development activities conducted over a pre-defined period, usually one to four weeks. [...] Each Sprint is followed by a review" (primary) [SCRUM Development Process](http://www.jeffsutherland.org/oopsla/schwapub.pdf), Advanced Development Methods (copy hosted by jeffsutherland.org). Read 29 November 2026.
+41. "by removing or softening prescriptive language. e.g. removed Daily Scrum questions" (primary) [Scrum Guide Revision History](https://scrumguides.org/revisions.html), scrumguides.org. Read 29 November 2026.
+42. "Scrum for software development teams was developed at Easel Corporation in 1993, where we built the first object-oriented design and analysis (OOAD) tool" (primary) [The Scrum Papers: Nut, Bolts, and Origins of an Agile Framework](http://jeffsutherland.com/scrumpapers.pdf), jeffsutherland.com. Read 29 November 2026.
+43. "To honor the first places where it was tried and proven, we recognize Individual Inc., Newspage, Fidelity Investments, and IDX (now GE Medical)." (primary) [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org. Read 29 November 2026.
+44. "The Scrum framework, as outlined herein, is immutable. While implementing only parts of Scrum is possible, the result is not Scrum." (primary) [The Scrum Guide (2020)](https://scrumguides.org/scrum-guide.html), scrumguides.org. Read 29 November 2026.
+45. "Kanban is not a methodology nor a process framework. Rather, it is a management method or approach that should be applied to an existing process or way of working. There is never a question of using Kanban versus a given methodology or framework. Rather, it is always adding Kanban using an existing methodology, framework, or way of working." (primary) [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University. Read 29 November 2026.
+46. "No reorganisation is required to begin improving. No one needs a new job title, role, or set of responsibilities." (primary) [About Kanban University](https://kanban.university/about/), Kanban University. Read 29 November 2026.
+47. "Corey Ladas has written an interesting paper titled Scrum-ban in which he describes how a Scrum team might introduce the lean practice of kanban. He goes on to describe an evolutionary process, which if taken far enough, replaces most of Scrum." (secondary) [Scrum-ban Paper Adds Kanban to Scrum](https://www.infoq.com/news/2008/08/Scrum-kanban), InfoQ. Read 29 November 2026.
+48. "Part I illustrates the similarities and differences between Kanban and Scrum, comparing for understanding, not for judgement. There is no such thing as a good or bad tool" (primary) [Kanban and Scrum - Making the Most of Both](https://www.infoq.com/minibooks/kanban-scrum-minibook), InfoQ. Read 29 November 2026.
+49. "no more exhausted testers at the end of the sprint, working late hours to meet a commitment made two weeks before. Worried, he continues, at the lack of iteration boundaries; as awkward as they were, the firm commitments did create a sense of urgency, a sort of operational tempo." (secondary) [How the Kanban Method Changes Software Engineering](https://www.cio.com/article/2393677/how-the-kanban-method-changes-software-engineering.html), CIO. Read 29 November 2026.
+50. "The roots of the method are found in Lean Manufacturing. [...] The Kanban Method as described here is based on Kanban: Successful Evolutionary Change for Your Technology Business, by David J Anderson, 2010." (primary) [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide/), Kanban University. Read 29 November 2026.
+51. "Kanban is a strategy for optimizing the flow of value through a process. It comprises the following three practices working in tandem:" (primary) [The Kanban Guide (2025 edition)](https://prokanban.org/the-kanban-guide/), ProKanban.org. Read 29 November 2026.
+52. "The supermarket method evolved into the Kanban System with the addition of a production instruction sheet known as the Kanban (card or board indicating the product name, product number, and quantity). The system further developed into the Just-in-Time system, a method of producing only what is needed, when it is needed, and in the amount needed" (primary) [75 Years of Toyota: Item 4. Supermarket Method](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html), Toyota Motor Corporation. Read 29 November 2026.
 
 ---
-The history of Agile · https://agile.history.sovereignweb.site/disputed/ · 150 facts, 83% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
+The history of Agile · https://agile.history.sovereignweb.site/disputed/ · 203 facts, 86% from primary sources. Data: https://agile.history.sovereignweb.site/data/facts.json
